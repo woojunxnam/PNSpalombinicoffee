@@ -267,9 +267,9 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         { href: `${prefix}index.html#tech`, label: '기술력' },
         { href: `${prefix}index.html#heritage`, label: '소스' },
         { href: `${prefix}index.html#faq`, label: 'FAQ' },
-        { type: 'subgroup', label: '🧪 PNS Lab', items: [
+        { type: 'subgroup', label: ' PNS Lab', items: [
           { href: `${prefix}flavor-guide.html`, label: '드립백 취향 찾기' },
-          { href: `${prefix}flavor-lab.html`, label: '🎨 Flavor-Color Lab' },
+          { href: `${prefix}flavor-lab.html`, label: 'Flavor-Color Lab' },
           { href: `${prefix}menu.html`, label: '카페 메뉴' },
           { href: `${prefix}game/`, label: '커피나무 키우기', badge: 'BETA' },
         ]},
@@ -283,7 +283,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       ]
     },
     { href: `${prefix}custom-edition.html`, label: '드립백 OEM 주문' },
-    { href: `${prefix}products/volcano-ruby.html`, label: '🌋 볼케이노 루비', volcano: true },
+    { href: `${prefix}products/volcano-ruby.html`, label: '볼케이노 루비', volcano: true },
     {
       type: 'group', label: '자동화 장비',
       items: [
@@ -666,7 +666,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const NAV_TOP_EN = {
     '브랜드': 'Brand',
     '제품': 'Products',
-    '🌋 볼케이노 루비': '🌋 Volcano Ruby',
+    '볼케이노 루비': 'Volcano Ruby',
     '드립백 OEM 주문': 'Drip Bag OEM',
     '자동화 장비': 'Machines',
     '문의': 'Contact',

@@ -889,28 +889,28 @@
     <!-- ═══ PANEL 0: MODE SELECT ═══ -->
     <div class="mr-panel active" id="panelIntro">
       <div class="mr-intro">
-        <span class="mr-intro-emoji">&#x2615;</span>
+        <span class="mr-intro-emoji">☕</span>
         <h1>오늘 뭐 마시지?</h1>
         <p>메뉴 고르기가 어려울 때!<br/>랜덤 뽑기 또는 맞춤 추천을 받아보세요.</p>
       </div>
       <div class="mr-mode-cards">
         <div class="mr-mode-card" onclick="showPanel('panelRandom')">
-          <span class="mr-mode-icon">&#x1F3B0;</span>
+          <span class="mr-mode-icon">🎰</span>
           <div class="mr-mode-name">랜덤 뽑기</div>
           <div class="mr-mode-desc">운명에 맡기자!<br/>돌려서 랜덤 메뉴 뽑기</div>
         </div>
         <div class="mr-mode-card" onclick="startRecommend()">
-          <span class="mr-mode-icon">&#x1F9ED;</span>
+          <span class="mr-mode-icon">🧭</span>
           <div class="mr-mode-name">맞춤 추천</div>
           <div class="mr-mode-desc">취향에 딱 맞는<br/>메뉴를 찾아드려요</div>
         </div>
         <div class="mr-mode-card" onclick="startLadder()">
-          <span class="mr-mode-icon">&#x1FA9C;</span>
+          <span class="mr-mode-icon">🪜</span>
           <div class="mr-mode-name">사다리 타기</div>
           <div class="mr-mode-desc">누가 결제할까?<br/>친구들과 함께!</div>
         </div>
         <div class="mr-mode-card" onclick="startTournament()">
-          <span class="mr-mode-icon">&#x1F3C6;</span>
+          <span class="mr-mode-icon">🏆</span>
           <div class="mr-mode-name">메뉴 월드컵</div>
           <div class="mr-mode-desc">16강 토너먼트!<br/>내 최애 메뉴 찾기</div>
         </div>
@@ -934,21 +934,21 @@
 
       <div class="spin-result" id="spinResult">
         <div class="result-card">
-          <span class="result-emoji" id="resultEmoji">&#x2615;</span>
+          <span class="result-emoji" id="resultEmoji">☕</span>
           <div class="result-label">TODAY'S PICK</div>
           <div class="result-menu-name" id="resultName">&mdash;</div>
           <div class="result-cat" id="resultCat">&mdash;</div>
           <div class="result-divider"></div>
           <div class="result-fortune-wrap">
             <div class="fortune-row">
-              <span class="fortune-icon">&#x1F52E;</span>
+              <span class="fortune-icon">🔮</span>
               <div class="fortune-body">
                 <div class="fortune-label">TODAY'S FORTUNE</div>
                 <div class="fortune-text" id="fortuneText">&mdash;</div>
               </div>
             </div>
             <div class="fortune-row">
-              <span class="fortune-icon">&#x1F340;</span>
+              <span class="fortune-icon">🍀</span>
               <div class="fortune-body">
                 <div class="fortune-label">LUCKY NUMBER</div>
                 <div style="margin-top:4px;"><span class="lucky-number" id="luckyNum">&mdash;</span></div>
@@ -959,7 +959,7 @@
 
         <!-- Stats for Random -->
         <div class="stat-bar-wrap" id="spinStatWrap">
-          <div class="stat-bar-title">&#x1F4CA; LIVE PICK STATS</div>
+          <div class="stat-bar-title">📊 LIVE PICK STATS</div>
           <div class="stat-bars" id="spinStatBars"></div>
         </div>
 
@@ -968,16 +968,16 @@
 
         <!-- Share for Random -->
         <div class="share-section">
-          <div class="share-title">&#x1F4E2; &#xACF5;&#xC720;&#xD558;&#xAE30;</div>
+          <div class="share-title">📢 &#xACF5;&#xC720;&#xD558;&#xAE30;</div>
           <div class="share-btns">
             <button class="share-btn share-btn-kakao" onclick="shareKakao('random')">
-              <span class="share-btn-icon">&#x1F4AC;</span> &#xCE74;&#xCE74;&#xC624;&#xD1A1;
+              <span class="share-btn-icon">💬</span> &#xCE74;&#xCE74;&#xC624;&#xD1A1;
             </button>
             <button class="share-btn share-btn-x" onclick="shareX('random')">
               <span class="share-btn-icon">&#x1D54F;</span> &#xD2B8;&#xC704;&#xD130;
             </button>
             <button class="share-btn share-btn-copy" onclick="shareCopy('random')">
-              <span class="share-btn-icon">&#x1F4CB;</span> &#xBCF5;&#xC0AC;
+              <span class="share-btn-icon">📋</span> &#xBCF5;&#xC0AC;
             </button>
           </div>
         </div>
@@ -985,7 +985,7 @@
         <!-- Survey for Random -->
         <div class="survey-section" id="spinSurveySection">
           <div class="survey-card">
-            <div class="survey-title">&#x1F4CB; &#xAC04;&#xB2E8; &#xC124;&#xBB38;</div>
+            <div class="survey-title">📋 &#xAC04;&#xB2E8; &#xC124;&#xBB38;</div>
             <div class="survey-sub">더 나은 추천을 위해 알려주세요!<br/>선택하지 않아도 괜찮아요.</div>
 
             <div class="survey-row">
@@ -1034,14 +1034,14 @@
             </div>
 
             <div class="mr-btn-row" style="margin-top:20px;">
-              <button class="mr-btn mr-btn-primary" onclick="submitSurvey('spinSurveySection')">&#x2714; 제출하기</button>
+              <button class="mr-btn mr-btn-primary" onclick="submitSurvey('spinSurveySection')">✔ 제출하기</button>
               <button class="mr-btn mr-btn-ghost" onclick="skipSurvey('spinSurveySection')">건너뛰기</button>
             </div>
           </div>
         </div>
 
         <div class="mr-btn-row">
-          <button class="mr-btn mr-btn-primary" onclick="doSpin()">&#x1F504; 다시 뽑기</button>
+          <button class="mr-btn mr-btn-primary" onclick="doSpin()">🔄 다시 뽑기</button>
           <button class="mr-btn mr-btn-secondary" onclick="location.href='menu.html'">&#x2190; 메뉴로 가기</button>
         </div>
       </div>
@@ -1062,13 +1062,13 @@
     <!-- ═══ PANEL 3: RECOMMEND RESULT ═══ -->
     <div class="mr-panel" id="panelRecResult">
       <div class="rec-results">
-        <div style="font-size:36px; margin-bottom:8px;">&#x2728;</div>
+        <div style="font-size:36px; margin-bottom:8px;">✨</div>
         <div class="rec-results-title" id="recResultTitle">당신을 위한 메뉴</div>
         <div class="rec-results-sub" id="recResultSub">취향 분석 완료!</div>
         <div class="rec-result-list" id="recResultList"></div>
 
         <div class="stat-bar-wrap" id="recStatWrap">
-          <div class="stat-bar-title">&#x1F4CA; LIVE PICK STATS</div>
+          <div class="stat-bar-title">📊 LIVE PICK STATS</div>
           <div class="stat-bars" id="recStatBars"></div>
         </div>
 
@@ -1077,16 +1077,16 @@
 
         <!-- Share for Recommend -->
         <div class="share-section">
-          <div class="share-title">&#x1F4E2; &#xACF5;&#xC720;&#xD558;&#xAE30;</div>
+          <div class="share-title">📢 &#xACF5;&#xC720;&#xD558;&#xAE30;</div>
           <div class="share-btns">
             <button class="share-btn share-btn-kakao" onclick="shareKakao('rec')">
-              <span class="share-btn-icon">&#x1F4AC;</span> &#xCE74;&#xCE74;&#xC624;&#xD1A1;
+              <span class="share-btn-icon">💬</span> &#xCE74;&#xCE74;&#xC624;&#xD1A1;
             </button>
             <button class="share-btn share-btn-x" onclick="shareX('rec')">
               <span class="share-btn-icon">&#x1D54F;</span> &#xD2B8;&#xC704;&#xD130;
             </button>
             <button class="share-btn share-btn-copy" onclick="shareCopy('rec')">
-              <span class="share-btn-icon">&#x1F4CB;</span> &#xBCF5;&#xC0AC;
+              <span class="share-btn-icon">📋</span> &#xBCF5;&#xC0AC;
             </button>
           </div>
         </div>
@@ -1094,7 +1094,7 @@
         <!-- SURVEY -->
         <div class="survey-section" id="recSurveySection">
           <div class="survey-card">
-            <div class="survey-title">&#x1F4CB; &#xAC04;&#xB2E8; &#xC124;&#xBB38;</div>
+            <div class="survey-title">📋 &#xAC04;&#xB2E8; &#xC124;&#xBB38;</div>
             <div class="survey-sub">더 나은 추천을 위해 알려주세요!<br/>선택하지 않아도 괜찮아요.</div>
 
             <div class="survey-row">
@@ -1143,14 +1143,14 @@
             </div>
 
             <div class="mr-btn-row" style="margin-top:20px;">
-              <button class="mr-btn mr-btn-primary" onclick="submitSurvey('recSurveySection')">&#x2714; 제출하기</button>
+              <button class="mr-btn mr-btn-primary" onclick="submitSurvey('recSurveySection')">✔ 제출하기</button>
               <button class="mr-btn mr-btn-ghost" onclick="skipSurvey('recSurveySection')">건너뛰기</button>
             </div>
           </div>
         </div>
 
         <div class="mr-btn-row" style="margin-top:24px;">
-          <button class="mr-btn mr-btn-primary" onclick="startRecommend()">&#x1F504; 다시 추천받기</button>
+          <button class="mr-btn mr-btn-primary" onclick="startRecommend()">🔄 다시 추천받기</button>
           <button class="mr-btn mr-btn-secondary" onclick="location.href='menu.html'">&#x2190; 메뉴로 가기</button>
         </div>
       </div>
