@@ -1,278 +1,35 @@
 <!doctype html>
 <html lang="ko">
 <head>
-  <link rel="canonical" href="https://www.pnscoffee.com/partners.html"/>
   <meta charset="utf-8"/>
+  <link rel="canonical" href="https://www.pnscoffee.com/partners.html"/>
   <link rel="icon" href="/favicon.png" type="image/png">
+  <meta name="theme-color" content="#4B2C1C"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <title>고객·협력사 — PNS 팔롬비니</title>
-  <meta name="description" content="PNS 팔롬비니와 함께하는 고객사와 협력사를 소개합니다. 패키징, 장비, 원두 유통 분야의 신뢰할 수 있는 파트너십."/>
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.pnscoffee.com/partners.html" />
-  <meta property="og:title" content="고객·협력사 — PNS 팔롬비니" />
-  <meta property="og:description" content="PNS 팔롬비니와 함께하는 고객사와 협력사를 소개합니다. 패키징, 장비, 원두 유통 분야의 신뢰할 수 있는 파트너십." />
-  <meta property="og:image" content="https://www.pnscoffee.com/assets/img/pns-logo-upscaled.png" />
+  <title>고객·협력사 — MDP·Anysort·YOSHAN 국내 공식 파트너 | PNS 팔롬비니</title>
+  <meta name="description" content="PNS 팔롬비니와 함께하는 원두, 포장재, 자동화 장비, 커피 유통 분야의 협력사를 소개합니다. MDP 포장기, Anysort 선별기, YOSHAN 로스터의 국내 공식 파트너사입니다."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://www.pnscoffee.com/partners.html"/>
+  <meta property="og:title" content="고객·협력사 — MDP·Anysort·YOSHAN 국내 공식 파트너 | PNS 팔롬비니"/>
+  <meta property="og:description" content="PNS 팔롬비니와 함께하는 원두, 포장재, 자동화 장비, 커피 유통 분야의 협력사를 소개합니다. MDP 포장기, Anysort 선별기, YOSHAN 로스터의 국내 공식 파트너사입니다."/>
+  <meta property="og:image" content="https://www.pnscoffee.com/assets/img/home/roaster.webp"/>
+  <meta property="og:locale" content="ko_KR"/>
+  <link rel="alternate" type="application/rss+xml" title="PNS 팔롬비니 제작 가이드" href="https://www.pnscoffee.com/rss.xml"/>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
-  <style>
-    /* ── HERO ── */
-    .pt-hero {
-      background: var(--accent2);
-      padding: 80px 0 60px;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
-    .pt-hero::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(ellipse at 60% 50%, rgba(192,122,61,.2) 0%, transparent 70%);
-    }
-    .pt-hero-eyebrow {
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: .18em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 14px;
-      position: relative;
-    }
-    .pt-hero h1 {
-      font-family: var(--serif);
-      font-size: clamp(28px, 4vw, 46px);
-      color: #fff;
-      margin: 0 0 14px;
-      position: relative;
-      line-height: 1.2;
-    }
-    .pt-hero-desc {
-      color: rgba(255,255,255,.6);
-      font-size: 15px;
-      max-width: 520px;
-      margin: 0 auto;
-      line-height: 1.75;
-      position: relative;
-    }
-
-    /* ── SECTION COMMON ── */
-    .pt-section-eyebrow {
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: .14em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin: 0 0 10px;
-    }
-    .pt-section-title {
-      font-family: var(--serif);
-      font-size: clamp(22px, 3vw, 32px);
-      font-weight: 600;
-      color: var(--accent2);
-      margin: 0 0 8px;
-    }
-    .pt-section-desc {
-      font-size: 14px;
-      color: var(--muted);
-      line-height: 1.75;
-      max-width: 56ch;
-      margin: 0 0 36px;
-    }
-
-    /* ── PARTNER CARDS ── */
-    .pt-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
-    .pt-card {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 32px 28px 28px;
-      display: flex;
-      flex-direction: column;
-      transition: transform .2s, box-shadow .2s;
-    }
-    .pt-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 12px 32px rgba(0,0,0,.08);
-    }
-    .pt-card-logo {
-      width: 100%;
-      height: 120px;
-      border-radius: 12px;
-      background: var(--bg2, #f5f0eb);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 20px;
-      font-size: 28px;
-      font-weight: 800;
-      color: var(--accent);
-      overflow: hidden;
-      flex-shrink: 0;
-    }
-    .pt-card-logo img {
-      max-width: 80%;
-      max-height: 70%;
-      object-fit: contain;
-    }
-    .pt-card-badge {
-      display: inline-block;
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      color: var(--accent);
-      background: rgba(192,122,61,.1);
-      border: 1px solid rgba(192,122,61,.2);
-      border-radius: 6px;
-      padding: 3px 8px;
-      margin-bottom: 10px;
-      width: fit-content;
-    }
-    .pt-card-name {
-      font-size: 17px;
-      font-weight: 700;
-      color: var(--accent2);
-      margin: 0 0 8px;
-    }
-    .pt-card-desc {
-      font-size: 13px;
-      color: var(--muted);
-      line-height: 1.7;
-      margin: 0;
-      flex: 1;
-    }
-    .pt-card-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--accent);
-      text-decoration: none;
-      margin-top: 16px;
-      transition: gap .2s;
-    }
-    .pt-card-link:hover { gap: 8px; }
-
-    /* ── (unused client styles removed — combined into one grid) ── */
-    .pt-client-card {
-      background: #fff;
-      border: 1px solid rgba(0,0,0,.07);
-      border-radius: 16px;
-      padding: 0;
-      display: grid;
-      grid-template-columns: 80px 1fr;
-      align-items: center;
-      gap: 0;
-      overflow: hidden;
-      transition: transform .2s, box-shadow .2s;
-    }
-    .pt-client-card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 8px 24px rgba(0,0,0,.06);
-    }
-    .pt-client-logo {
-      width: 80px;
-      height: 100%;
-      min-height: 100px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: var(--bg2, #f5f0eb);
-      font-size: 20px;
-      font-weight: 800;
-      color: var(--accent);
-    }
-    .pt-client-logo img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-      padding: 10px;
-    }
-    .pt-client-body {
-      padding: 22px 24px;
-      border-left: 1px solid rgba(0,0,0,.07);
-    }
-    .pt-client-name {
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--accent2);
-      margin: 0 0 6px;
-    }
-    .pt-client-desc {
-      font-size: 13px;
-      color: var(--muted);
-      line-height: 1.7;
-      margin: 0 0 10px;
-    }
-    .pt-client-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--accent);
-      text-decoration: none;
-      transition: gap .2s;
-    }
-    .pt-client-link:hover { gap: 8px; }
-
-    /* ── PARTNERSHIP CTA ── */
-    .pt-cta {
-      background:
-        radial-gradient(600px 300px at 80% 50%, rgba(200,170,110,.16), transparent 60%),
-        linear-gradient(135deg, #1f1208, #2b1a0e);
-      border-radius: 20px;
-      padding: 48px 44px;
-      color: #f5ede1;
-      display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 24px;
-      align-items: center;
-    }
-    .pt-cta-title {
-      font-family: var(--serif);
-      font-size: clamp(22px, 2.8vw, 32px);
-      font-weight: 600;
-      margin: 0 0 8px;
-    }
-    .pt-cta-desc {
-      font-size: 14px;
-      color: rgba(245,237,225,.72);
-      line-height: 1.7;
-      margin: 0;
-    }
-    .pt-cta-actions {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      flex-shrink: 0;
-    }
-
-    /* ── RESPONSIVE ── */
-    @media (max-width: 900px) {
-      .pt-grid { grid-template-columns: repeat(2, 1fr); }
-      .pt-cta { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 560px) {
-      .pt-grid { grid-template-columns: 1fr; }
-    }
-  </style>
+  <link rel="stylesheet" href="assets/css/hm.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.pnscoffee.com/"}, {"@type": "ListItem", "position": 2, "name": "고객·협력사", "item": "https://www.pnscoffee.com/partners.html"}]}</script>
 </head>
 <body>
-
-  <header class="site-header notranslate" translate="no" id="top">
+<header class="site-header notranslate" translate="no" id="top">
     <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="홈으로">
+      <a class="brand" href="index.html#top" aria-label="홈으로">
         <span class="brand-mark"><img src="assets/img/web/pns-logo-upscaled.webp" alt="PNS 팔롬비니 로고"/></span>
         <span class="brand-name">PNS 팔롬비니</span>
       </a>
+
       <nav class="nav notranslate" translate="no" aria-label="주요 메뉴">
         <div class="nav-item">
           <a href="index.html#about">브랜드</a>
@@ -292,7 +49,7 @@
           </div>
         </div>
         <div class="nav-item">
-          <a href="#">제품</a>
+          <a href="index.html#products">제품</a>
           <div class="nav-dropdown">
             <a href="products/">PNS &#xD314;&#xB86C;&#xBE44;&#xB2C8; &#xC0C1;&#xD488; &#xB77C;&#xC778;&#xC5C5;</a>
             <a href="lineup.html">&#xD611;&#xB825;&#xC0AC; &#xC0C1;&#xD488; &#xB77C;&#xC778;&#xC5C5;</a>
@@ -308,7 +65,9 @@
             <a href="roasting-machines/">로스팅 머신 라인업</a>
           </div>
         </div>
-<div class="nav-item"><a href="b2b-lineup.html">B2B</a><div class="nav-dropdown">
+<div class="nav-item">
+          <a href="b2b-lineup.html">B2B</a>
+          <div class="nav-dropdown">
             <a href="b2b-lineup.html">B2B 상품 라인업</a>
             <div class="nav-dropdown-label">드립백 B2B</div>
             <a href="custom-edition.html">드립백 OEM 주문</a>
@@ -318,7 +77,8 @@
             <div class="nav-dropdown-label">봉투 필름지 B2B</div>
             <a href="film-custom.html">봉투 필름지 맞춤 주문</a>
             <a href="b2b-film.html">봉투 필름지 생산 현장 보기</a>
-          </div></div>
+          </div>
+        </div>
         <div class="nav-item"><a href="contact.html">문의</a><div class="nav-dropdown">
             <a href="contact.html">일반 문의</a>
             <a href="contact-drip.html">B2B 드립백 문의</a>
@@ -329,6 +89,7 @@
           </div></div>
         <a href="partners.html">고객·협력사</a>
       </nav>
+
       <div class="header-actions">
         <!-- 언어 토글 -->
         <div id="google_translate_element"></div>
@@ -337,178 +98,18 @@
           <button class="lang-btn" data-gtlang="en">EN</button>
           <button class="lang-btn" data-gtlang="zh-CN">中</button>
         </div>
+        <!-- 인스타그램 -->
         <a class="insta-link" href="https://www.instagram.com/palombini_eunhaeng" target="_blank" rel="noopener" aria-label="Instagram">
           <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
         </a>
-        <a class="store-link" href="https://smartstore.naver.com/palombini" target="_blank" rel="noopener" aria-label="네이버 스마트스토어" data-store-link>
-          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9h16"></path><path d="M6 9V7.8A2.8 2.8 0 0 1 8.8 5h6.4A2.8 2.8 0 0 1 18 7.8V9"></path><path d="M5.5 9h13l-.8 9.5a1.5 1.5 0 0 1-1.49 1.37H7.3a1.5 1.5 0 0 1-1.49-1.37L5.5 9Z"></path><path d="M9 13.5h6"></path><path d="M9 16.5h6"></path></svg>
-        </a>
-        <button type="button" class="menu-toggle" data-mobile-menu-toggle aria-controls="mobileNavPanel" aria-expanded="false" aria-label="모바일 메뉴 열기">
-          <span class="menu-toggle-icon" aria-hidden="true">
-            <span class="menu-toggle-bar"></span><span class="menu-toggle-bar"></span><span class="menu-toggle-bar"></span>
-          </span>
-        </button>
+        <a class="btn btn-primary" href="contact-drip.html">제작 문의</a>
       </div>
     </div>
   </header>
-
-  <main>
-    <!-- ── HERO ── -->
-    <section class="pt-hero">
-      <div class="container">
-        <p class="pt-hero-eyebrow">Clients &amp; Partners</p>
-        <h1>함께 성장하는<br/>신뢰의 파트너십</h1>
-        <p class="pt-hero-desc">PNS 팔롬비니는 국내외 우수한 기업들과 협력하여<br/>최상의 커피 경험과 자동화 솔루션을 제공합니다.</p>
-      </div>
-    </section>
-
-    <!-- ── 고객·협력사 ── -->
-    <section class="section" style="padding-top:56px;padding-bottom:64px;">
-      <div class="container">
-        <p class="pt-section-eyebrow">Clients &amp; Partners</p>
-        <h2 class="pt-section-title">고객·협력사</h2>
-        <p class="pt-section-desc">패키징, 장비, 선별 기술, 원두 공급, 커피 유통 등 각 분야 최고의 전문 기업들과 함께합니다.</p>
-
-        <div class="pt-grid">
-          <!-- Palombini -->
-          <div class="pt-card">
-            <div class="pt-card-logo"><img src="assets/img/partners/palombini.png" alt="Palombini"/></div>
-            <span class="pt-card-badge">원두 공급</span>
-            <h3 class="pt-card-name">Palombini</h3>
-            <p class="pt-card-desc">1940년대 로마에서 창업한 이탈리아 프리미엄 에스프레소 로스터리. 80년 이상의 전통으로 바리스타와 커피 전문가를 위한 최상급 블렌드를 생산합니다.</p>
-            <a class="pt-card-link" href="https://daroma.it/palombini/" target="_blank" rel="noopener">웹사이트 방문 →</a>
-          </div>
-
-          <!-- RC-PACK -->
-          <div class="pt-card">
-            <div class="pt-card-logo"><img src="assets/img/partners/rc-pack.png" alt="RC-PACK"/></div>
-            <span class="pt-card-badge">포장재 제조</span>
-            <h3 class="pt-card-name">RC-PACK</h3>
-            <p class="pt-card-desc">연포장 전문 제조업체로, 드립백·커피·식품용 스탠드업 파우치, 평저 파우치, 롤 필름 등 맞춤형 포장재를 생산합니다. 친환경 생분해성 라인업도 보유.</p>
-            <a class="pt-card-link" href="https://rcpackage.com/" target="_blank" rel="noopener">웹사이트 방문 →</a>
-          </div>
-
-          <!-- MDP Intelligence -->
-          <div class="pt-card">
-            <div class="pt-card-logo"><img src="assets/img/partners/mdp.png" alt="MDP Intelligence"/></div>
-            <span class="pt-card-badge">패키징 장비</span>
-            <h3 class="pt-card-name">MDP Intelligence</h3>
-            <p class="pt-card-desc">자동 패키징 장비 전문 제조사. 드립백·티백·캡슐·파우더 등 다양한 포장기계를 25년 이상의 경험과 50여 건의 특허 기술력으로 60개국 이상에 공급.</p>
-            <a class="pt-card-link" href="machines/">웹사이트 방문 →</a>
-          </div>
-
-          <!-- Anysort -->
-          <div class="pt-card">
-            <div class="pt-card-logo"><img src="assets/img/partners/anysort.png" alt="Anysort"/></div>
-            <span class="pt-card-badge">품질 선별</span>
-            <h3 class="pt-card-name">Anysort</h3>
-            <p class="pt-card-desc">AI 광학 선별기 및 X-ray 검사 장비 전문 제조사. 곡물·견과류·커피 생두 등 다양한 식품 원료의 품질 선별 솔루션을 제공합니다.</p>
-            <a class="pt-card-link" href="sorting-machines/">웹사이트 방문 →</a>
-          </div>
-
-          <!-- YOSHAN -->
-          <div class="pt-card">
-            <div class="pt-card-logo"><img src="assets/img/partners/yoshan.png" alt="YOSHAN"/></div>
-            <span class="pt-card-badge">로스팅 장비</span>
-            <h3 class="pt-card-name">YOSHAN</h3>
-            <p class="pt-card-desc">산업용 전자동 커피 로스터 전문 제조사. 배치 15kg부터 360kg까지의 SD Pro 시리즈와 로스팅 생산 라인을 100여 개국에 공급합니다.</p>
-            <a class="pt-card-link" href="roasting-machines/">웹사이트 방문 →</a>
-          </div>
-
-          <!-- MFDP -->
-          <div class="pt-card">
-            <div class="pt-card-logo"><img src="assets/img/partners/mfdp.png" alt="MFDP"/></div>
-            <span class="pt-card-badge">장비 파트너</span>
-            <h3 class="pt-card-name">MFDP</h3>
-            <p class="pt-card-desc">패키징 자동화 분야의 전문 협력 파트너로, PNS 팔롬비니와 함께 고품질 생산 라인 구축에 기여하고 있습니다.</p>
-            <a class="pt-card-link" href="machines/">웹사이트 방문 →</a>
-          </div>
-
-          <!-- ESPRESSO FINECUT -->
-          <div class="pt-card">
-            <div class="pt-card-logo"><img src="assets/img/web/partners-finecur.webp" alt="ESPRESSO FINECUT"/></div>
-            <span class="pt-card-badge">커피 장비</span>
-            <h3 class="pt-card-name">ESPRESSO FINECUT</h3>
-            <p class="pt-card-desc">에스프레소 및 커피 관련 정밀 장비 전문 파트너. 커피 가공 과정의 품질 향상을 위한 솔루션을 제공합니다.</p>
-          </div>
-
-          <!-- 블랙빈스 -->
-          <div class="pt-card">
-            <div class="pt-card-logo"><img src="assets/img/web/partners-blackbeans.webp" alt="블랙빈스"/></div>
-            <span class="pt-card-badge">커피 유통</span>
-            <h3 class="pt-card-name">블랙빈스</h3>
-            <p class="pt-card-desc">당일 로스팅 스페셜티 원두와 드립백을 전문으로 판매하는 온라인 커피 쇼핑몰. 에티오피아·콜롬비아·파나마 등 다양한 산지의 싱글 오리진 제공.</p>
-            <a class="pt-card-link" href="https://blackbeans.kr" target="_blank" rel="noopener">blackbeans.kr →</a>
-          </div>
-
-          <!-- 빈스페이스 -->
-          <div class="pt-card">
-            <div class="pt-card-logo"><img src="assets/img/web/partners-beanspace.webp" alt="빈스페이스"/></div>
-            <span class="pt-card-badge">디카페인 전문</span>
-            <h3 class="pt-card-name">빈스페이스</h3>
-            <p class="pt-card-desc">디카페인 스페셜티 커피 전문 로스터리. 자매 브랜드 '디카프코리아'를 통해 디카페인 생두 유통까지 아우르는 디카페인 커피 전문 기업.</p>
-            <a class="pt-card-link" href="https://beanspacecoffee.com" target="_blank" rel="noopener">beanspacecoffee.com →</a>
-          </div>
-
-          <!-- KL인터내셔널 -->
-          <div class="pt-card">
-            <div class="pt-card-logo"><img src="assets/img/partners/kl.png" alt="KL인터내셔널"/></div>
-            <span class="pt-card-badge">장비 유통</span>
-            <h3 class="pt-card-name">KL인터내셔널</h3>
-            <p class="pt-card-desc">카페 창업 및 운영에 필요한 전문 장비를 수입·유통. CINOART 자동 탬퍼, EXIT 그라인더 등 커피 관련 기기를 국내에 공급합니다.</p>
-            <a class="pt-card-link" href="https://klinternational.co.kr" target="_blank" rel="noopener">klinternational.co.kr →</a>
-          </div>
-
-          <!-- 흥국F&B -->
-          <div class="pt-card">
-            <div class="pt-card-logo"><img src="assets/img/partners/hyungkuk.png" alt="흥국F&amp;B"/></div>
-            <span class="pt-card-badge">ODM/OEM</span>
-            <h3 class="pt-card-name">흥국F&amp;B</h3>
-            <p class="pt-card-desc">카페·외식 산업을 위한 Horeca Total Solution 기업. HPP 공법을 활용한 콜드브루·음료 베이스·캡슐커피를 ODM/OEM 방식으로 생산.</p>
-            <a class="pt-card-link" href="https://hyungkuk.com/kor/main/" target="_blank" rel="noopener">hyungkuk.com →</a>
-          </div>
-
-          <!-- Espress Aroma Korea -->
-          <div class="pt-card">
-            <div class="pt-card-logo"><img src="assets/img/web/partners-espress-aroma-korea.webp" alt="Espress Aroma Korea"/></div>
-            <span class="pt-card-badge">수입 무역</span>
-            <h3 class="pt-card-name">Espress Aroma Korea</h3>
-            <p class="pt-card-desc">커피 생두 및 커피 관련 자재 전문 수입 무역 회사. 산지에서 직접 선별한 스페셜티 생두와 커피 가공 관련 용품을 국내에 공급합니다.</p>
-          </div>
-
-          <!-- Terra Bean -->
-          <div class="pt-card">
-            <div class="pt-card-logo"><img src="assets/img/partners/terra-bean.png" alt="Terra Bean"/></div>
-            <span class="pt-card-badge">생두 수입</span>
-            <h3 class="pt-card-name">Terra Bean</h3>
-            <p class="pt-card-desc">스페셜티 생두 수입 전문 기업. 전 세계 주요 커피 산지의 프리미엄 싱글 오리진 생두를 로스터리와 가공업체에 공급하는 Specialty Bean Importers.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ── PARTNERSHIP CTA ── -->
-    <section class="section" style="padding-bottom:64px;">
-      <div class="container">
-        <div class="pt-cta">
-          <div>
-            <h2 class="pt-cta-title">PNS 팔롬비니와<br/>함께하고 싶으신가요?</h2>
-            <p class="pt-cta-desc">원두 공급, 드립백 제작, 패키징 자동화 등<br/>다양한 분야에서 파트너십을 환영합니다.</p>
-          </div>
-          <div class="pt-cta-actions">
-            <a class="btn btn-primary" href="contact.html" style="background:linear-gradient(135deg,#c8823f,#ddb56b);color:#21160f;border-color:transparent;white-space:nowrap;">
-              파트너십 문의하기
-            </a>
-            <a class="btn btn-ghost" href="b2b-lineup.html" style="border-color:rgba(244,236,225,.3);color:#f5ede1;white-space:nowrap;text-align:center;">
-              B2B 라인업 보기
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
+<main class="hm">
+<section class="hm-top" style="padding-bottom:clamp(28px,4vw,48px)"><div class="w"><nav class="crumb" aria-label="현재 위치"><a href="index.html">홈</a> › <span>고객·협력사</span></nav><h1>고객·협력사<small>원두부터 포장재, 장비, 유통까지</small></h1><p class="d">커피 한 봉지가 만들어지기까지 필요한 일을 13개 회사와 나누어 합니다. 장비 제조사 세 곳은 PNS 팔롬비니가 국내 공식 파트너사입니다.</p></div></section><section class="hm-sec pale"><div class="w"><h2>국내 공식 파트너로 소개하는 장비</h2><p class="lead">모델 선택과 견적, 도입 상담은 PNS 팔롬비니가 한국어로 맡습니다.</p><ul class="hm-uses hm-eq"><li><a href="machines/"><img src="assets/img/machine-fg70.jpg" alt="MDP의 드립백 포장기 FG-70" width="636" height="849" loading="lazy"><h3>MDP</h3></a><p>드립백, 티백, 캡슐, 분말 포장기를 만듭니다. 25년 이상의 경험과 특허 50여 건을 바탕으로 60개국 이상에 공급합니다.</p><a class="hm-link" href="machines/">포장기 27종 보기</a></li><li><a href="sorting-machines/"><img src="assets/img/home/sorter.webp" alt="Anysort 커피 선별기" width="560" height="750" loading="lazy"><h3>Anysort</h3></a><p>생두와 볶은 원두, 곡물, 견과류에서 결점과 이물질을 골라내는 AI 광학 선별기와 엑스레이 검사 장비를 만듭니다.</p><a class="hm-link" href="sorting-machines/">선별기 보기</a></li><li><a href="roasting-machines/"><img src="assets/img/home/roaster.webp" alt="YOSHAN SD Pro 커피 로스터" width="1000" height="563" class="cov" loading="lazy"><h3>YOSHAN</h3></a><p>한 번에 15kg부터 360kg까지 볶는 커피 로스터와 로스팅 생산 라인을 만들어 100여 개국에 공급합니다.</p><a class="hm-link" href="roasting-machines/">로스팅 머신 보기</a></li></ul></div></section><section class="hm-sec"><div class="w"><h2>원두와 생두</h2><ul class="hm-plg"><li><div class="lg"><img src="assets/img/web/logo-palombini.webp" alt="Palombini 로고" width="323" height="155" loading="lazy"></div><h3>Palombini</h3><p>1946년 로마에서 시작해 80년을 이어 온 에스프레소 로스터리입니다. 로마, 그란바, 돌체 이탈리아 블렌드를 공급합니다.</p><div><a class="hm-link" href="products/">팔롬비니 드립백 보기</a><a class="hm-link" href="https://daroma.it/palombini/" target="_blank" rel="noopener">회사 홈페이지</a></div></li><li><div class="lg"><img src="assets/img/web/logo-terra-bean.webp" alt="Terra Bean 로고" width="275" height="240" loading="lazy"></div><h3>Terra Bean</h3><p>세계 주요 산지의 싱글 오리진 스페셜티 생두를 수입해 로스터리와 가공업체에 공급합니다.</p><div></div></li><li><div class="lg"><img src="assets/img/web/logo-espress-aroma-korea.webp" alt="Espress Aroma Korea 로고" width="355" height="240" loading="lazy"></div><h3>Espress Aroma Korea</h3><p>커피 생두와 커피 가공에 쓰는 자재를 수입하는 무역 회사입니다.</p><div></div></li></ul></div></section><section class="hm-sec pale"><div class="w"><h2>포장재와 생산</h2><ul class="hm-plg"><li><div class="lg"><img src="assets/img/web/logo-rc-pack.webp" alt="RC-PACK 로고" width="366" height="70" loading="lazy"></div><h3>RC-PACK</h3><p>커피와 식품용 스탠드업 파우치, 평저 파우치, 롤 필름을 만드는 포장재 제조사입니다. 생분해성 포장재도 만듭니다.</p><div><a class="hm-link" href="film-custom.html">봉투·필름지 주문</a><a class="hm-link" href="https://rcpackage.com/" target="_blank" rel="noopener">회사 홈페이지</a></div></li><li><div class="lg"><img src="assets/img/web/logo-mfdp.webp" alt="MFDP 로고" width="400" height="219" loading="lazy"></div><h3>MFDP</h3><p>포장 자동화 분야의 협력사로, 생산 라인을 함께 꾸립니다.</p><div><a class="hm-link" href="machines/">포장기 보기</a></div></li><li><div class="lg"><img src="assets/img/web/logo-hyungkuk.webp" alt="흥국F&B 로고" width="400" height="224" loading="lazy"></div><h3>흥국F&amp;B</h3><p>카페와 외식업체를 위한 콜드브루, 음료 베이스, 캡슐커피를 주문받아 생산합니다. 열 대신 높은 압력으로 살균하는 HPP 공법을 씁니다.</p><div><a class="hm-link" href="https://hyungkuk.com/kor/main/" target="_blank" rel="noopener">회사 홈페이지</a></div></li></ul></div></section><section class="hm-sec"><div class="w"><h2>커피 유통과 카페 장비</h2><ul class="hm-plg"><li><div class="lg"><img src="assets/img/web/logo-blackbeans.webp" alt="블랙빈스 로고" width="239" height="240" loading="lazy"></div><h3>블랙빈스</h3><p>당일 로스팅한 스페셜티 원두와 드립백을 파는 온라인 커피 쇼핑몰입니다.</p><div><a class="hm-link" href="lineup.html#blackbeans">상품 보기</a><a class="hm-link" href="https://blackbeans.kr" target="_blank" rel="noopener">회사 홈페이지</a></div></li><li><div class="lg"><img src="assets/img/web/logo-beanspace.webp" alt="빈스페이스 로고" width="262" height="240" loading="lazy"></div><h3>빈스페이스</h3><p>디카페인 스페셜티 커피 전문 로스터리입니다. 자매 브랜드 디카프코리아에서 디카페인 생두도 유통합니다.</p><div><a class="hm-link" href="lineup.html#beanspace">상품 보기</a><a class="hm-link" href="https://beanspacecoffee.com" target="_blank" rel="noopener">회사 홈페이지</a></div></li><li><div class="lg"><img src="assets/img/web/logo-kl.webp" alt="KL인터내셔널 로고" width="400" height="52" loading="lazy"></div><h3>KL인터내셔널</h3><p>CINOART 자동 탬퍼, EXIT 그라인더 등 카페 창업과 운영에 필요한 장비를 수입해 유통합니다.</p><div><a class="hm-link" href="lineup.html#kl">상품 보기</a><a class="hm-link" href="https://klinternational.co.kr" target="_blank" rel="noopener">회사 홈페이지</a></div></li><li><div class="lg"><img src="assets/img/web/logo-finecur.webp" alt="ESPRESSO FINECUT 로고" width="400" height="222" loading="lazy"></div><h3>ESPRESSO FINECUT</h3><p>에스프레소와 커피 가공에 쓰는 정밀 장비를 다룹니다.</p><div></div></li></ul></div></section><section class="hm-ct" id="contact"><div class="w"><h2>함께 일하고 싶으신가요?</h2><p style="margin-top:14px">원두 공급, 드립백 제작, 포장 자동화까지 제안하실 내용을 남겨주시면 담당자가 연락드립니다.</p><a class="hm-btn" href="contact.html" style="background:#fff;color:#2B1D14;margin-top:28px">협력 문의</a> <a class="hm-link" href="tel:010-7754-5837" style="margin-left:20px">010-7754-5837</a></div></section>
+</main>
+<footer class="site-footer">
       <div class="container">
         <div class="footer-sitemap">
           <div class="footer-col">
@@ -538,7 +139,6 @@
             <h4>고객지원</h4>
             <a href="contact.html">문의하기</a>
             <a href="privacy.html">개인정보처리방침</a>
-            <a href="partners.html">고객·협력사</a>
             <a href="https://smartstore.naver.com/palombini" target="_blank" rel="noopener">네이버 스마트스토어</a>
             <a href="https://www.instagram.com/palombini_eunhaeng" target="_blank" rel="noopener">Instagram</a>
           </div>
@@ -548,56 +148,21 @@
           <p><strong>사업자 등록번호</strong> 785-15-02383 &nbsp;·&nbsp; <strong>개인정보보호책임자</strong> 남우현 &nbsp;·&nbsp; <strong>이메일</strong> skdngus77@naver.com</p>
         </div>
         <div class="footer-bottom">
-          <p>&copy; <span id="year"></span> PNS 팔롬비니. All rights reserved.</p>
-          <p class="footer-sub">원두에서 패키지까지 &middot; Caff&egrave; Palombini Heritage &middot; Volcano Ruby &middot; Custom Drip Bag &middot; Packaging Machines</p>
+          <p>© <span id="year"></span> PNS 팔롬비니. All rights reserved.</p>
+          <p class="footer-sub" data-i18n="footer-sub">원두에서 패키지까지 · Caffè Palombini Heritage · Volcano Ruby · Custom Drip Bag · Packaging Machines</p>
         </div>
       </div>
     </footer>
-
-  <button class="scroll-top" id="scrollTopBtn" aria-label="맨 위로 이동" title="맨 위로">
-    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
-         fill="none" stroke="currentColor" stroke-width="2.5"
-         stroke-linecap="round" stroke-linejoin="round">
-      <polyline points="18 15 12 9 6 15"/>
-    </svg>
-  </button>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-    const h = document.querySelector('.site-header');
-    window.addEventListener('scroll', () => h.classList.toggle('scrolled', window.scrollY > 20), {passive:true});
-    const scrollBtn = document.getElementById('scrollTopBtn');
-    window.addEventListener('scroll', () => { scrollBtn.classList.toggle('visible', window.scrollY > 300); }, {passive:true});
-    scrollBtn.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
-  </script>
-
-  <script src="assets/js/main.js"></script>
-
-  <script>
-  window.T = [
-    ['.pt-hero-eyebrow', 'Clients &amp; Partners'],
-    ['.pt-hero h1', 'Growing Together<br/>Through Trusted Partnerships'],
-    ['.pt-hero-desc', 'PNS Palombini collaborates with outstanding domestic and international companies<br/>to deliver the best coffee experience and automation solutions.'],
-    ['.pt-section-eyebrow', 'Clients &amp; Partners'],
-    ['.pt-section-title', 'Clients &amp; Partners'],
-    ['.pt-section-desc', 'We work with top-tier specialists in packaging, machinery, sorting technology, coffee supply, and distribution.'],
-    ['.pt-cta-title', 'Want to Partner<br/>with PNS Palombini?'],
-    ['.pt-cta-desc', 'We welcome partnerships in coffee supply, drip bag production,<br/>packaging automation, and more.'],
-    ['.pt-cta-actions .btn-primary', '\uD83D\uDCE9 Partnership Inquiry'],
-    ['.pt-cta-actions .btn-ghost', '\uD83D\uDCCB View B2B Lineup'],
-  ];
-  </script>
-
-  <!-- Google Translate -->
-  <script>
-  function googleTranslateElementInit() {
-    new google.translate.TranslateElement({
-      pageLanguage: 'ko',
-      includedLanguages: 'en,zh-CN,zh-TW,ja,vi',
-      autoDisplay: false
-    }, 'google_translate_element');
-  }
-  </script>
+<script src="assets/js/main.js"></script>
+<script>
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+      pageLanguage: 'ko',
+      includedLanguages: 'en,zh-CN,zh-TW,ja,vi',
+      autoDisplay: false
+    }, 'google_translate_element');
+  }
+  </script>
   <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>
