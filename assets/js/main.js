@@ -157,14 +157,46 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 /* ── 8.5. Mobile Navigation ── */
 (function () {
   const pathname = window.location.pathname.replace(/\\/g, '/');
-  const nestedPage = /\/(products|(?:sorting-|roasting-)?machines)\//.test(pathname);
-  const prefix = nestedPage ? '../' : '';
+  const root = new URL('../../', document.currentScript.src);
+  const prefix = root.href;
+  const pagePath = pathname.slice(root.pathname.length);
+  const isMachinePage = /^(?:sorting-|roasting-)?machines\//.test(pagePath);
+  const isProductPage = pagePath.startsWith('products/');
+  const isListPage = /\/(?:index\.html)?$/.test(pagePath);
+  function inquiryTarget() {
+    if (isMachinePage || pagePath === 'guide/drip-bag-machine-comparison.html') {
+      const url = new URL('contact.html?type=machine#form', root);
+      const model = document.querySelector('main h1')?.firstChild?.textContent.trim();
+      if (isMachinePage && !isListPage && model) url.searchParams.set('model', model);
+      return [url.href, '장비 도입 상담'];
+    }
+    if (isProductPage) return [prefix + 'contact.html?type=product#form', '제품 문의'];
+    if (['film-custom.html', 'b2b-film.html'].includes(pagePath))
+      return [prefix + 'contact.html?type=film#form', '포장재 견적 문의'];
+    if (pagePath === 'b2b-bean.html') return [prefix + 'contact-bean.html', '납품 견적 문의'];
+    if (['custom-edition.html', 'b2b.html'].includes(pagePath) ||
+        pagePath.startsWith('drip-bag-') || pagePath.startsWith('guide/'))
+      return [prefix + 'contact-drip.html', '드립백 견적 문의'];
+    return null;
+  }
 
   const siteHeader = document.querySelector('.site-header');
   const headerInner = document.querySelector('.header-inner');
   if (!siteHeader || !headerInner) return;
 
   const headerActions = headerInner.querySelector('.header-actions') || headerInner;
+
+  const target = inquiryTarget();
+  if (target) {
+    const primary = headerActions.querySelector('a.btn-primary');
+    if (primary) {
+      primary.href = target[0];
+      primary.textContent = target[1];
+    }
+    if (isMachinePage || isProductPage || pagePath === 'guide/drip-bag-machine-comparison.html') {
+      document.querySelectorAll('main a[href$="contact.html"]').forEach(link => link.href = target[0]);
+    }
+  }
 
   /* Google Translate element is injected via HTML — no dynamic lang-toggle needed */
 
@@ -265,7 +297,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       type: 'group', label: '브랜드',
       items: [
         { href: `${prefix}index.html#tech`, label: '기술력' },
-        { href: `${prefix}index.html#heritage`, label: '소스' },
+        { href: `${prefix}index.html#heritage`, label: '팔롬비니 이야기' },
         { href: `${prefix}index.html#faq`, label: 'FAQ' },
         { type: 'subgroup', label: ' PNS Lab', items: [
           { href: `${prefix}flavor-guide.html`, label: '드립백 취향 찾기' },
@@ -297,9 +329,9 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       items: [
         { href: `${prefix}b2b-lineup.html`, label: 'B2B 상품 라인업' },
         { href: `${prefix}custom-edition.html`, label: '드립백 OEM 주문' },
-        { href: `${prefix}b2b-bean.html`, label: '생두 원두 대량 주문' },
-        { href: `${prefix}film-custom.html`, label: '봉투 필름지 맞춤 주문' },
-        { href: `${prefix}b2b-film.html`, label: '봉투 필름지 생산 현장 보기' },
+        { href: `${prefix}b2b-bean.html`, label: '생두·원두 대량 주문' },
+        { href: `${prefix}film-custom.html`, label: '봉투·필름지 맞춤 주문' },
+        { href: `${prefix}b2b-film.html`, label: '봉투·필름지 생산 현장 보기' },
       ]
     },
     {
@@ -307,8 +339,8 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       items: [
         { href: `${prefix}contact.html`, label: '일반 문의' },
         { href: `${prefix}contact-drip.html`, label: 'B2B 드립백 문의' },
-        { href: `${prefix}contact-bean.html`, label: 'B2B 생두 원두 문의' },
-        { href: '#', label: 'B2B 봉투 필름지 문의', badge: '준비중' },
+        { href: `${prefix}contact-bean.html`, label: 'B2B 생두·원두 문의' },
+        { href: prefix + 'contact.html?type=film#form', label: 'B2B 봉투·필름지 문의' },
         { href: `${prefix}design-templates.html`, label: '디자인 템플릿 다운로드', accent: true },
       ]
     },
@@ -337,16 +369,21 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     </nav>
   `;
 
+  const menuStops = () => Array.from(panel.querySelectorAll('button, a[href]')).filter(el =>
+    !el.closest('.mobile-nav-group:not(.open) .mobile-nav-group-items, .mobile-nav-subgroup:not(.open) .mobile-nav-subgroup-items'));
   const setMenu = (open) => {
+    if (open === document.body.classList.contains('menu-open')) return;
     document.body.classList.toggle('menu-open', open);
     toggle.setAttribute('aria-expanded', String(open));
     toggle.setAttribute('aria-label', open ? '모바일 메뉴 닫기' : '모바일 메뉴 열기');
     if (open) {
       backdrop.removeAttribute('hidden');
       panel.removeAttribute('hidden');
+      menuStops()[0]?.focus();
     } else {
       backdrop.setAttribute('hidden', '');
       panel.setAttribute('hidden', '');
+      toggle.focus({preventScroll:true});
     }
   };
 
@@ -384,27 +421,41 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     link.addEventListener('click', () => setMenu(false));
   });
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') setMenu(false);
+    if (document.body.classList.contains('menu-open')) {
+      if (e.key === 'Escape') setMenu(false);
+      if (e.key === 'Tab') {
+        const stops = menuStops();
+        const next = stops.indexOf(document.activeElement) + (e.shiftKey ? -1 : 1);
+        e.preventDefault();
+        stops[(next + stops.length) % stops.length]?.focus();
+      }
+    }
+  });
+  siteHeader.querySelectorAll('.nav-item').forEach(item => {
+    item.addEventListener('keydown', e => {
+      if (e.key !== 'Escape') return;
+      item.classList.add('dismissed');
+      item.querySelector('a')?.focus();
+    });
+    item.addEventListener('focusout', e => {
+      if (!item.contains(e.relatedTarget)) item.classList.remove('dismissed');
+    });
+    item.addEventListener('mouseenter', () => item.classList.remove('dismissed'));
   });
   window.addEventListener('resize', () => {
     if (window.innerWidth > 1024) setMenu(false);
   });
 
   if (!/\/contact\.html$/.test(pathname)) {
-    const isMachinePage = /\/(?:sorting-|roasting-)?machines\//.test(pathname);
-    const isProductPage = /\/products\//.test(pathname);
-    const isListPage = /\/(?:products|(?:sorting-|roasting-)?machines)\/(?:index\.html)?$/.test(pathname);
-    const isProductsListPage = /\/products\/(?:index\.html)?$/.test(pathname);
-
     let secondaryLabel = '제품 보기';
     let secondaryHref = `${prefix}products/`;
 
     if (isMachinePage) {
       secondaryLabel = isListPage ? '홈으로' : '머신 보기';
-      secondaryHref = isListPage ? `${prefix}index.html` : './';
+      secondaryHref = isListPage ? prefix + 'index.html' : new URL('./', location.href).href;
     } else if (isProductPage) {
       secondaryLabel = '제품 보기';
-      secondaryHref = isProductsListPage ? '#productsCatalog' : `${prefix}products/`;
+      secondaryHref = isListPage ? '#productsCatalog' : `${prefix}products/`;
     }
 
     let sticky = document.querySelector('[data-mobile-sticky-cta]');
@@ -414,7 +465,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       sticky.setAttribute('data-mobile-sticky-cta', '');
       sticky.setAttribute('aria-label', '모바일 빠른 이동');
       sticky.innerHTML = `
-        <a class="btn btn-primary" href="${prefix}contact.html">문의하기</a>
+        <a class="btn btn-primary" href="${target ? target[0] : prefix + 'contact.html'}">${target ? target[1] : '문의하기'}</a>
         <a class="btn btn-ghost" href="${secondaryHref}">${secondaryLabel}</a>
       `;
       document.body.appendChild(sticky);
@@ -463,13 +514,13 @@ const translations = {
     'nav-buy-btn':   '네이버 스마트스토어 구매',
     'hero-eyebrow':  'Your Complete Coffee Partner',
     'hero-title':    '원두에서<br/>패키지까지,<br/>커피 브랜드를<br/>완성합니다.',
-    'hero-sub':      '1946년 이탈리아 <strong>Caffè Palombini</strong>의 로스팅 헤리티지와 국내 자체 생산 인프라를 결합한 원스톱 커피 솔루션.<br><strong>베트남 화산토 볼케이노 루비 원두</strong> 수입부터 드립백 OEM, 봉투 필름지, 패키징 장비까지.',
-    'hero-btn-buy':  '스마트스토어에서 바로 구매',
-    'hero-btn-b2b':  'B2B 파트너십 문의',
-    'badge-1':'이탈리아 원두','badge-2':'볼케이노 루비','badge-3':'커스텀 드립백','badge-4':'봉투 필름지','badge-5':'패키징 장비',
-    'stat-1':'Caffè Palombini<br/>이탈리아 로마 창업','stat-2':'패키징 장비<br/>라인업','stat-3':'커스텀 드립백<br/>최소 주문 수량','stat-4':'원두 → 드립백 → 필름지 → 장비<br/>올인원 솔루션',
+    'hero-sub':      '1946년 이탈리아 <strong>Caffè Palombini</strong>의 로스팅 헤리티지와 국내 자체 생산 인프라를 결합한 원스톱 커피 솔루션.<br><strong>베트남 화산토 볼케이노 루비 원두</strong> 수입부터 드립백 OEM, 봉투·필름지, 패키징 장비까지.',
+    'hero-btn-buy':  '스마트스토어에서 구매',
+    'hero-btn-b2b':  '드립백 제작 견적 문의',
+    'badge-1':'이탈리아 원두','badge-2':'볼케이노 루비','badge-3':'커스텀 드립백','badge-4':'봉투·필름지','badge-5':'패키징 장비',
+    'stat-1':'Caffè Palombini<br/>이탈리아 로마 창업','stat-2':'패키징 장비<br/>라인업','stat-3':'커스텀 드립백<br/>최소 수량 없음','stat-4':'원두 → 드립백 → 필름지 → 장비<br/>올인원 솔루션',
     'about-title':'About Us',
-    'about-lead':'<p>PNS 팔롬비니는 단순한 커피 브랜드가 아닙니다.</p><p>이탈리아 로마 <strong>Caffè Palombini(1946)</strong>의 로스팅 헤리티지와 베트남 화산토에서 자란 <strong>볼케이노 루비 원두</strong>,</p><p>그리고 국내 자체 생산 인프라를 결합하여 <strong>원두 수입부터 드립백 OEM, 봉투 필름지, 패키징 장비</strong>까지 —</p><p>커피 브랜드가 필요로 하는 모든 것을 <strong>하나의 파트너</strong>로 제공합니다.</p>',
+    'about-lead':'<p>PNS 팔롬비니는 단순한 커피 브랜드가 아닙니다.</p><p>이탈리아 로마 <strong>Caffè Palombini(1946)</strong>의 로스팅 헤리티지와 베트남 화산토에서 자란 <strong>볼케이노 루비 원두</strong>,</p><p>그리고 국내 자체 생산 인프라를 결합하여 <strong>원두 수입부터 드립백 OEM, 봉투·필름지, 패키징 장비</strong>까지 —</p><p>커피 브랜드가 필요로 하는 모든 것을 <strong>하나의 파트너</strong>로 제공합니다.</p>',
     'tech-title':'실버스킨을 99% 제거하는 기술',
     'tech-prob-title':'일반 로스팅의 한계','tech-sol-title':'Inside-Out: 센터 컷까지','tech-result-title':'결과: 컵에서 느껴지는 차이',
     'heritage-title':'Our Sources',
@@ -496,9 +547,9 @@ const translations = {
     'hero-title':    'From Bean<br/>to Package,<br/>We Complete<br/>Your Coffee Brand.',
     'hero-sub':      'A one-stop coffee solution combining the roasting heritage of Italy\'s <strong>Caffè Palombini (est. 1946)</strong> with domestic production infrastructure.<br>From <strong>Volcano Ruby bean</strong> import to drip bag OEM, coffee film, and packaging machines.',
     'hero-btn-buy':  'Buy on Naver Store',
-    'hero-btn-b2b':  'B2B Partnership Inquiry',
+    'hero-btn-b2b':  'Request a drip bag quote',
     'badge-1':'Italian Beans','badge-2':'Volcano Ruby','badge-3':'Custom Drip Bag','badge-4':'Coffee Film','badge-5':'Packaging Machines',
-    'stat-1':'Caffè Palombini<br/>Founded in Rome','stat-2':'Packaging Machine<br/>Lineup','stat-3':'Custom Drip Bag<br/>Min. Order Qty','stat-4':'Bean → Drip Bag → Film → Machine<br/>All-in-One Solution',
+    'stat-1':'Caffè Palombini<br/>Founded in Rome','stat-2':'Packaging Machine<br/>Lineup','stat-3':'Custom Drip Bag<br/>No minimum order','stat-4':'Bean → Drip Bag → Film → Machine<br/>All-in-One Solution',
     'about-title':'About Us',
     'about-lead':'<p>PNS Palombini is more than a coffee brand.</p><p>Combining the roasting heritage of Rome\'s <strong>Caffè Palombini (1946)</strong> with <strong>Volcano Ruby beans</strong> grown in Vietnamese volcanic soil,</p><p>and domestic production infrastructure — from <strong>bean import to drip bag OEM, coffee film, and packaging machines</strong> —</p><p>we provide everything a coffee brand needs through <strong>a single partner</strong>.</p>',
     'tech-title':'99% Silverskin Removal Technology',
@@ -675,7 +726,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const NAV_DROPDOWN_EN = {
     '기술력': 'Technology',
     '헤리티지': 'Sources',
-    '소스': 'Sources',
+    '팔롬비니 이야기': 'Palombini Story',
     'PNS 팔롬비니 상품 라인업': 'PNS Palombini Products',
     '협력사 상품 라인업': 'Partner Products',
     '계열사 상품 라인업': 'Partner Products',
@@ -685,13 +736,13 @@ document.addEventListener('DOMContentLoaded', () => {
     'B2B 상품 라인업': 'B2B Product Lineup',
     '드립백 OEM 주문': 'Drip Bag OEM',
     '드립백 생산 현장 보기': 'Drip Bag Production',
-    '생두 원두 대량 주문': 'Bulk Bean Order',
-    '봉투 필름지 맞춤 주문': 'Custom Coffee Film',
-    '봉투 필름지 생산 현장 보기': 'Film Production',
+    '생두·원두 대량 주문': 'Bulk Bean Order',
+    '봉투·필름지 맞춤 주문': 'Custom Coffee Film',
+    '봉투·필름지 생산 현장 보기': 'Film Production',
     '일반 문의': 'General Inquiry',
     'B2B 드립백 문의': 'B2B Drip Bag',
-    'B2B 생두 원두 문의': 'B2B Bean Inquiry',
-    'B2B 봉투 필름지 문의': 'B2B Film Inquiry',
+    'B2B 생두·원두 문의': 'B2B Bean Inquiry',
+    'B2B 봉투·필름지 문의': 'B2B Film Inquiry',
     '디자인 템플릿 다운로드': 'Design Templates',
     '드립백 취향 찾기': 'Find Your Style',
     '카페 메뉴': 'Café Menu',
@@ -853,4 +904,45 @@ document.addEventListener('DOMContentLoaded', () => {
   btn.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
+});
+
+
+function observePageVideos() {
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduced) document.querySelector('.hero-video')?.pause();
+  const videos = document.querySelectorAll('video[data-play]');
+  if (reduced || !('IntersectionObserver' in window)) {
+    videos.forEach(video => { video.controls = true; });
+    return;
+  }
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(({target, isIntersecting}) => {
+      if (isIntersecting) target.play().catch(() => { target.controls = true; });
+      else target.pause();
+    });
+  });
+  videos.forEach(video => observer.observe(video));
+}
+
+document.querySelectorAll('.hm-scroll').forEach((region, index) => {
+  const table = region.querySelector('table');
+  if (!table) return;
+  const heading = region.closest('section, article')?.querySelector('h2, h1');
+  const hint = document.createElement('p');
+  hint.className = 'hm-scroll-hint';
+  hint.id = 'scrollHint' + index;
+  hint.textContent = '옆으로 밀어 보세요';
+  region.before(hint);
+  region.tabIndex = 0;
+  region.setAttribute('role', 'region');
+  region.setAttribute('aria-label', (table.caption || heading)?.textContent.trim() || '비교표 ' + (index + 1));
+  function updateHint() {
+    hint.hidden = region.scrollWidth <= region.clientWidth;
+    if (hint.hidden) region.removeAttribute('aria-describedby');
+    else region.setAttribute('aria-describedby', hint.id);
+  }
+  updateHint();
+  const observer = new ResizeObserver(updateHint);
+  observer.observe(region);
+  observer.observe(table);
 });

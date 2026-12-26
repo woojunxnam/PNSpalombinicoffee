@@ -113,7 +113,8 @@ a:hover .nav-hover-wrap .nav-hover-en {
 }
 .btn:hover{ box-shadow: 0 10px 22px rgba(0,0,0,.10); }
 .btn:active{ transform: translateY(1px); }
-.btn-primary{ background: var(--accent); color:#fff; border-color: transparent; }
+.btn-primary{ background: #A4622B; color:#fff; border-color: transparent; }
+body:has(.hero-video) .btn-primary:not(:hover){ background:var(--accent); }
 .btn-primary:hover{ background: #A8642F; }
 .btn-ghost{ background: rgba(255,255,255,.65); }
 .btn-ghost:hover{ background:#fff; }
@@ -802,6 +803,7 @@ a:hover .nav-hover-wrap .nav-hover-en {
 }
 
 .nav-dropdown {
+  visibility: hidden;
   position: absolute;
   top: calc(100% + 8px);
   left: 50%;
@@ -818,15 +820,15 @@ a:hover .nav-hover-wrap .nav-hover-en {
   transition: opacity .15s ease .0s, transform .15s ease .0s;
   z-index: 200;
 }
-.nav-item:hover .nav-dropdown,
-.nav-item.open .nav-dropdown {
+.nav-item:not(.dismissed):is(:hover,:focus-within,.open) .nav-dropdown {
+  visibility: visible;
   opacity: 1;
   pointer-events: auto;
   transform: translateX(-50%) translateY(0);
   transition: opacity .15s ease, transform .15s ease;
 }
 /* 留덉슦?ㅺ? 踰쀬뼱????諛붾줈 ???ロ엳?꾨줉 */
-.nav-item:not(:hover) .nav-dropdown {
+.nav-item:not(:hover):not(:focus-within) .nav-dropdown {
   transition-delay: 150ms;
 }
 .nav-dropdown a {
@@ -1488,6 +1490,11 @@ body.translated-rtl { margin-top: 0 !important; top: 0 !important; }
 @media (max-width: 1200px) {
   .nav { font-size: 12px; }
   .nav a { padding: 8px 5px; }
+}
+@media (min-width:1025px) and (max-width:1160px){.header-actions .btn-primary{display:none}}
+@media (min-width:1161px) and (max-width:1200px){
+  .header-inner{gap:8px}
+  .header-actions{gap:6px}
 }
 @media (max-width: 1024px) {
   .nav { display: none; }
