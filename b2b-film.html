@@ -1,260 +1,35 @@
 <!doctype html>
 <html lang="ko">
 <head>
+  <meta charset="utf-8"/>
   <link rel="canonical" href="https://www.pnscoffee.com/b2b-film.html"/>
   <link rel="icon" href="/favicon.png" type="image/png">
-  <meta charset="utf-8"/>
-  <meta name="theme-color" content="#C07A3D"/>
+  <meta name="theme-color" content="#4B2C1C"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="description" content="PNS 팔롬비니 봉투 필름지 생산 현장 — 소재 선택부터 그라비어 인쇄, 납품까지. B2B 패키징 파트너십."/>
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.pnscoffee.com/b2b-film.html" />
-  <meta property="og:title" content="봉투 필름지 생산 현장 — PNS 팔롬비니" />
-  <meta property="og:description" content="PNS 팔롬비니 봉투 필름지 생산 현장 — 소재 선택부터 그라비어 인쇄, 납품까지. B2B 패키징 파트너십." />
-  <meta property="og:image" content="https://www.pnscoffee.com/assets/img/pns-logo-upscaled.png" />
-  <title>봉투 필름지 생산 현장 — PNS 팔롬비니</title>
+  <title>커피 봉투·드립백 필름지 생산 현장 | PNS 팔롬비니</title>
+  <meta name="description" content="커피 봉투와 드립백 필름지를 만드는 협력사 RC-PACK 공장의 인쇄, 가공, 검사 과정을 사진과 영상으로 소개합니다. 알루미늄 3겹과 나일론 2겹 재질의 차이도 확인하세요."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://www.pnscoffee.com/b2b-film.html"/>
+  <meta property="og:title" content="커피 봉투·드립백 필름지 생산 현장 | PNS 팔롬비니"/>
+  <meta property="og:description" content="커피 봉투와 드립백 필름지를 만드는 협력사 RC-PACK 공장의 인쇄, 가공, 검사 과정을 사진과 영상으로 소개합니다. 알루미늄 3겹과 나일론 2겹 재질의 차이도 확인하세요."/>
+  <meta property="og:image" content="https://www.pnscoffee.com/assets/img/web/film-09.webp"/>
+  <meta property="og:locale" content="ko_KR"/>
+  <link rel="alternate" type="application/rss+xml" title="PNS 팔롬비니 제작 가이드" href="https://www.pnscoffee.com/rss.xml"/>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
-  <style>
-    :root {
-      --bf-dark: #0d0d0d;
-      --bf-dark2: #131313;
-      --bf-dark3: #1a1a1a;
-      --bf-gold: #c9a96e;
-      --bf-gold-dim: rgba(201,169,110,0.15);
-      --bf-gold-border: rgba(201,169,110,0.25);
-      --bf-text: rgba(255,255,255,0.88);
-      --bf-muted: rgba(255,255,255,0.45);
-    }
-    body { background: var(--bf-dark); color: var(--bf-text); }
-
-    /* header dark override */
-    .site-header { background: rgba(13,13,13,0.94); backdrop-filter: blur(12px); }
-    .site-header .brand-name { color: #fff; }
-    .site-header .nav > a,
-    .site-header .nav .nav-item > a { color: rgba(255,255,255,0.8); }
-    .site-header .nav > a:hover,
-    .site-header .nav .nav-item > a:hover { color: var(--bf-gold); }
-    .site-header .nav-dropdown { background: #1a1a1a; border-color: rgba(255,255,255,0.08); }
-    .site-header .nav-dropdown a { color: rgba(255,255,255,0.75); }
-    .site-header .nav-dropdown a:hover { background: rgba(255,255,255,0.06); color: #fff; }
-
-    /* ── HERO ── */
-    .bf-hero {
-      position: relative;
-      min-height: 80vh;
-      display: flex;
-      align-items: center;
-      overflow: hidden;
-      padding: 100px 0 80px;
-    }
-    .bf-hero-video {
-      position: absolute; inset: 0;
-      width: 100%; height: 100%;
-      object-fit: cover;
-      opacity: 0.78;
-    }
-    .bf-hero-overlay {
-      position: absolute; inset: 0;
-      background: linear-gradient(160deg,
-        rgba(13,10,7,0.10) 0%,
-        rgba(12,8,5,0.22) 55%,
-        rgba(8,5,3,0.35) 100%);
-    }
-    .bf-hero .container { position: relative; z-index: 2; }
-    .bf-hero-eyebrow {
-      font-size: 11px; font-weight: 800; letter-spacing: 2.5px;
-      text-transform: uppercase; color: var(--bf-gold); margin-bottom: 16px;
-    }
-    .bf-hero h1 {
-      font-family: 'Noto Serif KR', serif;
-      font-size: clamp(2rem, 5vw, 3.2rem);
-      font-weight: 600; color: #fff; line-height: 1.3; margin: 0 0 14px;
-      text-shadow: 0 2px 12px rgba(0,0,0,.5), 0 1px 3px rgba(0,0,0,.3);
-    }
-    .bf-hero h1 span { color: var(--bf-gold); }
-    .bf-hero-sub {
-      font-size: clamp(1rem, 2.2vw, 1.35rem);
-      color: rgba(255,255,255,0.5); font-weight: 300; margin: 0 0 28px;
-    }
-    .bf-hero-desc {
-      font-size: 1.05rem; color: var(--bf-text);
-      max-width: 560px; line-height: 1.85; margin-bottom: 36px;
-      text-shadow: 0 1px 6px rgba(0,0,0,.4);
-    }
-    .bf-hero-badges {
-      display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 32px;
-    }
-    .bf-badge {
-      display: inline-flex; align-items: center; gap: 6px;
-      padding: 8px 16px; border-radius: 999px;
-      background: var(--bf-gold-dim); border: 1px solid var(--bf-gold-border);
-      color: var(--bf-gold); font-size: 13px; font-weight: 700;
-    }
-    .bf-hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-
-    /* ── SECTION COMMON ── */
-    .bf-section {
-      padding: 80px 0;
-      border-top: 1px solid rgba(255,255,255,0.06);
-    }
-    .bf-section-alt { background: var(--bf-dark2); }
-    .bf-eyebrow {
-      font-size: 11px; font-weight: 800; letter-spacing: 2px;
-      text-transform: uppercase; color: var(--bf-gold); margin-bottom: 12px;
-    }
-    .bf-title {
-      font-family: 'Noto Serif KR', serif;
-      font-size: clamp(1.5rem, 3.5vw, 2.2rem);
-      font-weight: 600; color: #fff; margin: 0 0 10px; line-height: 1.3;
-    }
-    .bf-subtitle {
-      font-size: 1rem; color: var(--bf-muted); margin-bottom: 40px;
-      max-width: 600px; line-height: 1.7;
-    }
-
-    /* ── FACILITY GRID ── */
-    .bf-facility-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-    }
-    .bf-facility-card {
-      position: relative; border-radius: 16px; overflow: hidden;
-      aspect-ratio: 16/10;
-    }
-    .bf-facility-card.wide { grid-column: span 2; }
-    .bf-facility-card img {
-      width: 100%; height: 100%; object-fit: cover;
-      transition: transform .4s ease;
-    }
-    .bf-facility-card:hover img { transform: scale(1.04); }
-    .bf-facility-caption {
-      position: absolute; bottom: 0; left: 0; right: 0;
-      padding: 14px 18px;
-      background: linear-gradient(transparent, rgba(0,0,0,0.75));
-      color: #fff; font-size: 13px; font-weight: 600;
-    }
-    @media (max-width: 768px) {
-      .bf-facility-grid { grid-template-columns: 1fr 1fr; }
-      .bf-facility-card.wide { grid-column: span 2; }
-    }
-    @media (max-width: 480px) {
-      .bf-facility-grid { grid-template-columns: 1fr; }
-      .bf-facility-card.wide { grid-column: span 1; }
-    }
-
-    /* ── MATERIAL LAYERS ── */
-    .bf-material-grid {
-      display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px;
-    }
-    .bf-material-card {
-      background: var(--bf-dark3); border: 1px solid rgba(255,255,255,0.08);
-      border-radius: 20px; padding: 36px 32px;
-    }
-    .bf-material-label {
-      font-size: 12px; font-weight: 800; letter-spacing: 1.5px;
-      color: var(--bf-gold); text-transform: uppercase; margin-bottom: 6px;
-    }
-    .bf-material-name {
-      font-family: 'Noto Serif KR', serif;
-      font-size: 1.3rem; font-weight: 600; color: #fff; margin-bottom: 14px;
-    }
-    .bf-material-desc {
-      font-size: 14px; color: var(--bf-muted); line-height: 1.8; margin-bottom: 20px;
-    }
-    .bf-layers {
-      display: flex; flex-direction: column; gap: 0;
-    }
-    .bf-layer {
-      display: flex; align-items: center; gap: 12px;
-      padding: 10px 16px;
-      border-left: 3px solid var(--bf-gold);
-    }
-    .bf-layer:nth-child(2) { border-left-color: #6BA3D6; }
-    .bf-layer:nth-child(3) { border-left-color: #8BC49E; }
-    .bf-layer-name { font-size: 14px; font-weight: 700; color: #fff; min-width: 100px; }
-    .bf-layer-role { font-size: 12.5px; color: var(--bf-muted); }
-    .bf-material-tags {
-      display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px;
-    }
-    .bf-mtag {
-      padding: 5px 12px; border-radius: 999px; font-size: 11.5px; font-weight: 700;
-      background: rgba(255,255,255,0.06); color: var(--bf-text);
-      border: 1px solid rgba(255,255,255,0.08);
-    }
-    @media (max-width: 768px) { .bf-material-grid { grid-template-columns: 1fr; } }
-
-    /* ── PROCESS STEPS ── */
-    .bf-steps {
-      display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px;
-      counter-reset: step;
-    }
-    .bf-step {
-      text-align: center; position: relative;
-      padding: 28px 16px;
-      background: var(--bf-dark3);
-      border: 1px solid rgba(255,255,255,0.06);
-      border-radius: 16px;
-      counter-increment: step;
-    }
-    .bf-step::before {
-      content: 'STEP 0' counter(step);
-      display: block; font-size: 10px; font-weight: 800;
-      letter-spacing: 1.5px; color: var(--bf-gold); margin-bottom: 10px;
-    }
-    .bf-step-icon { font-size: 32px; margin-bottom: 10px; }
-    .bf-step-title { font-size: 14px; font-weight: 700; color: #fff; margin-bottom: 6px; }
-    .bf-step-desc { font-size: 12px; color: var(--bf-muted); line-height: 1.6; }
-    @media (max-width: 900px) { .bf-steps { grid-template-columns: repeat(3, 1fr); } }
-    @media (max-width: 600px) { .bf-steps { grid-template-columns: repeat(2, 1fr); } }
-
-    /* ── WHY PNS ── */
-    .bf-why-grid {
-      display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;
-    }
-    .bf-why-card {
-      background: var(--bf-dark3); border: 1px solid rgba(255,255,255,0.06);
-      border-radius: 16px; padding: 32px 24px; text-align: center;
-    }
-    .bf-why-icon { font-size: 36px; margin-bottom: 12px; }
-    .bf-why-title { font-size: 15px; font-weight: 700; color: #fff; margin-bottom: 8px; }
-    .bf-why-desc { font-size: 13px; color: var(--bf-muted); line-height: 1.65; }
-    @media (max-width: 768px) { .bf-why-grid { grid-template-columns: repeat(2, 1fr); } }
-
-    /* ── CTA ── */
-    .bf-cta {
-      text-align: center; padding: 80px 24px;
-      background: linear-gradient(160deg, #1a1008, #2b1a0e);
-      border-radius: 24px;
-    }
-    .bf-cta h2 {
-      font-family: 'Noto Serif KR', serif;
-      font-size: clamp(1.5rem, 3vw, 2rem);
-      color: #fff; margin: 0 0 12px;
-    }
-    .bf-cta p {
-      font-size: 15px; color: rgba(255,255,255,0.6); margin-bottom: 28px;
-    }
-    .bf-cta-actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
-    /* Dark footer overrides */
-    .site-footer { border-top-color: rgba(255,255,255,0.08); }
-    .footer-col h4 { color: rgba(255,255,255,0.9); }
-    .footer-col a { color: rgba(255,255,255,0.5); }
-    .footer-col a:hover { color: var(--bf-gold); }
-    .footer-biz { border-color: rgba(255,255,255,0.08); }
-    .footer-biz p, .footer-biz strong { color: rgba(255,255,255,0.4) !important; }
-    .footer-bottom p { color: rgba(255,255,255,0.4); }
-    .footer-sub { color: rgba(255,255,255,0.25) !important; }
-  </style>
+  <link rel="stylesheet" href="assets/css/hm.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.pnscoffee.com/"}, {"@type": "ListItem", "position": 2, "name": "봉투·필름지", "item": "https://www.pnscoffee.com/film-custom.html"}, {"@type": "ListItem", "position": 3, "name": "생산 현장", "item": "https://www.pnscoffee.com/b2b-film.html"}]}</script>
 </head>
 <body>
-  <header class="site-header notranslate" translate="no" id="top">
+<header class="site-header notranslate" translate="no" id="top">
     <div class="container header-inner">
-      <a class="brand" href="index.html"><span class="brand-mark"><img src="assets/img/web/pns-logo-upscaled.webp" alt="PNS 팔롬비니 로고"/></span><span class="brand-name">PNS 팔롬비니</span></a>
+      <a class="brand" href="index.html#top" aria-label="홈으로">
+        <span class="brand-mark"><img src="assets/img/web/pns-logo-upscaled.webp" alt="PNS 팔롬비니 로고"/></span>
+        <span class="brand-name">PNS 팔롬비니</span>
+      </a>
+
       <nav class="nav notranslate" translate="no" aria-label="주요 메뉴">
         <div class="nav-item">
           <a href="index.html#about">브랜드</a>
@@ -274,7 +49,7 @@
           </div>
         </div>
         <div class="nav-item">
-          <a href="#">제품</a>
+          <a href="index.html#products">제품</a>
           <div class="nav-dropdown">
             <a href="products/">PNS &#xD314;&#xB86C;&#xBE44;&#xB2C8; &#xC0C1;&#xD488; &#xB77C;&#xC778;&#xC5C5;</a>
             <a href="lineup.html">&#xD611;&#xB825;&#xC0AC; &#xC0C1;&#xD488; &#xB77C;&#xC778;&#xC5C5;</a>
@@ -282,7 +57,7 @@
         </div>
         <a href="custom-edition.html">드립백 OEM 주문</a>
         <a href="products/volcano-ruby.html" class="nav-volcano">볼케이노 루비</a>
-        <div class="nav-item">
+                <div class="nav-item">
           <a href="machines/">자동화 장비</a>
           <div class="nav-dropdown">
             <a href="machines/">드립백·패키징 머신 라인업</a>
@@ -290,7 +65,7 @@
             <a href="roasting-machines/">로스팅 머신 라인업</a>
           </div>
         </div>
-        <div class="nav-item">
+<div class="nav-item">
           <a href="b2b-lineup.html">B2B</a>
           <div class="nav-dropdown">
             <a href="b2b-lineup.html">B2B 상품 라인업</a>
@@ -314,6 +89,7 @@
           </div></div>
         <a href="partners.html">고객·협력사</a>
       </nav>
+
       <div class="header-actions">
         <!-- 언어 토글 -->
         <div id="google_translate_element"></div>
@@ -322,241 +98,18 @@
           <button class="lang-btn" data-gtlang="en">EN</button>
           <button class="lang-btn" data-gtlang="zh-CN">中</button>
         </div>
+        <!-- 인스타그램 -->
         <a class="insta-link" href="https://www.instagram.com/palombini_eunhaeng" target="_blank" rel="noopener" aria-label="Instagram">
           <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
         </a>
-        <a class="btn btn-primary" href="contact.html">문의하기</a>
+        <a class="btn btn-primary" href="contact-drip.html">제작 문의</a>
       </div>
     </div>
   </header>
-
-  <main>
-
-    <!-- ── HERO ── -->
-    <section class="bf-hero">
-      <video class="bf-hero-video" autoplay muted loop playsinline>
-        <source src="assets/video/film-production.mp4" type="video/mp4"/>
-      </video>
-      <div class="bf-hero-overlay"></div>
-      <div class="container">
-        <div class="breadcrumb" style="margin-bottom:28px;">
-          <a href="index.html" style="color:var(--bf-muted);">홈</a><span class="breadcrumb-sep" style="color:var(--bf-muted);">›</span>
-          <a href="b2b.html" style="color:var(--bf-muted);">B2B</a><span class="breadcrumb-sep" style="color:var(--bf-muted);">›</span>
-          <span style="color:var(--bf-gold);">봉투 필름지 생산 현장</span>
-        </div>
-        <p class="bf-hero-eyebrow">Film &amp; Packaging Production</p>
-        <h1>브랜드의 가치를 담는<br/><span>패키징, 직접 생산합니다</span></h1>
-        <p class="bf-hero-sub">Food-Grade Film &amp; Pouch — OEM / ODM</p>
-        <p class="bf-hero-desc">
-          식품용 봉투·필름지의 소재 선택부터 그라비어 인쇄, 검수, 납품까지.<br/>
-          자체 생산 시설과 전문 파트너 공장을 통해 소량부터 대량까지 유연하게 대응합니다.
-        </p>
-        <div class="bf-hero-badges">
-          <span class="bf-badge">자체 생산 시설</span>
-          <span class="bf-badge">커스텀 인쇄</span>
-          <span class="bf-badge">소량 주문 가능</span>
-          <span class="bf-badge">식품 안전 기준</span>
-        </div>
-        <div class="bf-hero-actions">
-          <a class="btn btn-primary" href="contact.html">필름지 제작 문의 →</a>
-          <a class="btn btn-outline" href="#facility" style="border-color:rgba(255,255,255,0.3);color:#fff;">생산 시설 보기 ↓</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ── FACILITY ── -->
-    <section class="bf-section" id="facility">
-      <div class="container">
-        <p class="bf-eyebrow">Production Facility</p>
-        <h2 class="bf-title">최신 설비를 갖춘 클린룸 생산 환경</h2>
-        <p class="bf-subtitle">
-          식품 안전 기준을 충족하는 클린룸 시설에서 원단 보관, 그라비어 인쇄, 품질 검사, 출하까지 전 공정이 이루어집니다.
-        </p>
-        <div class="bf-facility-grid">
-          <div class="bf-facility-card wide">
-            <img src="assets/img/web/film-09.webp" alt="그라비어 인쇄기" loading="lazy"/>
-            <div class="bf-facility-caption">RC-PACK 그라비어 인쇄 라인 — 고정밀 다색 인쇄</div>
-          </div>
-          <div class="bf-facility-card">
-            <img src="assets/img/film-01.jpg" alt="원단 보관실" loading="lazy"/>
-            <div class="bf-facility-caption">클린룸 원단 보관실</div>
-          </div>
-          <div class="bf-facility-card">
-            <img src="assets/img/web/film-02.webp" alt="생산 라인" loading="lazy"/>
-            <div class="bf-facility-caption">대형 필름 생산 라인 전경</div>
-          </div>
-          <div class="bf-facility-card">
-            <img src="assets/img/web/film-03.webp" alt="품질 검사" loading="lazy"/>
-            <div class="bf-facility-caption">QC 품질 검사실</div>
-          </div>
-          <div class="bf-facility-card wide">
-            <img src="assets/img/film-08.jpg" alt="클린 복도" loading="lazy"/>
-            <div class="bf-facility-caption">방진·방습 관리 복도 — 식품 안전 동선</div>
-          </div>
-          <div class="bf-facility-card">
-            <img src="assets/img/web/film-07.webp" alt="환경 설비" loading="lazy"/>
-            <div class="bf-facility-caption">RTO 환경정화 설비</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ── MATERIAL GUIDE ── -->
-    <section class="bf-section bf-section-alt" id="material">
-      <div class="container">
-        <p class="bf-eyebrow">Material Guide</p>
-        <h2 class="bf-title">용도에 맞는 최적의 소재 구성</h2>
-        <p class="bf-subtitle">
-          내용물의 특성과 유통 조건에 따라 최적의 레이어 구조를 제안합니다.<br/>
-          방습, 차광, 산소 차단 — 원두의 맛과 향을 최대한 보존하는 소재를 선택하세요.
-        </p>
-        <div class="bf-material-grid">
-
-          <!-- 3-Layer -->
-          <div class="bf-material-card">
-            <p class="bf-material-label">Premium · 3 Layer</p>
-            <p class="bf-material-name">알루미늄 3겹 구조</p>
-            <p class="bf-material-desc">
-              최고 수준의 차단성. 로스팅 원두의 장기 보관에 최적화된 구조로,<br/>
-              빛·습기·산소를 완벽하게 차단하여 신선도를 극대화합니다.
-            </p>
-            <div class="bf-layers">
-              <div class="bf-layer">
-                <span class="bf-layer-name">PET</span>
-                <span class="bf-layer-role">외층 — 인쇄면, 내구성, 광택</span>
-              </div>
-              <div class="bf-layer">
-                <span class="bf-layer-name">Aluminium</span>
-                <span class="bf-layer-role">중층 — 완벽한 차광·방습·산소 차단</span>
-              </div>
-              <div class="bf-layer">
-                <span class="bf-layer-name">LLDPE</span>
-                <span class="bf-layer-role">내층 — 열접합(실링), 식품 직접 접촉</span>
-              </div>
-            </div>
-            <div class="bf-material-tags">
-              <span class="bf-mtag">완벽 차광</span>
-              <span class="bf-mtag">방습</span>
-              <span class="bf-mtag">산소 차단</span>
-              <span class="bf-mtag">원두 장기 보관</span>
-            </div>
-          </div>
-
-          <!-- 2-Layer -->
-          <div class="bf-material-card">
-            <p class="bf-material-label">Standard · 2 Layer</p>
-            <p class="bf-material-name">나일론 2겹 구조</p>
-            <p class="bf-material-desc">
-              가성비와 실용성을 갖춘 구조. 생두 보관이나 단기 유통 제품에 적합하며,<br/>
-              투명·반투명 제품으로 응용 가능합니다.
-            </p>
-            <div class="bf-layers">
-              <div class="bf-layer">
-                <span class="bf-layer-name">Nylon</span>
-                <span class="bf-layer-role">외층 — 내구성, 내열성, 인쇄 적합</span>
-              </div>
-              <div class="bf-layer">
-                <span class="bf-layer-name">LLDPE</span>
-                <span class="bf-layer-role">내층 — 열접합(실링), 식품 직접 접촉</span>
-              </div>
-            </div>
-            <div class="bf-material-tags">
-              <span class="bf-mtag">가성비</span>
-              <span class="bf-mtag">투명 가능</span>
-              <span class="bf-mtag">생두·단기 유통</span>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ── PROCESS ── -->
-    <section class="bf-section" id="process">
-      <div class="container">
-        <p class="bf-eyebrow">Production Process</p>
-        <h2 class="bf-title">5단계 원스톱 제작 프로세스</h2>
-        <p class="bf-subtitle">상담부터 납품까지, 전 과정을 직접 관리합니다.</p>
-        <div class="bf-steps">
-          <div class="bf-step">
-
-            <div class="bf-step-title">상담 · 컨설팅</div>
-            <div class="bf-step-desc">소재, 규격, 수량, 보관 조건 등<br/>스펙 맞춤 상담</div>
-          </div>
-          <div class="bf-step">
-
-            <div class="bf-step-title">디자인 · 시안</div>
-            <div class="bf-step-desc">인쇄 방식에 맞는<br/>색상·레이아웃 디자인 제작</div>
-          </div>
-          <div class="bf-step">
-
-            <div class="bf-step-title">시안 확인 · R&amp;D</div>
-            <div class="bf-step-desc">인쇄 시안 검토 및<br/>소재 적합성 테스트</div>
-          </div>
-          <div class="bf-step">
-
-            <div class="bf-step-title">그라비어 인쇄 · 제작</div>
-            <div class="bf-step-desc">고정밀 그라비어 인쇄<br/>원단 합지·슬리팅·제대</div>
-          </div>
-          <div class="bf-step">
-
-            <div class="bf-step-title">검수 · 납품</div>
-            <div class="bf-step-desc">QC 품질 검사 완료 후<br/>안전 포장하여 납품</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ── WHY PNS ── -->
-    <section class="bf-section bf-section-alt" id="why">
-      <div class="container">
-        <p class="bf-eyebrow">Why PNS</p>
-        <h2 class="bf-title">왜 PNS 팔롬비니인가?</h2>
-        <p class="bf-subtitle">드립백부터 필름지까지, 커피 패키징의 모든 것을 한곳에서.</p>
-        <div class="bf-why-grid">
-          <div class="bf-why-card">
-
-            <div class="bf-why-title">소량 주문 가능</div>
-            <div class="bf-why-desc">대형 업체와 달리 소규모 브랜드도 부담 없이 시작할 수 있는 유연한 MOQ</div>
-          </div>
-          <div class="bf-why-card">
-
-            <div class="bf-why-title">커스텀 디자인 인쇄</div>
-            <div class="bf-why-desc">브랜드 로고, 컬러, 레이아웃 — 원하는 디자인을 그대로 패키지에</div>
-          </div>
-          <div class="bf-why-card">
-
-            <div class="bf-why-title">원스톱 솔루션</div>
-            <div class="bf-why-desc">드립백 생산 + 봉투 필름지 + 원두 포장까지 하나의 파트너로 해결</div>
-          </div>
-          <div class="bf-why-card">
-
-            <div class="bf-why-title">식품 안전 인증</div>
-            <div class="bf-why-desc">클린룸 환경에서 생산, 식품 접촉 소재 기준 충족 및 QC 검수 완료</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ── CTA ── -->
-    <section class="bf-section" style="border:none;">
-      <div class="container">
-        <div class="bf-cta">
-          <p class="bf-eyebrow" style="margin-bottom:16px;">Get Started</p>
-          <h2>소재·규격·인쇄 사양을<br/>지금 바로 상담해보세요</h2>
-          <p>브랜드에 맞는 최적의 패키징을 함께 설계합니다.<br/>소량 샘플부터 대량 양산까지 편하게 문의해주세요.</p>
-          <div class="bf-cta-actions">
-            <a class="btn btn-primary" href="contact.html">문의하기 →</a>
-            <a class="btn btn-outline" href="mailto:skdngus77@naver.com" style="border-color:rgba(255,255,255,0.3);color:#fff;">이메일 보내기</a>
-            <a class="btn btn-outline" href="b2b.html" style="border-color:rgba(255,255,255,0.3);color:#fff;">← 드립백 생산 현장 보기</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="site-footer" style="background:var(--bf-dark);">
+<main class="hm">
+<section class="hm-top"><div class="w"><nav class="crumb" aria-label="현재 위치"><a href="index.html">홈</a> › <a href="film-custom.html">봉투·필름지</a> › <span>생산 현장</span></nav><div class="g"><div><h1>봉투·필름지 생산 현장<small>협력사 RC-PACK 공장</small></h1><p class="d">커피 봉투와 드립백 필름지는 포장재 제조사 RC-PACK과 함께 만듭니다. 재질과 규격 상담, 디자인 시안, 납품은 PNS 팔롬비니가 맡습니다.</p><div class="hm-acts"><a class="hm-btn" href="contact.html">봉투·필름지 견적 문의</a><a class="hm-link" href="film-custom.html">재질과 주문 수량 보기</a></div></div><video src="assets/video/web-film.mp4" poster="assets/img/web/web-film-poster.webp" muted loop playsinline preload="none" data-play aria-label="RC-PACK 공장에서 필름을 인쇄하고 봉투로 가공하는 모습" class="ph"></video></div></div></section><section class="hm-sec pale"><div class="w"><h2>공장 둘러보기</h2><ul class="hm-uses"><li><img src="assets/img/web/film-09.webp" alt="양쪽으로 인쇄기가 늘어선 RC-PACK 인쇄 라인" width="1440" height="710" loading="lazy"><h3>인쇄</h3><p>그라비어 인쇄기로 여러 색을 한 번에 인쇄합니다.</p></li><li><img src="assets/img/web/film-02.webp" alt="작업자들이 봉투 가공 설비를 다루는 모습" width="1440" height="810" loading="lazy"><h3>봉투 가공</h3><p>인쇄한 필름을 접고 붙여 봉투 모양으로 만듭니다.</p></li><li><img src="assets/img/web/film-03.webp" alt="작업자가 시험 장비로 필름을 검사하는 모습" width="1440" height="810" loading="lazy"><h3>품질 검사</h3><p>시험 장비로 필름 상태를 확인합니다.</p></li><li><img src="assets/img/web/film-01.webp" alt="창 너머로 보이는 필름 원단 보관실" width="1000" height="563" loading="lazy"><h3>원단 보관</h3><p>롤 원단을 분리된 공간에 보관합니다.</p></li><li><img src="assets/img/web/film-08.webp" alt="작업자가 원단을 옮기는 흰 복도" width="1000" height="563" loading="lazy"><h3>작업 통로</h3><p>원단이 지나는 길을 실내 통로로 이었습니다.</p></li><li><img src="assets/img/web/film-07.webp" alt="공장 밖에 설치된 배기 처리 설비" width="1440" height="960" loading="lazy"><h3>배기 처리</h3><p>인쇄할 때 나오는 가스를 처리하는 설비(RTO)입니다.</p></li></ul></div></section><section class="hm-sec"><div class="w"><h2>재질은 두 가지 구조가 기본입니다</h2><p class="lead">담을 내용물과 보관 기간에 맞춰 고릅니다.</p><div class="hm-scroll"><table class="hm-tbl wide"><thead><tr><td></td><th scope="col">알루미늄 3겹</th><th scope="col">나일론 2겹</th></tr></thead><tbody><tr><th scope="row">바깥쪽</th><td>PET. 인쇄가 선명하고 광택이 있음</td><td>나일론. 질기고 열에 강함</td></tr><tr><th scope="row">가운데</th><td>알루미늄. 빛, 습기, 산소를 막음</td><td>없음</td></tr><tr><th scope="row">안쪽</th><td>LLDPE. 열로 붙이는 면이자 식품에 닿는 면</td><td>LLDPE. 열로 붙이는 면이자 식품에 닿는 면</td></tr><tr><th scope="row">어울리는 용도</th><td>오래 보관하는 볶은 원두</td><td>생두, 빨리 판매하는 제품</td></tr><tr><th scope="row">투명 창</th><td>빛을 막기 위해 불투명</td><td>투명, 반투명 가능</td></tr></tbody></table></div></div></section><section class="hm-sec pale"><div class="w"><h2>주문부터 납품까지</h2><ol class="hm-steps hm-four"><li><b>상담</b>담을 내용물과 크기, 수량, 보관 기간을 듣고 재질을 제안합니다.</li><li><b>시안 확인</b>인쇄 방식에 맞춘 디자인 시안을 확인하고 고칩니다.</li><li><b>인쇄와 가공</b>시안이 확정되면 인쇄하고 봉투나 롤 필름으로 만듭니다.</li><li><b>검수와 납품</b>상태를 검사한 뒤 포장해 보내드립니다.</li></ol></div></section><section class="hm-ct" id="contact"><div class="w"><h2>어떤 봉투가 필요하신가요?</h2><p style="margin-top:14px">내용물과 크기, 수량을 알려주시면 재질과 가격을 안내해 드립니다.</p><a class="hm-btn" href="contact.html" style="background:#fff;color:#2B1D14;margin-top:28px">봉투·필름지 견적 문의</a> <a class="hm-link" href="tel:010-7754-5837" style="margin-left:20px">010-7754-5837</a></div></section>
+</main>
+<footer class="site-footer">
       <div class="container">
         <div class="footer-sitemap">
           <div class="footer-col">
@@ -596,30 +149,24 @@
         </div>
         <div class="footer-bottom">
           <p>© <span id="year"></span> PNS 팔롬비니. All rights reserved.</p>
-          <p class="footer-sub">원두에서 패키지까지 · Caffè Palombini Heritage · Volcano Ruby · Custom Drip Bag · Packaging Machines</p>
+          <p class="footer-sub" data-i18n="footer-sub">원두에서 패키지까지 · Caffè Palombini Heritage · Volcano Ruby · Custom Drip Bag · Packaging Machines</p>
         </div>
       </div>
     </footer>
-
-  <script src="assets/js/main.js"></script>
-  <button class="scroll-top" id="scrollTopBtn" aria-label="맨 위로 이동" title="맨 위로">
-    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
-         fill="none" stroke="currentColor" stroke-width="2.5"
-         stroke-linecap="round" stroke-linejoin="round">
-      <polyline points="18 15 12 9 6 15"/>
-    </svg>
-  </button>
-
-  <!-- Google Translate -->
-  <script>
-  function googleTranslateElementInit() {
-    new google.translate.TranslateElement({
-      pageLanguage: 'ko',
-      includedLanguages: 'en,zh-CN,zh-TW,ja,vi',
-      autoDisplay: false
-    }, 'google_translate_element');
-  }
-  </script>
+<script src="assets/js/main.js"></script>
+<script>
+(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('[data-play]').forEach(v=>v.controls=true);return}
+const o=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting?x.target.play().catch(()=>{}):x.target.pause()),{rootMargin:'100px'});document.querySelectorAll('[data-play]').forEach(v=>o.observe(v))})();
+</script>
+<script>
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+      pageLanguage: 'ko',
+      includedLanguages: 'en,zh-CN,zh-TW,ja,vi',
+      autoDisplay: false
+    }, 'google_translate_element');
+  }
+  </script>
   <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>

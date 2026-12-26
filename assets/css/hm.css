@@ -469,3 +469,19 @@ button.hm-btn{font-family:inherit;border:0;cursor:pointer}
   .hm-stk a{white-space:nowrap}
 }
 @media(max-width:560px){.hm-menu ul{grid-template-columns:minmax(0,1fr)}#sl label{grid-template-columns:8em 1fr 2.8em;gap:10px}}
+/* ── 템플릿 · 방침 ── */
+.hm-tp .tp{position:relative;background:#fff;aspect-ratio:1;display:grid;place-items:center;border:1px solid var(--rule)}
+.hm-tp .tp img{position:absolute;inset:12px;width:calc(100% - 24px);height:calc(100% - 24px);aspect-ratio:auto;object-fit:contain}
+.hm-tp .tp span{border:1px dashed #A89686;width:52%;aspect-ratio:104/131;display:grid;place-items:center;font-size:14px;color:var(--soft);white-space:nowrap}
+.hm-tp .hm-link{display:inline-block;margin:10px 8px 0 0}
+.hm-tp small{color:var(--soft)}
+.hm-steps li a{text-decoration:underline;text-underline-offset:4px}
+.hm-pv .b ul,.hm-pv .b p{font-size:17px;line-height:1.85;margin-top:14px}
+.hm-pv .b .meta{font-size:15px;margin:16px 0 28px}
+.hm-pv .hm-tbl{margin-top:18px}
+.hm-pv .hm-tbl thead th{font-size:16px}
+.hm-pv .box{background:var(--pale);padding:18px 20px;margin-top:18px;line-height:1.85}
+a[href^="tel:"]{white-space:nowrap}
+/* 버튼 옆 전화번호의 인라인 여백을 휴대폰에서 덮어씀 */
+@media(max-width:600px){.hm-btn+a[href^="tel:"]{display:table;margin:18px 0 0!important}}
+@media(max-width:600px){.hm-tp .tp span{width:72%}}
