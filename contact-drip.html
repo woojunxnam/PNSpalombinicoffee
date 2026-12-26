@@ -462,7 +462,7 @@
       var items = blendStr.split(',').map(function(s) {
         var p = s.split(':');
         return { id: p[0], pct: parseInt(p[1]) || 0 };
-      }).filter(function(x) { return x.id && x.pct > 0; });
+      }).filter(function(x) { return NAMES.hasOwnProperty(x.id) && x.pct > 0; });
 
       if (!items.length) return;
 

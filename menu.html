@@ -1,1076 +1,178 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="ko">
 <head>
   <meta charset="utf-8"/>
   <link rel="canonical" href="https://www.pnscoffee.com/menu.html"/>
-  
-  <meta name="theme-color" content="#C07A3D"/>
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <meta name="theme-color" content="#4B2C1C"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <title>카페 메뉴 — PNS 팔롬비니</title>
-  <meta name="description" content="PNS 팔롬비니 카페 메뉴. 이탈리아 팔롬비니 원두로 만든 에스프레소·드립 커피 라인업."/>
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.pnscoffee.com/menu.html" />
-  <meta property="og:title" content="카페 메뉴 — PNS 팔롬비니" />
-  <meta property="og:description" content="PNS 팔롬비니 카페 메뉴. 이탈리아 팔롬비니 원두로 만든 에스프레소·드립 커피 라인업." />
-  <meta property="og:image" content="https://www.pnscoffee.com/assets/img/pns-logo-upscaled.png" />
+  <title>대전 은행동 카페 메뉴 | 팔롬비니 홍보관</title>
+  <meta name="description" content="대전 은행동 팔롬비니 홍보관의 카페 메뉴입니다. 이탈리아 팔롬비니 원두로 내린 커피와 라떼, 에이드, 스무디, 차, 팥빙수, 젤라또, 케이크를 한국어, 영어, 중국어, 일본어, 베트남어로 볼 수 있습니다."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://www.pnscoffee.com/menu.html"/>
+  <meta property="og:title" content="대전 은행동 카페 메뉴 | 팔롬비니 홍보관"/>
+  <meta property="og:description" content="대전 은행동 팔롬비니 홍보관의 카페 메뉴입니다. 이탈리아 팔롬비니 원두로 내린 커피와 라떼, 에이드, 스무디, 차, 팥빙수, 젤라또, 케이크를 한국어, 영어, 중국어, 일본어, 베트남어로 볼 수 있습니다."/>
+  <meta property="og:image" content="https://www.pnscoffee.com/assets/img/web/scene-palombini.webp"/>
+  <meta property="og:locale" content="ko_KR"/>
+  <link rel="alternate" type="application/rss+xml" title="PNS 팔롬비니 제작 가이드" href="https://www.pnscoffee.com/rss.xml"/>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --bg:        #f7f3ee;
-      --bg2:       #ede8e0;
-      --card:      #ffffff;
-      --text:      #2b1d14;
-      --muted:     #7a6555;
-      --accent:    #c8aa6e;
-      --accent-dk: #a07840;
-      --line:      rgba(192,160,100,.18);
-      --shadow:    0 2px 12px rgba(43,29,20,.07);
-      --serif:     'Noto Serif KR', Georgia, serif;
-      --sans:      'Noto Sans KR', 'Noto Sans SC', 'Noto Sans JP', -apple-system, sans-serif;
-    }
-
-    body {
-      font-family: var(--sans);
-      background: var(--bg);
-      color: var(--text);
-      min-height: 100vh;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    /* ── HEADER ─────────────────────────────── */
-    .menu-header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(247,243,238,.97);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border-bottom: 1px solid var(--line);
-    }
-    .menu-header-inner {
-      max-width: 720px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      padding: 10px 16px;
-      gap: 10px;
-      min-height: 54px;
-    }
-
-    /* Brand — takes leftover space, never wraps */
-    .menu-brand {
-      flex: 1;
-      min-width: 0;            /* key: allows text-overflow to work */
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      gap: 1px;
-    }
-    .menu-brand-eyebrow {
-      font-size: 9px;
-      font-weight: 700;
-      letter-spacing: .13em;
-      text-transform: uppercase;
-      color: var(--accent-dk);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-    .menu-brand-name {
-      font-family: var(--serif);
-      font-size: 17px;
-      font-weight: 600;
-      color: var(--text);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      line-height: 1.2;
-    }
-
-    /* Controls — never shrinks */
-    .menu-header-controls {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-shrink: 0;
-    }
-    .menu-title-badge {
-      font-size: 10px;
-      font-weight: 800;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-      color: var(--accent);
-      background: rgba(200,170,110,.12);
-      border: 1px solid rgba(200,170,110,.28);
-      border-radius: 6px;
-      padding: 3px 8px;
-      white-space: nowrap;
-    }
-
-    /* ── LANG BAR ────────────────────────────── */
-    .lang-bar {
-      background: rgba(247,243,238,.97);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--line);
-      padding: 7px 14px;
-    }
-    .lang-bar-inner {
-      max-width: 720px;
-      margin: 0 auto;
-      display: flex;
-      justify-content: center;
-    }
-
-    /* ── LANG SWITCHER ───────────────────────── */
-    .lang-switcher {
-      display: flex;
-      gap: 2px;
-      background: var(--bg2);
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      padding: 3px;
-    }
-    .lang-btn {
-      padding: 4px 9px;
-      border-radius: 999px;
-      border: none;
-      background: transparent;
-      font-size: 11px;
-      font-weight: 600;
-      color: var(--muted);
-      cursor: pointer;
-      transition: background .15s, color .15s, opacity .15s;
-      font-family: var(--sans);
-      white-space: nowrap;
-    }
-    .lang-btn.active {
-      background: var(--card);
-      color: var(--text);
-      box-shadow: 0 1px 4px rgba(43,29,20,.10);
-    }
-    .lang-btn .flag { font-size: 12px; line-height: 1; }
-    .lang-btn.unavailable {
-      opacity: .4;
-      cursor: not-allowed;
-    }
-
-    /* ── CATEGORY NAV ───────────────────────── */
-    .cat-nav {
-      position: sticky;
-      /* top set dynamically by JS */
-      z-index: 90;
-      background: rgba(247,243,238,.97);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--line);
-      overflow-x: auto;
-      scrollbar-width: none;
-      -webkit-overflow-scrolling: touch;
-    }
-    .cat-nav::-webkit-scrollbar { display: none; }
-    .cat-nav-inner {
-      display: flex;
-      gap: 5px;
-      padding: 7px 14px;
-      white-space: nowrap;
-      max-width: 720px;
-      margin: 0 auto;
-    }
-    .cat-nav-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      padding: 5px 12px;
-      border-radius: 999px;
-      border: 1px solid transparent;
-      background: transparent;
-      font-size: 12px;
-      font-weight: 500;
-      color: var(--muted);
-      cursor: pointer;
-      transition: all .15s;
-      font-family: var(--sans);
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-    .cat-nav-btn:hover:not(.active) {
-      background: var(--bg2);
-      color: var(--text);
-    }
-    .cat-nav-btn.active {
-      background: var(--text);
-      border-color: var(--text);
-      color: #fff;
-      font-weight: 600;
-    }
-
-    /* ── MENU BODY ──────────────────────────── */
-    .menu-body {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 18px 14px 80px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    /* ── CATEGORY SECTION ───────────────────── */
-    .cat-section {
-      background: var(--card);
-      border-radius: 16px;
-      border: 1px solid var(--line);
-      overflow: hidden;
-      box-shadow: var(--shadow);
-      /* scroll-margin-top set dynamically */
-    }
-    .cat-head {
-      display: flex;
-      align-items: center;
-      gap: 9px;
-      padding: 14px 18px;
-      border-bottom: 1px solid var(--line);
-      background: linear-gradient(135deg, rgba(200,170,110,.07), transparent 60%);
-    }
-    .cat-icon { font-size: 18px; line-height: 1; flex-shrink: 0; }
-    .cat-name {
-      font-family: var(--serif);
-      font-size: 16px;
-      font-weight: 600;
-      color: var(--text);
-    }
-    .cat-badge {
-      font-size: 9px;
-      font-weight: 600;
-      color: var(--accent-dk);
-      background: rgba(200,170,110,.10);
-      border: 1px solid rgba(200,170,110,.22);
-      border-radius: 6px;
-      padding: 2px 7px;
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-    .cat-count {
-      margin-left: auto;
-      font-size: 10px;
-      font-weight: 600;
-      color: var(--muted);
-      background: var(--bg);
-      padding: 2px 7px;
-      border-radius: 999px;
-      border: 1px solid var(--line);
-      flex-shrink: 0;
-    }
-
-    /* ── ITEM GRID ──────────────────────────── */
-    .item-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-    }
-    .item-grid.col-1 { grid-template-columns: 1fr; }
-
-    .menu-item {
-      padding: 10px 18px;
-      font-size: 13.5px;
-      color: var(--text);
-      border-bottom: 1px solid rgba(192,160,100,.07);
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      line-height: 1.4;
-    }
-    .menu-item::before {
-      content: '';
-      width: 3.5px;
-      height: 3.5px;
-      border-radius: 50%;
-      background: var(--accent);
-      opacity: .55;
-      flex-shrink: 0;
-    }
-    .menu-item.group-label {
-      font-size: 10.5px;
-      font-weight: 700;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      color: var(--accent-dk);
-      background: rgba(200,170,110,.06);
-      padding-top: 11px;
-      border-top: 1px solid var(--line);
-      grid-column: 1 / -1;
-    }
-    .menu-item.group-label::before { display: none; }
-
-    /* ── GELATO NOTE ────────────────────────── */
-    .cat-note {
-      padding: 11px 18px 14px;
-      background: var(--bg);
-      border-top: 1px solid var(--line);
-    }
-    .cat-note-label {
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: .10em;
-      text-transform: uppercase;
-      color: var(--accent-dk);
-      margin-bottom: 7px;
-    }
-    .flavor-chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 5px;
-    }
-    .flavor-chip {
-      padding: 3px 9px;
-      border-radius: 999px;
-      background: var(--card);
-      border: 1px solid var(--line);
-      font-size: 11.5px;
-      color: var(--text);
-    }
-
-    /* ── FOOTER ─────────────────────────────── */
-    .menu-footer {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 8px 14px 48px;
-    }
-    .menu-footer-inner {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      padding: 16px 18px;
-      text-align: center;
-    }
-    .footer-brand {
-      font-family: var(--serif);
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--text);
-      margin-bottom: 4px;
-    }
-    .footer-note { font-size: 11px; color: var(--muted); line-height: 1.7; }
-
-    /* ── TOAST ──────────────────────────────── */
-    .toast {
-      position: fixed;
-      bottom: 28px;
-      left: 50%;
-      transform: translateX(-50%) translateY(60px);
-      background: rgba(43,29,20,.92);
-      color: #fff;
-      font-size: 13px;
-      font-weight: 500;
-      padding: 10px 20px;
-      border-radius: 999px;
-      opacity: 0;
-      transition: transform .22s, opacity .22s;
-      pointer-events: none;
-      z-index: 999;
-      white-space: nowrap;
-      backdrop-filter: blur(8px);
-    }
-    .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
-
-    /* ── TEMP BADGES ───────────────────────── */
-    .temp-tags { margin-left: auto; display: flex; gap: 2px; flex-shrink: 0; }
-    .temp-tag {
-      font-size: 8.5px;
-      font-weight: 800;
-      letter-spacing: .03em;
-      border-radius: 3px;
-      padding: 1px 4px;
-      line-height: 1.4;
-    }
-    .temp-tag.hot  { color: #b8452a; background: rgba(184,69,42,.10); }
-    .temp-tag.ice  { color: #2a7ab8; background: rgba(42,122,184,.10); }
-
-    /* ── KOREAN SUB-NAME ───────────────────── */
-    .ko-sub {
-      font-size: 11px;
-      color: var(--muted);
-      font-weight: 400;
-    }
-
-    /* ── RESPONSIVE ─────────────────────────── */
-    @media (max-width: 400px) {
-      .lang-btn { padding: 4px 7px; font-size: 10.5px; }
-      .menu-brand-eyebrow { display: none; }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/hm.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Menu", "name": "팔롬비니 홍보관 카페 메뉴", "inLanguage": "ko", "hasMenuSection": [{"@type": "MenuSection", "name": "커피", "hasMenuItem": [{"@type": "MenuItem", "name": "에스프레소"}, {"@type": "MenuItem", "name": "에스프레소 마키아토"}, {"@type": "MenuItem", "name": "에스프레소 콘파냐"}, {"@type": "MenuItem", "name": "아메리카노"}, {"@type": "MenuItem", "name": "헤이즐넛 커피"}, {"@type": "MenuItem", "name": "카푸치노"}, {"@type": "MenuItem", "name": "카페라떼"}, {"@type": "MenuItem", "name": "바닐라라떼"}, {"@type": "MenuItem", "name": "카라멜마키아또"}, {"@type": "MenuItem", "name": "카페모카"}, {"@type": "MenuItem", "name": "민트모카라떼"}, {"@type": "MenuItem", "name": "연유라떼"}, {"@type": "MenuItem", "name": "헤이즐넛 라떼"}, {"@type": "MenuItem", "name": "아인슈페너"}, {"@type": "MenuItem", "name": "아포카토"}, {"@type": "MenuItem", "name": "이탈리안 커피"}, {"@type": "MenuItem", "name": "사케라또"}, {"@type": "MenuItem", "name": "드림아이스커피"}, {"@type": "MenuItem", "name": "깔루아라떼"}]}, {"@type": "MenuSection", "name": "라떼 (논커피)", "hasMenuItem": [{"@type": "MenuItem", "name": "고구마라떼"}, {"@type": "MenuItem", "name": "블루베리라떼"}, {"@type": "MenuItem", "name": "초콜렛라떼"}, {"@type": "MenuItem", "name": "민트초콜렛라떼"}, {"@type": "MenuItem", "name": "제주말차라떼"}, {"@type": "MenuItem", "name": "오곡라떼"}, {"@type": "MenuItem", "name": "밀크티"}, {"@type": "MenuItem", "name": "딸기밀크라떼"}, {"@type": "MenuItem", "name": "복숭아라떼"}, {"@type": "MenuItem", "name": "멜론라떼"}, {"@type": "MenuItem", "name": "체리라또"}, {"@type": "MenuItem", "name": "블랙 펄 밀크티"}]}, {"@type": "MenuSection", "name": "에이드", "hasMenuItem": [{"@type": "MenuItem", "name": "레몬에이드"}, {"@type": "MenuItem", "name": "블루레몬에이드"}, {"@type": "MenuItem", "name": "오렌지에이드"}, {"@type": "MenuItem", "name": "자몽에이드"}, {"@type": "MenuItem", "name": "청포도에이드"}, {"@type": "MenuItem", "name": "복숭아에이드"}, {"@type": "MenuItem", "name": "멜론에이드"}]}, {"@type": "MenuSection", "name": "스무디", "hasMenuItem": [{"@type": "MenuItem", "name": "요거트 스무디"}, {"@type": "MenuItem", "name": "망고 스무디"}, {"@type": "MenuItem", "name": "딸기 스무디"}, {"@type": "MenuItem", "name": "키위 스무디"}, {"@type": "MenuItem", "name": "홍시 스무디"}, {"@type": "MenuItem", "name": "믹스블루베리 스무디"}, {"@type": "MenuItem", "name": "바닐라 팔로치노"}, {"@type": "MenuItem", "name": "모카 팔로치노"}, {"@type": "MenuItem", "name": "민트초코 팔로치노"}, {"@type": "MenuItem", "name": "제주말차 팔로치노"}, {"@type": "MenuItem", "name": "쿠앤크 팔로치노"}]}, {"@type": "MenuSection", "name": "과일차", "hasMenuItem": [{"@type": "MenuItem", "name": "히비스커스 트로피칼"}, {"@type": "MenuItem", "name": "자스민 자몽"}, {"@type": "MenuItem", "name": "레몬 홍차"}, {"@type": "MenuItem", "name": "오미자 유자"}, {"@type": "MenuItem", "name": "오미자 자몽"}, {"@type": "MenuItem", "name": "자몽차"}, {"@type": "MenuItem", "name": "유자차"}, {"@type": "MenuItem", "name": "레몬차"}, {"@type": "MenuItem", "name": "생강차"}, {"@type": "MenuItem", "name": "대추차"}]}, {"@type": "MenuSection", "name": "아이스티", "hasMenuItem": [{"@type": "MenuItem", "name": "복숭아 아이스티"}, {"@type": "MenuItem", "name": "레몬 아이스티"}, {"@type": "MenuItem", "name": "망고 아이스티"}, {"@type": "MenuItem", "name": "석류 아이스티"}, {"@type": "MenuItem", "name": "아샷추"}]}, {"@type": "MenuSection", "name": "홍차", "hasMenuItem": [{"@type": "MenuItem", "name": "다즐링"}, {"@type": "MenuItem", "name": "얼그레이"}, {"@type": "MenuItem", "name": "잉글리시 브렉퍼스트"}]}, {"@type": "MenuSection", "name": "허브차", "hasMenuItem": [{"@type": "MenuItem", "name": "캐모마일"}, {"@type": "MenuItem", "name": "페퍼민트"}, {"@type": "MenuItem", "name": "루이보스"}, {"@type": "MenuItem", "name": "페어엘렌느"}]}, {"@type": "MenuSection", "name": "팥빙수", "hasMenuItem": [{"@type": "MenuItem", "name": "밀크팥빙수"}, {"@type": "MenuItem", "name": "커피빙수"}, {"@type": "MenuItem", "name": "딸기빙수"}, {"@type": "MenuItem", "name": "자몽빙수"}, {"@type": "MenuItem", "name": "오렌지빙수"}, {"@type": "MenuItem", "name": "망고빙수"}, {"@type": "MenuItem", "name": "블루베리빙수"}, {"@type": "MenuItem", "name": "녹차빙수"}, {"@type": "MenuItem", "name": "초코빙수"}]}, {"@type": "MenuSection", "name": "젤라또", "hasMenuItem": [{"@type": "MenuItem", "name": "젤라또 싱글"}, {"@type": "MenuItem", "name": "젤라또 더블"}, {"@type": "MenuItem", "name": "젤라또 미디움"}, {"@type": "MenuItem", "name": "젤라또 라지"}]}, {"@type": "MenuSection", "name": "디저트", "hasMenuItem": [{"@type": "MenuItem", "name": "갈릭브레드"}, {"@type": "MenuItem", "name": "허니브레드"}, {"@type": "MenuItem", "name": "모카번"}, {"@type": "MenuItem", "name": "초코머핀"}]}, {"@type": "MenuSection", "name": "케이크", "hasMenuItem": [{"@type": "MenuItem", "name": "치즈 케이크"}, {"@type": "MenuItem", "name": "티라미수 케이크"}, {"@type": "MenuItem", "name": "아몬드초코 케이크"}, {"@type": "MenuItem", "name": "두바이악마초콜렛 케이크"}, {"@type": "MenuItem", "name": "레드벨벳 케이크"}, {"@type": "MenuItem", "name": "깔루아마키아또 케이크"}, {"@type": "MenuItem", "name": "생크림 초코 케이크"}]}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.pnscoffee.com/"}, {"@type": "ListItem", "position": 2, "name": "카페 메뉴", "item": "https://www.pnscoffee.com/menu.html"}]}</script>
 </head>
 <body>
+<header class="site-header notranslate" translate="no" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html#top" aria-label="홈으로">
+        <span class="brand-mark"><img src="assets/img/web/pns-logo-upscaled.webp" alt="PNS 팔롬비니 로고"/></span>
+        <span class="brand-name">PNS 팔롬비니</span>
+      </a>
 
-  <!-- HEADER -->
-  <header class="menu-header" id="menuHeader">
-    <div class="menu-header-inner">
-      <div class="menu-brand">
-        <span class="menu-brand-eyebrow">CAFFÈ PALOMBINI · DAL 1946</span>
-        <span class="menu-brand-name" id="headerBrandName">PNS 팔롬비니</span>
-      </div>
-      <div class="menu-header-controls">
-        <a href="menu-random.html" class="menu-title-badge" id="menuBadge" style="text-decoration:none;">🎲 PICK</a>
+      <nav class="nav notranslate" translate="no" aria-label="주요 메뉴">
+        <div class="nav-item">
+          <a href="index.html#about">브랜드</a>
+          <div class="nav-dropdown">
+            <a href="index.html#tech">기술력</a>
+            <a href="index.html#heritage">소스</a>
+            <a href="index.html#faq">FAQ</a>
+            <div class="nav-sub-group">
+              <a class="nav-sub-trigger">PNS Lab <svg class="nav-sub-arrow" width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 2 7 5 3 8"/></svg></a>
+              <div class="nav-sub-menu">
+                <a href="flavor-guide.html">드립백 취향 찾기</a>
+                <a href="flavor-lab.html">Flavor-Color Lab</a>
+                <a href="menu.html">카페 메뉴</a>
+                <a href="game/">커피나무 키우기 <span class="nav-badge-small">BETA</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="index.html#products">제품</a>
+          <div class="nav-dropdown">
+            <a href="products/">PNS &#xD314;&#xB86C;&#xBE44;&#xB2C8; &#xC0C1;&#xD488; &#xB77C;&#xC778;&#xC5C5;</a>
+            <a href="lineup.html">&#xD611;&#xB825;&#xC0AC; &#xC0C1;&#xD488; &#xB77C;&#xC778;&#xC5C5;</a>
+          </div>
+        </div>
+        <a href="custom-edition.html">드립백 OEM 주문</a>
+        <a href="products/volcano-ruby.html" class="nav-volcano">볼케이노 루비</a>
+                <div class="nav-item">
+          <a href="machines/">자동화 장비</a>
+          <div class="nav-dropdown">
+            <a href="machines/">드립백·패키징 머신 라인업</a>
+            <a href="sorting-machines/">선별기 머신 라인업</a>
+            <a href="roasting-machines/">로스팅 머신 라인업</a>
+          </div>
+        </div>
+<div class="nav-item">
+          <a href="b2b-lineup.html">B2B</a>
+          <div class="nav-dropdown">
+            <a href="b2b-lineup.html">B2B 상품 라인업</a>
+            <div class="nav-dropdown-label">드립백 B2B</div>
+            <a href="custom-edition.html">드립백 OEM 주문</a>
+            <a href="b2b.html" style="display:none">드립백 생산 현장 보기</a>
+            <div class="nav-dropdown-label">원두 생두 B2B</div>
+            <a href="b2b-bean.html">생두 원두 대량 주문</a>
+            <div class="nav-dropdown-label">봉투 필름지 B2B</div>
+            <a href="film-custom.html">봉투 필름지 맞춤 주문</a>
+            <a href="b2b-film.html">봉투 필름지 생산 현장 보기</a>
+          </div>
+        </div>
+        <div class="nav-item"><a href="contact.html">문의</a><div class="nav-dropdown">
+            <a href="contact.html">일반 문의</a>
+            <a href="contact-drip.html">B2B 드립백 문의</a>
+            <a href="contact-bean.html">B2B 생두 원두 문의</a>
+            <a href="#" style="opacity:.5">B2B 봉투 필름지 문의 <span style="font-size:10px;background:var(--muted);color:#fff;padding:1px 5px;border-radius:4px;margin-left:3px;">준비중</span></a>
+            <div class="nav-dropdown-label">디자인 리소스</div>
+            <a href="design-templates.html" style="color:var(--accent)">디자인 템플릿 다운로드</a>
+          </div></div>
+        <a href="partners.html">고객·협력사</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- 언어 토글 -->
+        <div id="google_translate_element"></div>
+        <div class="lang-toggle" role="group" aria-label="언어 선택">
+          <button class="lang-btn active" data-gtlang="ko">KO</button>
+          <button class="lang-btn" data-gtlang="en">EN</button>
+          <button class="lang-btn" data-gtlang="zh-CN">中</button>
+        </div>
+        <!-- 인스타그램 -->
+        <a class="insta-link" href="https://www.instagram.com/palombini_eunhaeng" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a class="btn btn-primary" href="contact-drip.html">제작 문의</a>
       </div>
     </div>
   </header>
-
-  <!-- LANG SWITCHER BAR -->
-  <div class="lang-bar" id="langBar">
-    <div class="lang-bar-inner">
-      <div class="lang-switcher" id="langSwitcher">
-        <button class="lang-btn active" data-lang="ko"><span class="flag">🇰🇷</span> 한국어</button>
-        <button class="lang-btn" data-lang="en"><span class="flag">🇺🇸</span> EN</button>
-        <button class="lang-btn" data-lang="zh"><span class="flag">🇨🇳</span> 中</button>
-        <button class="lang-btn" data-lang="ja"><span class="flag">🇯🇵</span> 日</button>
-        <button class="lang-btn" data-lang="vi"><span class="flag">🇻🇳</span> VI</button>
+<main class="hm">
+<section class="hm-top" style="padding-bottom:clamp(20px,3vw,36px)"><div class="w"><nav class="crumb" aria-label="현재 위치"><a href="index.html">홈</a> › <span>카페 메뉴</span></nav><h1><span data-t>카페 메뉴</span><small>팔롬비니 홍보관 · 대전 은행동</small></h1><div class="hm-tabs notranslate" translate="no" id="lang" role="group" aria-label="메뉴판 언어"><button type="button" data-l="ko" lang="ko" aria-pressed="true">한국어</button><button type="button" data-l="en" lang="en" aria-pressed="false">English</button><button type="button" data-l="zh" lang="zh" aria-pressed="false">中文</button><button type="button" data-l="ja" lang="ja" aria-pressed="false">日本語</button><button type="button" data-l="vi" lang="vi" aria-pressed="false">Tiếng Việt</button></div><p>고르기 어려우시면 <a class="hm-link" href="menu-random.html">메뉴 추천받기</a></p></div></section>
+<nav class="hm-jump hm-stk" aria-label="메뉴 종류"><div class="w"><a href="menu.html#m-coffee" data-t>커피</a><a href="menu.html#m-latte" data-t>라떼 (논커피)</a><a href="menu.html#m-ade" data-t>에이드</a><a href="menu.html#m-smoothie" data-t>스무디</a><a href="menu.html#m-fruittea" data-t>과일차</a><a href="menu.html#m-icedtea" data-t>아이스티</a><a href="menu.html#m-blacktea" data-t>홍차</a><a href="menu.html#m-herbtea" data-t>허브차</a><a href="menu.html#m-bingsu" data-t>팥빙수</a><a href="menu.html#m-gelato" data-t>젤라또</a><a href="menu.html#m-dessert" data-t>디저트</a><a href="menu.html#m-cake" data-t>케이크</a></div></nav>
+<div class="w hm-menu"><section id="m-coffee"><div><h2 data-t>커피</h2><p data-t>디카페인 가능</p></div><div><ul><li><span data-t>에스프레소</span><small>HOT</small></li><li><span data-t>에스프레소 마키아토</span><small>HOT</small></li><li><span data-t>에스프레소 콘파냐</span><small>HOT</small></li><li><span data-t>아메리카노</span><small>HOT · ICE</small></li><li><span data-t>헤이즐넛 커피</span><small>HOT · ICE</small></li><li><span data-t>카푸치노</span><small>HOT · ICE</small></li><li><span data-t>카페라떼</span><small>HOT · ICE</small></li><li><span data-t>바닐라라떼</span><small>HOT · ICE</small></li><li><span data-t>카라멜마키아또</span><small>HOT · ICE</small></li><li><span data-t>카페모카</span><small>HOT · ICE</small></li><li><span data-t>민트모카라떼</span><small>HOT · ICE</small></li><li><span data-t>연유라떼</span><small>HOT · ICE</small></li><li><span data-t>헤이즐넛 라떼</span><small>HOT · ICE</small></li><li><span data-t>아인슈페너</span><small>HOT · ICE</small></li><li><span data-t>아포카토</span><small>ICE</small></li><li><span data-t>이탈리안 커피</span><small>HOT · ICE</small></li><li><span data-t>사케라또</span><small>ICE</small></li><li><span data-t>드림아이스커피</span><small>ICE</small></li><li><span data-t>깔루아라떼</span><small>HOT · ICE</small></li></ul></div></section><section id="m-latte"><div><h2 data-t>라떼 (논커피)</h2></div><div><ul><li><span data-t>고구마라떼</span><small>HOT · ICE</small></li><li><span data-t>블루베리라떼</span><small>HOT · ICE</small></li><li><span data-t>초콜렛라떼</span><small>HOT · ICE</small></li><li><span data-t>민트초콜렛라떼</span><small>HOT · ICE</small></li><li><span data-t>제주말차라떼</span><small>HOT · ICE</small></li><li><span data-t>오곡라떼</span><small>HOT · ICE</small></li><li><span data-t>밀크티</span><small>HOT · ICE</small></li><li><span data-t>딸기밀크라떼</span><small>ICE</small></li><li><span data-t>복숭아라떼</span><small>ICE</small></li><li><span data-t>멜론라떼</span><small>ICE</small></li><li><span data-t>체리라또</span><small>ICE</small></li><li><span data-t>블랙 펄 밀크티</span><small>ICE</small></li></ul></div></section><section id="m-ade"><div><h2 data-t>에이드</h2></div><div><ul><li><span data-t>레몬에이드</span><small>ICE</small></li><li><span data-t>블루레몬에이드</span><small>ICE</small></li><li><span data-t>오렌지에이드</span><small>ICE</small></li><li><span data-t>자몽에이드</span><small>ICE</small></li><li><span data-t>청포도에이드</span><small>ICE</small></li><li><span data-t>복숭아에이드</span><small>ICE</small></li><li><span data-t>멜론에이드</span><small>ICE</small></li></ul></div></section><section id="m-smoothie"><div><h2 data-t>스무디</h2></div><div><h3 data-t>스무디</h3><ul><li><span data-t>요거트 스무디</span><small>ICE</small></li><li><span data-t>망고 스무디</span><small>ICE</small></li><li><span data-t>딸기 스무디</span><small>ICE</small></li><li><span data-t>키위 스무디</span><small>ICE</small></li><li><span data-t>홍시 스무디</span><small>ICE</small></li><li><span data-t>믹스블루베리 스무디</span><small>ICE</small></li></ul><h3 data-t>팔로치노 스무디</h3><ul><li><span data-t>바닐라 팔로치노</span><small>ICE</small></li><li><span data-t>모카 팔로치노</span><small>ICE</small></li><li><span data-t>민트초코 팔로치노</span><small>ICE</small></li><li><span data-t>제주말차 팔로치노</span><small>ICE</small></li><li><span data-t>쿠앤크 팔로치노</span><small>ICE</small></li></ul></div></section><section id="m-fruittea"><div><h2 data-t>과일차</h2></div><div><ul><li><span data-t>히비스커스 트로피칼</span><small>HOT · ICE</small></li><li><span data-t>자스민 자몽</span><small>HOT · ICE</small></li><li><span data-t>레몬 홍차</span><small>HOT · ICE</small></li><li><span data-t>오미자 유자</span><small>HOT · ICE</small></li><li><span data-t>오미자 자몽</span><small>HOT · ICE</small></li><li><span data-t>자몽차</span><small>HOT · ICE</small></li><li><span data-t>유자차</span><small>HOT · ICE</small></li><li><span data-t>레몬차</span><small>HOT · ICE</small></li><li><span data-t>생강차</span><small>HOT · ICE</small></li><li><span data-t>대추차</span><small>HOT · ICE</small></li></ul></div></section><section id="m-icedtea"><div><h2 data-t>아이스티</h2></div><div><ul><li><span data-t>복숭아 아이스티</span><small>ICE</small></li><li><span data-t>레몬 아이스티</span><small>ICE</small></li><li><span data-t>망고 아이스티</span><small>ICE</small></li><li><span data-t>석류 아이스티</span><small>ICE</small></li><li><span data-t>아샷추</span><small>ICE</small></li></ul></div></section><section id="m-blacktea"><div><h2 data-t>홍차</h2></div><div><ul><li><span data-t>다즐링</span><small>HOT · ICE</small></li><li><span data-t>얼그레이</span><small>HOT · ICE</small></li><li><span data-t>잉글리시 브렉퍼스트</span><small>HOT · ICE</small></li></ul></div></section><section id="m-herbtea"><div><h2 data-t>허브차</h2></div><div><ul><li><span data-t>캐모마일</span><small>HOT · ICE</small></li><li><span data-t>페퍼민트</span><small>HOT · ICE</small></li><li><span data-t>루이보스</span><small>HOT · ICE</small></li><li><span data-t>페어엘렌느</span><small>HOT · ICE</small></li></ul></div></section><section id="m-bingsu"><div><h2 data-t>팥빙수</h2></div><div><ul><li><span data-t>밀크팥빙수</span><small></small></li><li><span data-t>커피빙수</span><small></small></li><li><span data-t>딸기빙수</span><small></small></li><li><span data-t>자몽빙수</span><small></small></li><li><span data-t>오렌지빙수</span><small></small></li><li><span data-t>망고빙수</span><small></small></li><li><span data-t>블루베리빙수</span><small></small></li><li><span data-t>녹차빙수</span><small></small></li><li><span data-t>초코빙수</span><small></small></li></ul></div></section><section id="m-gelato"><div><h2 data-t>젤라또</h2></div><div><ul><li><span data-t>젤라또 싱글</span><small></small></li><li><span data-t>젤라또 더블</span><small></small></li><li><span data-t>젤라또 미디움</span><small></small></li><li><span data-t>젤라또 라지</span><small></small></li></ul><p class="nt"><b data-t>맛 선택</b> <span data-t>초코, 쿠앤크, 치즈케이크, 바닐라, 그린티, 망고, 딸기, 요거트</span></p></div></section><section id="m-dessert"><div><h2 data-t>디저트</h2></div><div><ul><li><span data-t>갈릭브레드</span><small></small></li><li><span data-t>허니브레드</span><small></small></li><li><span data-t>모카번</span><small></small></li><li><span data-t>초코머핀</span><small></small></li></ul></div></section><section id="m-cake"><div><h2 data-t>케이크</h2></div><div><ul><li><span data-t>치즈 케이크</span><small></small></li><li><span data-t>티라미수 케이크</span><small></small></li><li><span data-t>아몬드초코 케이크</span><small></small></li><li><span data-t>두바이악마초콜렛 케이크</span><small></small></li><li><span data-t>레드벨벳 케이크</span><small></small></li><li><span data-t>깔루아마키아또 케이크</span><small></small></li><li><span data-t>생크림 초코 케이크</span><small></small></li></ul></div></section><p class="note"><span data-t>메뉴 및 가격은 사전 고지 없이 변경될 수 있습니다.</span><br>대전 중구 중앙로164번길 21-6, 1층 · <a class="hm-link" href="index.html#map">오시는 길</a></p></div>
+</main>
+<footer class="site-footer">
+      <div class="container">
+        <div class="footer-sitemap">
+          <div class="footer-col">
+            <h4>브랜드</h4>
+            <a href="index.html#about">회사 소개</a>
+            <a href="index.html#tech">기술력</a>
+            <a href="index.html#heritage">소스</a>
+            <a href="index.html#faq">FAQ</a>
+          </div>
+          <div class="footer-col">
+            <h4>제품</h4>
+            <a href="products/">팔롬비니 상품 라인업</a>
+            <a href="lineup.html">협력사 상품 라인업</a>
+            <a href="products/volcano-ruby.html">볼케이노 루비</a>
+            <a href="machines/">패키징 머신 라인업</a>
+          </div>
+          <div class="footer-col">
+            <h4>B2B</h4>
+            <a href="b2b-lineup.html">B2B 상품 라인업</a>
+            <a href="custom-edition.html">드립백 제조·주문제작 OEM</a>
+            <a href="guide/">드립백 제작 가이드</a>
+            <a href="b2b.html">드립백 생산 현장</a>
+            <a href="b2b-bean.html">생두·원두 대량 주문</a>
+            <a href="film-custom.html">봉투 필름지 맞춤 주문</a>
+          </div>
+          <div class="footer-col">
+            <h4>고객지원</h4>
+            <a href="contact.html">문의하기</a>
+            <a href="privacy.html">개인정보처리방침</a>
+            <a href="https://smartstore.naver.com/palombini" target="_blank" rel="noopener">네이버 스마트스토어</a>
+            <a href="https://www.instagram.com/palombini_eunhaeng" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+        <div class="footer-biz">
+          <p><strong>상호명</strong> 팔롬비니 &nbsp;·&nbsp; <strong>대표자명</strong> 성기용 &nbsp;·&nbsp; <strong>사업장 주소</strong> 대전 중구 중앙로164번길 21-6 &nbsp;·&nbsp; <strong>대표 전화</strong> 010-2604-5567</p>
+          <p><strong>사업자 등록번호</strong> 785-15-02383 &nbsp;·&nbsp; <strong>개인정보보호책임자</strong> 남우현 &nbsp;·&nbsp; <strong>이메일</strong> skdngus77@naver.com</p>
+        </div>
+        <div class="footer-bottom">
+          <p>© <span id="year"></span> PNS 팔롬비니. All rights reserved.</p>
+          <p class="footer-sub" data-i18n="footer-sub">원두에서 패키지까지 · Caffè Palombini Heritage · Volcano Ruby · Custom Drip Bag · Packaging Machines</p>
+        </div>
       </div>
-    </div>
-  </div>
-
-  <!-- CATEGORY NAV -->
-  <nav class="cat-nav" id="catNav">
-    <div class="cat-nav-inner" id="catNavInner"></div>
-  </nav>
-
-  <!-- MENU BODY -->
-  <main class="menu-body" id="menuBody"></main>
-
-  <!-- FOOTER -->
-  <footer class="menu-footer">
-    <div class="menu-footer-inner">
-      <p class="footer-brand" id="footerBrand">PNS 팔롬비니</p>
-      <p class="footer-note" id="footerNote">메뉴 및 가격은 사전 고지 없이 변경될 수 있습니다.<br/>문의: 010-3454-5837</p>
-    </div>
-  </footer>
-
-  <div class="toast" id="toast"></div>
-
-  <script>
-  /* ══════════════════════════════════════════════════════
-     MENU DATA  —  4 languages
-     To add a language: fill in the matching null entry.
-  ══════════════════════════════════════════════════════ */
-  const MENU = {
-
-    /* ─── 한국어 ─────────────────────────────── */
-    ko: {
-      brandName: 'PNS 팔롬비니',
-      footerBrand: 'PNS 팔롬비니 카페',
-      footerNote: '메뉴 및 가격은 사전 고지 없이 변경될 수 있습니다.\n문의: 010-3454-5837',
-      unavailableMsg: '준비중입니다',
-      categories: [
-        {
-          id:'coffee', icon:'☕', name:'커피', badge:'디카페인 가능',
-          items:['에스프레소','에스프레소 마키아토','에스프레소 콘파냐','아메리카노',
-                 '헤이즐넛 커피','카푸치노','카페라떼','바닐라라떼','카라멜마키아또',
-                 '카페모카','민트모카라떼','연유라떼','헤이즐넛 라떼','아인슈페너',
-                 '아포카토','이탈리안 커피','사케라또','드림아이스커피','깔루아라떼']
-        },
-        {
-          id:'latte', icon:'🥛', name:'라떼 (논커피)',
-          items:['고구마라떼','블루베리라떼','초콜렛라떼','민트초콜렛라떼','제주말차라떼',
-                 '오곡라떼','밀크티','딸기밀크라떼','복숭아라떼','멜론라떼','체리라또',
-                 '블랙 펄 밀크티']
-        },
-        {
-          id:'ade', icon:'🍋', name:'에이드',
-          items:['레몬에이드','블루레몬에이드','오렌지에이드','자몽에이드',
-                 '청포도에이드','복숭아에이드','멜론에이드']
-        },
-        {
-          id:'smoothie', icon:'🥤', name:'스무디',
-          groups:[
-            { label:'스무디',
-              items:['요거트 스무디','망고 스무디','딸기 스무디',
-                     '키위 스무디','홍시 스무디','믹스블루베리 스무디'] },
-            { label:'팔로치노 스무디',
-              items:['바닐라 팔로치노','모카 팔로치노','민트초코 팔로치노',
-                     '제주말차 팔로치노','쿠앤크 팔로치노'] }
-          ]
-        },
-        {
-          id:'fruittea', icon:'🍵', name:'과일차',
-          items:['히비스커스 트로피칼','자스민 자몽','레몬 홍차','오미자 유자',
-                 '오미자 자몽','자몽차','유자차','레몬차','생강차','대추차']
-        },
-        {
-          id:'icedtea', icon:'🧊', name:'아이스티',
-          items:['복숭아 아이스티','레몬 아이스티','망고 아이스티','석류 아이스티','아샷추']
-        },
-        {
-          id:'blacktea', icon:'🫖', name:'홍차',
-          items:['다즐링','얼그레이','잉글리시 브렉퍼스트']
-        },
-        {
-          id:'herbtea', icon:'🌿', name:'허브차',
-          items:['캐모마일','페퍼민트','루이보스','페어엘렌느']
-        },
-        {
-          id:'bingsu', icon:'🍧', name:'팥빙수',
-          items:['밀크팥빙수','커피빙수','딸기빙수','자몽빙수','오렌지빙수',
-                 '망고빙수','블루베리빙수','녹차빙수','초코빙수']
-        },
-        {
-          id:'gelato', icon:'🍦', name:'젤라또',
-          items:['젤라또 싱글','젤라또 더블','젤라또 미디움','젤라또 라지'],
-          note:{ label:'맛 선택', chips:['초코','쿠앤크','치즈케이크','바닐라','그린티','망고','딸기','요거트'] }
-        },
-        {
-          id:'dessert', icon:'🥐', name:'디저트',
-          items:['갈릭브레드','허니브레드','모카번','초코머핀']
-        },
-        {
-          id:'cake', icon:'🎂', name:'케이크',
-          items:['치즈 케이크','티라미수 케이크','아몬드초코 케이크',
-                 '두바이악마초콜렛 케이크','레드벨벳 케이크',
-                 '깔루아마키아또 케이크','생크림 초코 케이크']
-        }
-      ]
-    },
-
-    /* ─── English ────────────────────────────── */
-    en: {
-      brandName: 'PNS Palombini',
-      footerBrand: 'PNS Palombini Café',
-      footerNote: 'Menu items may change without prior notice.\nInquiries: 010-3454-5837',
-      unavailableMsg: 'Coming soon',
-      categories: [
-        {
-          id:'coffee', icon:'☕', name:'Coffee', badge:'Decaf Available',
-          items:['Espresso','Espresso Macchiato','Espresso Con Panna','Americano',
-                 'Hazelnut Coffee','Cappuccino','Caffè Latte','Vanilla Latte',
-                 'Caramel Macchiato','Caffè Mocha','Mint Mocha Latte',
-                 'Condensed Milk Latte','Hazelnut Latte','Einspänner','Affogato',
-                 'Italian Coffee','Shakerato','Dream Iced Coffee','Kahlúa Latte']
-        },
-        {
-          id:'latte', icon:'🥛', name:'Non-Coffee Latte',
-          items:['Sweet Potato Latte','Blueberry Latte','Chocolate Latte',
-                 'Mint Chocolate Latte','Jeju Matcha Latte','Five Grain Latte',
-                 'Milk Tea','Strawberry Milk Latte','Peach Latte','Melon Latte',
-                 'Cherry Latte','Black Pearl Milk Tea']
-        },
-        {
-          id:'ade', icon:'🍋', name:'Refreshers',
-          items:['Lemonade','Blue Lemonade','Orangeade','Grapefruit Ade',
-                 'Green Grape Ade','Peach Ade','Melon Ade']
-        },
-        {
-          id:'smoothie', icon:'🥤', name:'Smoothie',
-          groups:[
-            { label:'Smoothie',
-              items:['Yogurt Smoothie','Mango Smoothie','Strawberry Smoothie',
-                     'Kiwi Smoothie','Persimmon Smoothie','Mixed Blueberry Smoothie'] },
-            { label:'Falochino Smoothie',
-              items:['Vanilla Falochino','Mocha Falochino','Mint Choco Falochino',
-                     'Jeju Matcha Falochino','Cookies & Cream Falochino'] }
-          ]
-        },
-        {
-          id:'fruittea', icon:'🍵', name:'Fruit Tea',
-          items:['Hibiscus Tropical','Jasmine Grapefruit','Lemon Black Tea',
-                 'Schisandra Yuzu','Schisandra Grapefruit','Grapefruit Tea',
-                 'Yuzu Tea','Lemon Tea','Ginger Tea','Jujube Tea']
-        },
-        {
-          id:'icedtea', icon:'🧊', name:'Iced Tea',
-          items:['Peach Iced Tea','Lemon Iced Tea','Mango Iced Tea',
-                 'Pomegranate Iced Tea','Espresso Shot to Ice Tea']
-        },
-        {
-          id:'blacktea', icon:'🫖', name:'Black Tea',
-          items:['Darjeeling','Earl Grey','English Breakfast']
-        },
-        {
-          id:'herbtea', icon:'🌿', name:'Herbal Tea',
-          items:['Chamomile','Peppermint','Rooibos','Poire Hélène']
-        },
-        {
-          id:'bingsu', icon:'🍧', name:'Bingsu (Shaved Ice)',
-          items:['Milk Red Bean Bingsu','Coffee Bingsu','Strawberry Bingsu',
-                 'Grapefruit Bingsu','Orange Bingsu','Mango Bingsu',
-                 'Blueberry Bingsu','Green Tea Bingsu','Chocolate Bingsu']
-        },
-        {
-          id:'gelato', icon:'🍦', name:'Gelato',
-          items:['Gelato Single','Gelato Double','Gelato Medium','Gelato Large'],
-          note:{ label:'Flavor', chips:['Chocolate','Cookies & Cream','Cheesecake','Vanilla','Green Tea','Mango','Strawberry','Yogurt'] }
-        },
-        {
-          id:'dessert', icon:'🥐', name:'Dessert',
-          items:['Garlic Bread','Honey Bread','Mocha Bun','Chocolate Muffin']
-        },
-        {
-          id:'cake', icon:'🎂', name:'Cake',
-          items:['Cheesecake','Tiramisu Cake','Almond Chocolate Cake',
-                 'Dubai Devil Chocolate Cake','Red Velvet Cake',
-                 'Kahlúa Macchiato Cake','Fresh Cream Chocolate Cake']
-        }
-      ]
-    },
-
-    /* ─── 中文 (简体) ─────────────────────────── */
-    zh: {
-      brandName: 'PNS 帕洛比尼',
-      footerBrand: 'PNS 帕洛比尼咖啡馆',
-      footerNote: '菜单及价格如有变更，恕不另行通知。\n咨询: 010-3454-5837',
-      unavailableMsg: '即将上线',
-      categories: [
-        {
-          id:'coffee', icon:'☕', name:'咖啡', badge:'可选低因',
-          items:['浓缩咖啡','浓缩玛奇朵','浓缩鲜奶油','美式咖啡','榛果咖啡',
-                 '卡布奇诺','拿铁咖啡','香草拿铁','焦糖玛奇朵','摩卡咖啡',
-                 '薄荷摩卡拿铁','炼乳拿铁','榛果拿铁','维也纳咖啡','阿芙佳朵',
-                 '意式咖啡','冰摇咖啡','梦幻冰咖啡','卡鲁哇拿铁']
-        },
-        {
-          id:'latte', icon:'🥛', name:'无咖啡拿铁',
-          items:['红薯拿铁','蓝莓拿铁','巧克力拿铁','薄荷巧克力拿铁','济州抹茶拿铁',
-                 '五谷拿铁','奶茶','草莓牛奶拿铁','桃子拿铁','哈密瓜拿铁',
-                 '樱桃拿铁','珍珠奶茶']
-        },
-        {
-          id:'ade', icon:'🍋', name:'气泡饮',
-          items:['柠檬气泡水','蓝柠气泡水','橙子气泡水','西柚气泡水',
-                 '青提气泡水','桃子气泡水','哈密瓜气泡水']
-        },
-        {
-          id:'smoothie', icon:'🥤', name:'冰沙',
-          groups:[
-            { label:'冰沙',
-              items:['酸奶冰沙','芒果冰沙','草莓冰沙',
-                     '猕猴桃冰沙','柿子冰沙','混合蓝莓冰沙'] },
-            { label:'法布奇诺冰沙',
-              items:['香草法布奇诺','摩卡法布奇诺','薄荷巧克力法布奇诺',
-                     '济州抹茶法布奇诺','奥利奥法布奇诺'] }
-          ]
-        },
-        {
-          id:'fruittea', icon:'🍵', name:'水果茶',
-          items:['热带芙蓉花茶','茉莉西柚茶','柠檬红茶','五味子柚子茶',
-                 '五味子西柚茶','西柚茶','柚子茶','柠檬茶','姜茶','红枣茶']
-        },
-        {
-          id:'icedtea', icon:'🧊', name:'冰茶',
-          items:['桃子冰茶','柠檬冰茶','芒果冰茶','石榴冰茶','浓缩冰茶']
-        },
-        {
-          id:'blacktea', icon:'🫖', name:'红茶',
-          items:['大吉岭红茶','伯爵红茶','英式早餐茶']
-        },
-        {
-          id:'herbtea', icon:'🌿', name:'草本茶',
-          items:['洋甘菊茶','薄荷茶','南非博士茶','梨子花茶']
-        },
-        {
-          id:'bingsu', icon:'🍧', name:'刨冰',
-          items:['牛奶红豆刨冰','咖啡刨冰','草莓刨冰','西柚刨冰','橙子刨冰',
-                 '芒果刨冰','蓝莓刨冰','绿茶刨冰','巧克力刨冰']
-        },
-        {
-          id:'gelato', icon:'🍦', name:'意式冰淇淋',
-          items:['单球','双球','中杯','大杯'],
-          note:{ label:'口味选择', chips:['巧克力','奥利奥','芝士蛋糕','香草','绿茶','芒果','草莓','酸奶'] }
-        },
-        {
-          id:'dessert', icon:'🥐', name:'小食',
-          items:['蒜香面包','蜂蜜面包','摩卡包','巧克力松饼']
-        },
-        {
-          id:'cake', icon:'🎂', name:'蛋糕',
-          items:['芝士蛋糕','提拉米苏蛋糕','杏仁巧克力蛋糕',
-                 '迪拜恶魔巧克力蛋糕','红丝绒蛋糕',
-                 '卡鲁哇玛奇朵蛋糕','生奶油巧克力蛋糕']
-        }
-      ]
-    },
-
-    /* ─── 日本語 ──────────────────────────────── */
-    ja: {
-      brandName: 'PNSパロンビーニ',
-      footerBrand: 'PNSパロンビーニカフェ',
-      footerNote: 'メニュー及び価格は予告なく変更される場合があります。\nお問合せ: 010-3454-5837',
-      unavailableMsg: '準備中です',
-      categories: [
-        {
-          id:'coffee', icon:'☕', name:'コーヒー', badge:'デカフェ可',
-          items:['エスプレッソ','エスプレッソマキアート','エスプレッソコンパナ',
-                 'アメリカーノ','ヘーゼルナッツコーヒー','カプチーノ','カフェラテ',
-                 'バニララテ','キャラメルマキアート','カフェモカ','ミントモカラテ',
-                 'コンデンスミルクラテ','ヘーゼルナッツラテ','アインシュペナー',
-                 'アフォガート','イタリアンコーヒー','シェケラート',
-                 'ドリームアイスコーヒー','カルーアラテ']
-        },
-        {
-          id:'latte', icon:'🥛', name:'ノンコーヒーラテ',
-          items:['さつまいもラテ','ブルーベリーラテ','チョコレートラテ',
-                 'ミントチョコレートラテ','済州抹茶ラテ','五穀ラテ','ミルクティー',
-                 'いちごミルクラテ','桃ラテ','メロンラテ','チェリーラテ',
-                 'タピオカミルクティー']
-        },
-        {
-          id:'ade', icon:'🍋', name:'エード',
-          items:['レモネード','ブルーレモネード','オレンジエード',
-                 'グレープフルーツエード','マスカットエード','桃エード','メロンエード']
-        },
-        {
-          id:'smoothie', icon:'🥤', name:'スムージー',
-          groups:[
-            { label:'スムージー',
-              items:['ヨーグルトスムージー','マンゴースムージー','いちごスムージー',
-                     'キウイスムージー','干し柿スムージー','ミックスブルーベリースムージー'] },
-            { label:'ファロチーノスムージー',
-              items:['バニラファロチーノ','モカファロチーノ','ミントチョコファロチーノ',
-                     '済州抹茶ファロチーノ','クッキー&クリームファロチーノ'] }
-          ]
-        },
-        {
-          id:'fruittea', icon:'🍵', name:'フルーツティー',
-          items:['ハイビスカストロピカル','ジャスミングレープフルーツ','レモン紅茶',
-                 '五味子ゆず','五味子グレープフルーツ','グレープフルーツティー',
-                 'ゆずティー','レモンティー','ジンジャーティー','なつめティー']
-        },
-        {
-          id:'icedtea', icon:'🧊', name:'アイスティー',
-          items:['桃アイスティー','レモンアイスティー','マンゴーアイスティー',
-                 'ザクロアイスティー','エスプレッソショットアイスティー']
-        },
-        {
-          id:'blacktea', icon:'🫖', name:'紅茶',
-          items:['ダージリン','アールグレイ','イングリッシュブレックファスト']
-        },
-        {
-          id:'herbtea', icon:'🌿', name:'ハーブティー',
-          items:['カモミール','ペパーミント','ルイボス','ポワールエレーヌ']
-        },
-        {
-          id:'bingsu', icon:'🍧', name:'かき氷',
-          items:['ミルク小豆かき氷','コーヒーかき氷','いちごかき氷',
-                 'グレープフルーツかき氷','オレンジかき氷','マンゴーかき氷',
-                 'ブルーベリーかき氷','抹茶かき氷','チョコレートかき氷']
-        },
-        {
-          id:'gelato', icon:'🍦', name:'ジェラート',
-          items:['シングル','ダブル','ミディアム','ラージ'],
-          note:{ label:'フレーバー選択', chips:['チョコ','クッキー&クリーム','チーズケーキ','バニラ','グリーンティー','マンゴー','いちご','ヨーグルト'] }
-        },
-        {
-          id:'dessert', icon:'🥐', name:'デザート',
-          items:['ガーリックブレッド','ハニーブレッド','モカバン','チョコマフィン']
-        },
-        {
-          id:'cake', icon:'🎂', name:'ケーキ',
-          items:['チーズケーキ','ティラミスケーキ','アーモンドチョコケーキ',
-                 'ドバイデビルチョコレートケーキ','レッドベルベットケーキ',
-                 'カルーアマキアートケーキ','生クリームチョコケーキ']
-        }
-      ]
-    },
-
-    /* ─── Tiếng Việt ─────────────────────────── */
-    vi: {
-      brandName: 'PNS Palombini',
-      footerBrand: 'PNS Palombini Café',
-      footerNote: 'Thực đơn có thể thay đổi mà không cần thông báo trước.\nLiên hệ: 010-3454-5837',
-      unavailableMsg: 'Sắp ra mắt',
-      categories: [
-        {
-          id:'coffee', icon:'☕', name:'Cà Phê', badge:'Có Decaf',
-          items:['Espresso','Espresso Macchiato','Espresso Con Panna','Americano',
-                 'Cà phê hạt dẻ','Cappuccino','Cà phê Latte','Latte vani',
-                 'Caramel Macchiato','Cà phê Mocha','Latte mocha bạc hà',
-                 'Latte sữa đặc','Latte hạt dẻ','Einspänner','Affogato',
-                 'Cà phê Ý','Shakerato','Cà phê đá','Latte Kahlúa']
-        },
-        {
-          id:'latte', icon:'🥛', name:'Latte không cà phê',
-          items:['Latte khoai lang','Latte việt quất','Latte sô cô la',
-                 'Latte sô cô la bạc hà','Latte trà xanh Jeju','Latte ngũ cốc',
-                 'Trà sữa','Latte sữa dâu','Latte đào','Latte dưa lưới',
-                 'Latte cherry','Trà sữa trân châu']
-        },
-        {
-          id:'ade', icon:'🍋', name:'Nước giải khát',
-          items:['Nước chanh','Nước chanh xanh','Nước cam','Nước bưởi',
-                 'Nước nho xanh','Nước đào','Nước dưa lưới']
-        },
-        {
-          id:'smoothie', icon:'🥤', name:'Sinh tố',
-          groups:[
-            { label:'Sinh tố',
-              items:['Sinh tố sữa chua','Sinh tố xoài','Sinh tố dâu',
-                     'Sinh tố kiwi','Sinh tố hồng','Sinh tố việt quất hỗn hợp'] },
-            { label:'Falochino',
-              items:['Falochino vani','Falochino mocha','Falochino bạc hà',
-                     'Falochino trà xanh Jeju','Falochino cookies & cream'] }
-          ]
-        },
-        {
-          id:'fruittea', icon:'🍵', name:'Trà trái cây',
-          items:['Trà dâm bụt nhiệt đới','Trà nhài bưởi','Trà đen chanh',
-                 'Trà ngũ vị yuzu','Trà ngũ vị bưởi','Trà bưởi',
-                 'Trà yuzu','Trà chanh','Trà gừng','Trà táo đỏ']
-        },
-        {
-          id:'icedtea', icon:'🧊', name:'Trà đá',
-          items:['Trà đá đào','Trà đá chanh','Trà đá xoài',
-                 'Trà đá lựu','Trà đá espresso']
-        },
-        {
-          id:'blacktea', icon:'🫖', name:'Trà đen',
-          items:['Darjeeling','Earl Grey','English Breakfast']
-        },
-        {
-          id:'herbtea', icon:'🌿', name:'Trà thảo mộc',
-          items:['Hoa cúc','Bạc hà','Rooibos','Poire Hélène']
-        },
-        {
-          id:'bingsu', icon:'🍧', name:'Bingsu (đá bào)',
-          items:['Bingsu đậu đỏ sữa','Bingsu cà phê','Bingsu dâu',
-                 'Bingsu bưởi','Bingsu cam','Bingsu xoài',
-                 'Bingsu việt quất','Bingsu trà xanh','Bingsu sô cô la']
-        },
-        {
-          id:'gelato', icon:'🍦', name:'Gelato',
-          items:['Gelato đơn','Gelato đôi','Gelato vừa','Gelato lớn'],
-          note:{ label:'Vị', chips:['Sô cô la','Cookies & Cream','Phô mai','Vani','Trà xanh','Xoài','Dâu','Sữa chua'] }
-        },
-        {
-          id:'dessert', icon:'🥐', name:'Bánh ngọt',
-          items:['Bánh mì bơ tỏi','Bánh mì mật ong','Bánh mocha','Muffin sô cô la']
-        },
-        {
-          id:'cake', icon:'🎂', name:'Bánh kem',
-          items:['Bánh phô mai','Bánh tiramisu','Bánh sô cô la hạnh nhân',
-                 'Bánh sô cô la quỷ Dubai','Bánh Red Velvet',
-                 'Bánh Kahlúa Macchiato','Bánh sô cô la kem tươi']
-        }
-      ]
-    }
-  };
-
-  /* ══════════════════════════════════════════════════════
-     TEMPERATURE MAP  —  hot / ice / both per item
-     String = all items in category share that temp.
-     Array  = per-item temp (same index as items array).
-  ══════════════════════════════════════════════════════ */
-  const TEMP_MAP = {
-    coffee: ['hot','hot','hot','both','both','both','both','both','both',
-             'both','both','both','both','both','ice','both','ice','ice','both'],
-    latte:  ['both','both','both','both','both','both','both','ice','ice','ice','ice','ice'],
-    ade:      'ice',
-    smoothie: 'ice',
-    fruittea: 'both',
-    icedtea:  'ice',
-    blacktea: 'both',
-    herbtea:  'both'
-  };
-
-  function getTempHTML(catId, idx) {
-    const rule = TEMP_MAP[catId];
-    if (!rule) return '';
-    const t = typeof rule === 'string' ? rule : (rule[idx] || 'both');
-    if (t === 'hot')  return '<span class="temp-tags"><span class="temp-tag hot">HOT</span></span>';
-    if (t === 'ice')  return '<span class="temp-tags"><span class="temp-tag ice">ICE</span></span>';
-    return '<span class="temp-tags"><span class="temp-tag hot">H</span><span class="temp-tag ice">I</span></span>';
-  }
-
-  /* ══════════════════════════════════════════════════════
-     RENDER
-  ══════════════════════════════════════════════════════ */
-  let currentLang = 'ko';
-  let sectionObserver = null;
-
-  function renderMenu(lang) {
-    const data = MENU[lang];
-    if (!data) return;
-    currentLang = lang;
-    const cats = data.categories;
-
-    /* Update header brand */
-    document.getElementById('headerBrandName').textContent = data.brandName;
-    document.documentElement.lang = { ko:'ko', en:'en', zh:'zh-Hans', ja:'ja', vi:'vi' }[lang] || 'ko';
-
-    /* Update footer */
-    document.getElementById('footerBrand').textContent = data.footerBrand;
-    document.getElementById('footerNote').innerHTML =
-      data.footerNote.replace(/\n/g, '<br>');
-
-    /* Category nav */
-    const navEl = document.getElementById('catNavInner');
-    navEl.innerHTML = cats.map(cat =>
-      `<button class="cat-nav-btn" data-cat="${cat.id}"
-        onclick="jumpTo('${cat.id}',this)">${cat.icon} ${cat.name}</button>`
-    ).join('');
-    navEl.querySelector('.cat-nav-btn')?.classList.add('active');
-
-    /* Korean name lookup for non-KO languages */
-    const koData = MENU.ko.categories;
-    function koName(catId, flatIdx) {
-      if (lang === 'ko') return '';
-      const koCat = koData.find(c => c.id === catId);
-      if (!koCat) return '';
-      let name;
-      if (koCat.groups) {
-        let offset = 0;
-        for (const g of koCat.groups) {
-          if (flatIdx < offset + g.items.length) { name = g.items[flatIdx - offset]; break; }
-          offset += g.items.length;
-        }
-      } else {
-        name = koCat.items?.[flatIdx];
-      }
-      return name ? ` <span class="ko-sub">(${name})</span>` : '';
-    }
-
-    /* Menu sections */
-    document.getElementById('menuBody').innerHTML = cats.map(cat => {
-      let contentHTML = '';
-      if (cat.groups) {
-        let flatIdx = 0;
-        cat.groups.forEach((g, i) => {
-          const gridCls = g.items.length <= 5 ? 'col-1' : '';
-          contentHTML += `<div class="item-grid ${gridCls}">
-            <div class="menu-item group-label">${g.label}</div>
-            ${g.items.map(it => {
-              const html = `<div class="menu-item">${it}${koName(cat.id, flatIdx)}${getTempHTML(cat.id, flatIdx)}</div>`;
-              flatIdx++;
-              return html;
-            }).join('')}
-          </div>`;
-        });
-      } else {
-        const n = cat.items.length;
-        const gridCls = n <= 5 ? 'col-1' : '';
-        contentHTML = `<div class="item-grid ${gridCls}">
-          ${cat.items.map((it, idx) => `<div class="menu-item">${it}${koName(cat.id, idx)}${getTempHTML(cat.id, idx)}</div>`).join('')}
-        </div>`;
-      }
-
-      const noteHTML = cat.note ? `
-        <div class="cat-note">
-          <div class="cat-note-label">${cat.note.label}</div>
-          <div class="flavor-chips">
-            ${cat.note.chips.map(c => `<span class="flavor-chip">${c}</span>`).join('')}
-          </div>
-        </div>` : '';
-
-      const total = cat.groups
-        ? cat.groups.reduce((s, g) => s + g.items.length, 0)
-        : cat.items.length;
-
-      return `
-        <section class="cat-section" id="cat-${cat.id}">
-          <div class="cat-head">
-            <span class="cat-icon">${cat.icon}</span>
-            <span class="cat-name">${cat.name}</span>
-            ${cat.badge ? `<span class="cat-badge">${cat.badge}</span>` : ''}
-            <span class="cat-count">${total}</span>
-          </div>
-          ${contentHTML}${noteHTML}
-        </section>`;
-    }).join('');
-
-    updateLayout();
-    observeSections();
-  }
-
-  /* ══════════════════════════════════════════════════════
-     STICKY NAV — measure header height dynamically
-  ══════════════════════════════════════════════════════ */
-  const headerEl = document.getElementById('menuHeader');
-  const catNavEl = document.getElementById('catNav');
-
-  function updateLayout() {
-    const hh = headerEl.offsetHeight;
-    catNavEl.style.top = hh + 'px';
-    const nh = catNavEl.offsetHeight;
-    const offset = hh + nh + 10;
-    document.querySelectorAll('.cat-section').forEach(el => {
-      el.style.scrollMarginTop = offset + 'px';
-    });
-  }
-
-  new ResizeObserver(updateLayout).observe(headerEl);
-  window.addEventListener('resize', updateLayout, { passive:true });
-
-  /* ══════════════════════════════════════════════════════
-     NAVIGATION
-  ══════════════════════════════════════════════════════ */
-  function jumpTo(id) {
-    document.getElementById('cat-' + id)
-      ?.scrollIntoView({ behavior:'smooth', block:'start' });
-    setActiveTab(id);
-  }
-
-  function setActiveTab(id) {
-    document.querySelectorAll('.cat-nav-btn').forEach(b =>
-      b.classList.toggle('active', b.dataset.cat === id));
-    document.querySelector(`.cat-nav-btn[data-cat="${id}"]`)
-      ?.scrollIntoView({ behavior:'smooth', block:'nearest', inline:'center' });
-  }
-
-  let scrollDebounce;
-  function observeSections() {
-    if (sectionObserver) sectionObserver.disconnect();
-    sectionObserver = new IntersectionObserver(entries => {
-      entries.forEach(e => {
-        if (e.isIntersecting) {
-          clearTimeout(scrollDebounce);
-          scrollDebounce = setTimeout(() =>
-            setActiveTab(e.target.id.replace('cat-', '')), 60);
-        }
-      });
-    }, { rootMargin: `-${headerEl.offsetHeight + catNavEl.offsetHeight + 10}px 0px -50% 0px` });
-    document.querySelectorAll('.cat-section').forEach(el => sectionObserver.observe(el));
-  }
-
-  /* ══════════════════════════════════════════════════════
-     LANGUAGE SWITCHER
-  ══════════════════════════════════════════════════════ */
-  document.getElementById('langSwitcher').addEventListener('click', e => {
-    const btn = e.target.closest('.lang-btn');
-    if (!btn) return;
-    const lang = btn.dataset.lang;
-    if (!MENU[lang]) {
-      showToast(MENU[currentLang]?.unavailableMsg || '준비중');
-      return;
-    }
-    document.querySelectorAll('.lang-btn').forEach(b =>
-      b.classList.toggle('active', b.dataset.lang === lang));
-    renderMenu(lang);
-  });
-
-  /* ══════════════════════════════════════════════════════
-     TOAST
-  ══════════════════════════════════════════════════════ */
-  let toastTimer;
-  function showToast(msg) {
-    const el = document.getElementById('toast');
-    el.textContent = msg;
-    el.classList.add('show');
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
-  }
-
-  /* ── INIT ── */
-  renderMenu('ko');
-  </script>
-
-  <!-- Google Translate -->
-  <script>
-  function googleTranslateElementInit() {
-    new google.translate.TranslateElement({
-      pageLanguage: 'ko',
-      includedLanguages: 'en,zh-CN,zh-TW,ja,vi',
-      autoDisplay: false
-    }, 'google_translate_element');
-  }
-  </script>
+    </footer>
+<script src="assets/js/main.js"></script>
+<script>
+const T={"en":["Menu","Coffee","Non-Coffee Latte","Refreshers","Smoothie","Fruit Tea","Iced Tea","Black Tea","Herbal Tea","Bingsu (Shaved Ice)","Gelato","Dessert","Cake","Coffee","Decaf Available","Espresso","Espresso Macchiato","Espresso Con Panna","Americano","Hazelnut Coffee","Cappuccino","Caffè Latte","Vanilla Latte","Caramel Macchiato","Caffè Mocha","Mint Mocha Latte","Condensed Milk Latte","Hazelnut Latte","Einspänner","Affogato","Italian Coffee","Shakerato","Dream Iced Coffee","Kahlúa Latte","Non-Coffee Latte","Sweet Potato Latte","Blueberry Latte","Chocolate Latte","Mint Chocolate Latte","Jeju Matcha Latte","Five Grain Latte","Milk Tea","Strawberry Milk Latte","Peach Latte","Melon Latte","Cherry Latte","Black Pearl Milk Tea","Refreshers","Lemonade","Blue Lemonade","Orangeade","Grapefruit Ade","Green Grape Ade","Peach Ade","Melon Ade","Smoothie","Smoothie","Yogurt Smoothie","Mango Smoothie","Strawberry Smoothie","Kiwi Smoothie","Persimmon Smoothie","Mixed Blueberry Smoothie","Falochino Smoothie","Vanilla Falochino","Mocha Falochino","Mint Choco Falochino","Jeju Matcha Falochino","Cookies & Cream Falochino","Fruit Tea","Hibiscus Tropical","Jasmine Grapefruit","Lemon Black Tea","Schisandra Yuzu","Schisandra Grapefruit","Grapefruit Tea","Yuzu Tea","Lemon Tea","Ginger Tea","Jujube Tea","Iced Tea","Peach Iced Tea","Lemon Iced Tea","Mango Iced Tea","Pomegranate Iced Tea","Espresso Shot to Ice Tea","Black Tea","Darjeeling","Earl Grey","English Breakfast","Herbal Tea","Chamomile","Peppermint","Rooibos","Poire Hélène","Bingsu (Shaved Ice)","Milk Red Bean Bingsu","Coffee Bingsu","Strawberry Bingsu","Grapefruit Bingsu","Orange Bingsu","Mango Bingsu","Blueberry Bingsu","Green Tea Bingsu","Chocolate Bingsu","Gelato","Gelato Single","Gelato Double","Gelato Medium","Gelato Large","Flavor","Chocolate, Cookies & Cream, Cheesecake, Vanilla, Green Tea, Mango, Strawberry, Yogurt","Dessert","Garlic Bread","Honey Bread","Mocha Bun","Chocolate Muffin","Cake","Cheesecake","Tiramisu Cake","Almond Chocolate Cake","Dubai Devil Chocolate Cake","Red Velvet Cake","Kahlúa Macchiato Cake","Fresh Cream Chocolate Cake","Menu items may change without prior notice."],"zh":["菜单","咖啡","无咖啡拿铁","气泡饮","冰沙","水果茶","冰茶","红茶","草本茶","刨冰","意式冰淇淋","小食","蛋糕","咖啡","可选低因","浓缩咖啡","浓缩玛奇朵","浓缩鲜奶油","美式咖啡","榛果咖啡","卡布奇诺","拿铁咖啡","香草拿铁","焦糖玛奇朵","摩卡咖啡","薄荷摩卡拿铁","炼乳拿铁","榛果拿铁","维也纳咖啡","阿芙佳朵","意式咖啡","冰摇咖啡","梦幻冰咖啡","卡鲁哇拿铁","无咖啡拿铁","红薯拿铁","蓝莓拿铁","巧克力拿铁","薄荷巧克力拿铁","济州抹茶拿铁","五谷拿铁","奶茶","草莓牛奶拿铁","桃子拿铁","哈密瓜拿铁","樱桃拿铁","珍珠奶茶","气泡饮","柠檬气泡水","蓝柠气泡水","橙子气泡水","西柚气泡水","青提气泡水","桃子气泡水","哈密瓜气泡水","冰沙","冰沙","酸奶冰沙","芒果冰沙","草莓冰沙","猕猴桃冰沙","柿子冰沙","混合蓝莓冰沙","法布奇诺冰沙","香草法布奇诺","摩卡法布奇诺","薄荷巧克力法布奇诺","济州抹茶法布奇诺","奥利奥法布奇诺","水果茶","热带芙蓉花茶","茉莉西柚茶","柠檬红茶","五味子柚子茶","五味子西柚茶","西柚茶","柚子茶","柠檬茶","姜茶","红枣茶","冰茶","桃子冰茶","柠檬冰茶","芒果冰茶","石榴冰茶","浓缩冰茶","红茶","大吉岭红茶","伯爵红茶","英式早餐茶","草本茶","洋甘菊茶","薄荷茶","南非博士茶","梨子花茶","刨冰","牛奶红豆刨冰","咖啡刨冰","草莓刨冰","西柚刨冰","橙子刨冰","芒果刨冰","蓝莓刨冰","绿茶刨冰","巧克力刨冰","意式冰淇淋","单球","双球","中杯","大杯","口味选择","巧克力, 奥利奥, 芝士蛋糕, 香草, 绿茶, 芒果, 草莓, 酸奶","小食","蒜香面包","蜂蜜面包","摩卡包","巧克力松饼","蛋糕","芝士蛋糕","提拉米苏蛋糕","杏仁巧克力蛋糕","迪拜恶魔巧克力蛋糕","红丝绒蛋糕","卡鲁哇玛奇朵蛋糕","生奶油巧克力蛋糕","菜单及价格如有变更，恕不另行通知。"],"ja":["メニュー","コーヒー","ノンコーヒーラテ","エード","スムージー","フルーツティー","アイスティー","紅茶","ハーブティー","かき氷","ジェラート","デザート","ケーキ","コーヒー","デカフェ可","エスプレッソ","エスプレッソマキアート","エスプレッソコンパナ","アメリカーノ","ヘーゼルナッツコーヒー","カプチーノ","カフェラテ","バニララテ","キャラメルマキアート","カフェモカ","ミントモカラテ","コンデンスミルクラテ","ヘーゼルナッツラテ","アインシュペナー","アフォガート","イタリアンコーヒー","シェケラート","ドリームアイスコーヒー","カルーアラテ","ノンコーヒーラテ","さつまいもラテ","ブルーベリーラテ","チョコレートラテ","ミントチョコレートラテ","済州抹茶ラテ","五穀ラテ","ミルクティー","いちごミルクラテ","桃ラテ","メロンラテ","チェリーラテ","タピオカミルクティー","エード","レモネード","ブルーレモネード","オレンジエード","グレープフルーツエード","マスカットエード","桃エード","メロンエード","スムージー","スムージー","ヨーグルトスムージー","マンゴースムージー","いちごスムージー","キウイスムージー","干し柿スムージー","ミックスブルーベリースムージー","ファロチーノスムージー","バニラファロチーノ","モカファロチーノ","ミントチョコファロチーノ","済州抹茶ファロチーノ","クッキー&クリームファロチーノ","フルーツティー","ハイビスカストロピカル","ジャスミングレープフルーツ","レモン紅茶","五味子ゆず","五味子グレープフルーツ","グレープフルーツティー","ゆずティー","レモンティー","ジンジャーティー","なつめティー","アイスティー","桃アイスティー","レモンアイスティー","マンゴーアイスティー","ザクロアイスティー","エスプレッソショットアイスティー","紅茶","ダージリン","アールグレイ","イングリッシュブレックファスト","ハーブティー","カモミール","ペパーミント","ルイボス","ポワールエレーヌ","かき氷","ミルク小豆かき氷","コーヒーかき氷","いちごかき氷","グレープフルーツかき氷","オレンジかき氷","マンゴーかき氷","ブルーベリーかき氷","抹茶かき氷","チョコレートかき氷","ジェラート","シングル","ダブル","ミディアム","ラージ","フレーバー選択","チョコ, クッキー&クリーム, チーズケーキ, バニラ, グリーンティー, マンゴー, いちご, ヨーグルト","デザート","ガーリックブレッド","ハニーブレッド","モカバン","チョコマフィン","ケーキ","チーズケーキ","ティラミスケーキ","アーモンドチョコケーキ","ドバイデビルチョコレートケーキ","レッドベルベットケーキ","カルーアマキアートケーキ","生クリームチョコケーキ","メニュー及び価格は予告なく変更される場合があります。"],"vi":["Thực đơn","Cà Phê","Latte không cà phê","Nước giải khát","Sinh tố","Trà trái cây","Trà đá","Trà đen","Trà thảo mộc","Bingsu (đá bào)","Gelato","Bánh ngọt","Bánh kem","Cà Phê","Có Decaf","Espresso","Espresso Macchiato","Espresso Con Panna","Americano","Cà phê hạt dẻ","Cappuccino","Cà phê Latte","Latte vani","Caramel Macchiato","Cà phê Mocha","Latte mocha bạc hà","Latte sữa đặc","Latte hạt dẻ","Einspänner","Affogato","Cà phê Ý","Shakerato","Cà phê đá","Latte Kahlúa","Latte không cà phê","Latte khoai lang","Latte việt quất","Latte sô cô la","Latte sô cô la bạc hà","Latte trà xanh Jeju","Latte ngũ cốc","Trà sữa","Latte sữa dâu","Latte đào","Latte dưa lưới","Latte cherry","Trà sữa trân châu","Nước giải khát","Nước chanh","Nước chanh xanh","Nước cam","Nước bưởi","Nước nho xanh","Nước đào","Nước dưa lưới","Sinh tố","Sinh tố","Sinh tố sữa chua","Sinh tố xoài","Sinh tố dâu","Sinh tố kiwi","Sinh tố hồng","Sinh tố việt quất hỗn hợp","Falochino","Falochino vani","Falochino mocha","Falochino bạc hà","Falochino trà xanh Jeju","Falochino cookies & cream","Trà trái cây","Trà dâm bụt nhiệt đới","Trà nhài bưởi","Trà đen chanh","Trà ngũ vị yuzu","Trà ngũ vị bưởi","Trà bưởi","Trà yuzu","Trà chanh","Trà gừng","Trà táo đỏ","Trà đá","Trà đá đào","Trà đá chanh","Trà đá xoài","Trà đá lựu","Trà đá espresso","Trà đen","Darjeeling","Earl Grey","English Breakfast","Trà thảo mộc","Hoa cúc","Bạc hà","Rooibos","Poire Hélène","Bingsu (đá bào)","Bingsu đậu đỏ sữa","Bingsu cà phê","Bingsu dâu","Bingsu bưởi","Bingsu cam","Bingsu xoài","Bingsu việt quất","Bingsu trà xanh","Bingsu sô cô la","Gelato","Gelato đơn","Gelato đôi","Gelato vừa","Gelato lớn","Vị","Sô cô la, Cookies & Cream, Phô mai, Vani, Trà xanh, Xoài, Dâu, Sữa chua","Bánh ngọt","Bánh mì bơ tỏi","Bánh mì mật ong","Bánh mocha","Muffin sô cô la","Bánh kem","Bánh phô mai","Bánh tiramisu","Bánh sô cô la hạnh nhân","Bánh sô cô la quỷ Dubai","Bánh Red Velvet","Bánh Kahlúa Macchiato","Bánh sô cô la kem tươi","Thực đơn có thể thay đổi mà không cần thông báo trước."]};
+const E=[...document.querySelectorAll('[data-t]')];T.ko=E.map(e=>e.textContent);
+document.getElementById('lang').addEventListener('click',e=>{const l=e.target.dataset.l;if(!l)return;
+ E.forEach((x,i)=>{x.textContent=T[l][i];x.lang=l;if(x.parentNode.tagName=='LI')x.dataset.ko=l=='ko'?'':T.ko[i]});
+ e.currentTarget.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b==e.target))});
+</script>
+<script>
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+      pageLanguage: 'ko',
+      includedLanguages: 'en,zh-CN,zh-TW,ja,vi',
+      autoDisplay: false
+    }, 'google_translate_element');
+  }
+  </script>
   <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>
