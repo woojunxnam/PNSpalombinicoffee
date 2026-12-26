@@ -1,296 +1,42 @@
-﻿<!--
-  ╔══════════════════════════════════════════════════════════════╗
-  ║  📄 FILE: index.html  |  📁 LOCATION: /products/            ║
-  ║  🌐 URL: /PNSpalombinicoffee/products/  |  커피 제품 목록    ║
-  ╚══════════════════════════════════════════════════════════════╝
--->
 <!doctype html>
 <html lang="ko">
 <head>
   <meta charset="utf-8"/>
   <link rel="canonical" href="https://www.pnscoffee.com/products/"/>
   <link rel="icon" href="/favicon.png" type="image/png">
-  
-  <meta name="theme-color" content="#C07A3D"/>
+  <meta name="theme-color" content="#4B2C1C"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <title>프리미엄 드립백 커피 — PNS 팔롬비니</title>
-  <meta name="description" content="이탈리아 헤리티지와 99% 실버스킨 제거 공정이 만든 PNS 팔롬비니 프리미엄 드립백 커피 전 제품."/>
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.pnscoffee.com/products/" />
-  <meta property="og:title" content="프리미엄 드립백 커피 — PNS 팔롬비니" />
-  <meta property="og:description" content="이탈리아 헤리티지와 99% 실버스킨 제거 공정이 만든 PNS 팔롬비니 프리미엄 드립백 커피 전 제품." />
-  <meta property="og:image" content="https://www.pnscoffee.com/assets/img/pns-logo-upscaled.png" />
+  <title>드립백 커피 · 드립백 선물세트 — PNS 팔롬비니</title>
+  <meta name="description" content="로마·그란바·돌체 이탈리아 블렌드 드립백과 10개입·30개입 커피 선물세트, 베트남 화산지대 볼케이노 루비 드립백. 99% 실버스킨 제거, 질소 충전 개별 포장."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://www.pnscoffee.com/products/"/>
+  <meta property="og:title" content="드립백 커피 · 드립백 선물세트 — PNS 팔롬비니"/>
+  <meta property="og:description" content="로마·그란바·돌체 이탈리아 블렌드 드립백과 10개입·30개입 커피 선물세트, 베트남 화산지대 볼케이노 루비 드립백. 99% 실버스킨 제거, 질소 충전 개별 포장."/>
+  <meta property="og:image" content="https://www.pnscoffee.com/assets/img/web/scene-palombini.webp"/>
+  <meta property="og:locale" content="ko_KR"/>
+  <link rel="alternate" type="application/rss+xml" title="PNS 팔롬비니 제작 가이드" href="https://www.pnscoffee.com/rss.xml"/>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/style.css">
-  <style>
-    .products-list-page .page-hero {
-      padding-bottom: 0;
-    }
-    .products-list-page .page-hero-inner {
-      max-width: 560px;
-    }
-    .blends-section .section-title {
-      margin-bottom: 4px;
-    }
-    .blends-section .section-lead {
-      margin-bottom: 6px;
-    }
-    .products-list-page .blends-section > .container {
-      display: grid;
-      row-gap: 10px;
-    }
-    .volcano-feature-row {
-      margin-top: 0;
-      margin-bottom: 8px;
-    }
-    .volcano-feature-card {
-      width: 100%;
-      flex-direction: row;
-    }
-    .volcano-feature-card .blend-poster {
-      width: min(280px, 36%);
-      height: auto;
-      flex-shrink: 0;
-      align-self: stretch;
-      object-fit: cover;
-      background: #1d0f08;
-    }
-    .volcano-feature-card .blend-card-body {
-      gap: 10px;
-      justify-content: center;
-    }
-    .blends-grid-secondary {
-      margin-top: 0;
-    }
-    .products-list-page .blends-section {
-      padding-top: 0 !important;
-      margin-top: 0;
-    }
-    #productsCatalog {
-      padding-top: 28px;
-      padding-bottom: 28px;
-    }
-    .flavor-guide-promo {
-      padding-top: 0;
-      padding-bottom: 32px;
-    }
-    .products-list-page .section.alt {
-      padding: 36px 0;
-    }
-    @media (max-width: 900px) {
-      #productsCatalog { padding-top: 20px; padding-bottom: 20px; }
-      .flavor-guide-promo { padding-bottom: 20px; }
-      .products-list-page .section.alt { padding: 28px 0; }
-    }
-    .flavor-guide-promo-card {
-      display: grid;
-      grid-template-columns: minmax(0, 1.1fr) minmax(280px, .9fr);
-      gap: 24px;
-      align-items: stretch;
-      overflow: hidden;
-      background:
-        radial-gradient(640px 240px at 100% 0%, rgba(200,170,110,.14), transparent 60%),
-        linear-gradient(180deg, rgba(33,23,16,.98), rgba(20,14,10,.98));
-      color: #f4ece1;
-    }
-    .flavor-guide-copy {
-      padding: 28px 30px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      gap: 14px;
-    }
-    .flavor-guide-label {
-      margin: 0;
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: .16em;
-      text-transform: uppercase;
-      color: #b89467;
-    }
-    .flavor-guide-title {
-      margin: 0;
-      font-family: var(--serif);
-      font-size: clamp(28px, 3.4vw, 42px);
-      line-height: 1.18;
-      color: #f5ede1;
-    }
-    .flavor-guide-desc {
-      margin: 0;
-      max-width: 58ch;
-      color: rgba(244,236,225,.80);
-      line-height: 1.8;
-    }
-    .flavor-guide-points {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-    .flavor-guide-chip {
-      display: inline-flex;
-      align-items: center;
-      padding: 7px 12px;
-      border-radius: 999px;
-      background: rgba(255,255,255,.06);
-      border: 1px solid rgba(244,236,225,.16);
-      color: rgba(245,237,225,.92);
-      font-size: 12px;
-      font-weight: 600;
-    }
-    .flavor-guide-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 4px;
-    }
-    .flavor-guide-promo-card a {
-      color: inherit;
-    }
-    .flavor-guide-promo-card .btn-primary {
-      background: linear-gradient(135deg, #c8823f, #ddb56b);
-      color: #21160f;
-      border-color: transparent;
-      box-shadow: 0 12px 28px rgba(0,0,0,.24);
-    }
-    .flavor-guide-promo-card .btn-primary:hover {
-      background: linear-gradient(135deg, #d48c47, #e6bf76);
-      color: #1a120d;
-    }
-    .flavor-guide-promo-card .btn-ghost {
-      background: rgba(255,255,255,.14);
-      border-color: rgba(244,236,225,.28);
-      color: #f5ede1;
-    }
-    .flavor-guide-promo-card .btn-ghost:hover {
-      background: rgba(255,255,255,.22);
-      color: #fff8ee;
-    }
-    .flavor-guide-media {
-      position: relative;
-      min-height: 100%;
-      background: #140e0a;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-    }
-    .flavor-guide-media img {
-      width: 100%;
-      max-width: 420px;
-      display: block;
-      object-fit: contain;
-      filter: drop-shadow(0 18px 30px rgba(0,0,0,.28));
-    }
-    /* ── flavor-val 텍스트 레이블 override ─── */
-    .flavor-val--text {
-      width: auto;
-      min-width: 54px;
-      white-space: nowrap;
-    }
-
-    /* ── 오늘의 일상 드립백 시리즈 ────────── */
-    .vr-drip-series {
-      padding: 20px 22px 22px;
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      margin-top: 4px;
-    }
-    .vr-drip-eyebrow {
-      font-size: 10px; font-weight: 800; letter-spacing: 1.4px;
-      text-transform: uppercase; color: var(--accent); margin: 0 0 4px;
-    }
-    .vr-drip-series h4 {
-      font-family: var(--serif); font-size: 15px; font-weight: 600;
-      margin: 0 0 5px; color: var(--text);
-    }
-    .vr-drip-desc {
-      font-size: 12.5px; color: var(--muted); margin: 0 0 14px;
-      line-height: 1.6; word-break: keep-all;
-    }
-    .vr-drip-grid {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 8px;
-    }
-    .vr-drip-card {
-      text-decoration: none; color: var(--text);
-      border: 1px solid var(--line); border-radius: 11px;
-      overflow: hidden; background: var(--bg);
-      transition: transform .18s ease, box-shadow .18s ease;
-      display: flex; flex-direction: column;
-    }
-    .vr-drip-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
-    .vr-drip-img { aspect-ratio: 1/1; overflow: hidden; background: var(--bg2); }
-    .vr-drip-img img {
-      width: 100%; height: 100%; object-fit: cover; display: block;
-      transition: transform .28s ease;
-    }
-    .vr-drip-card:hover .vr-drip-img img { transform: scale(1.06); }
-    .vr-drip-info { padding: 8px 9px 10px; display: flex; flex-direction: column; gap: 2px; }
-    .vr-drip-time  { font-size: 12px; font-weight: 700; }
-    .vr-drip-cnt   { font-size: 10px; color: var(--muted); }
-    .vr-drip-price { font-size: 12px; font-weight: 800; margin-top: 3px; }
-    .vr-drip-orig  { font-size: 10px; color: var(--muted); font-weight: 400; text-decoration: line-through; margin-left: 3px; }
-    @media (max-width: 640px) {
-      .vr-drip-grid { grid-template-columns: repeat(3, 1fr); }
-    }
-    @media (max-width: 480px) {
-      .vr-drip-grid { grid-template-columns: repeat(2, 1fr); gap: 6px; }
-      .vr-drip-info { padding: 6px 7px 8px; }
-    }
-
-    @media (max-width: 900px) {
-      .products-list-page .page-hero {
-        padding-bottom: 0;
-      }
-      .products-list-page .blends-section > .container {
-        row-gap: 8px;
-      }
-      .volcano-feature-row {
-        margin-top: 0;
-        margin-bottom: 10px;
-      }
-      .volcano-feature-card {
-        width: 100%;
-        flex-direction: column;
-      }
-      .volcano-feature-card .blend-poster {
-        width: 100%;
-        height: 220px;
-      }
-      .products-list-page .blends-section {
-        padding-top: 0 !important;
-      }
-      .flavor-guide-promo-card {
-        grid-template-columns: 1fr;
-      }
-      .flavor-guide-copy {
-        padding: 24px 22px 0;
-      }
-      .flavor-guide-media {
-        padding: 0 22px 24px;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="../assets/css/hm.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "드립백은 어떻게 내리나요?", "acceptedAnswer": {"@type": "Answer", "text": "드립백을 컵에 걸고 뜨거운 물 15ml로 15초 동안 뜸을 들인 다음, 35ml씩 서너 번 나눠 부어주세요. 부드럽게 드시려면 85°C, 진하게 드시려면 92°C 물이 좋습니다."}}, {"@type": "Question", "name": "유통기한은 얼마나 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "제조일로부터 2년입니다. 드립백마다 질소를 채워 개별 포장합니다."}}, {"@type": "Question", "name": "실버스킨을 제거하면 무엇이 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "실버스킨은 원두에 붙어 있는 얇은 껍질입니다. 자체 Inside-Out 공정으로 99% 제거해 맛이 더 깨끗하고 선명합니다."}}, {"@type": "Question", "name": "기업 선물로 많이 주문할 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "가능합니다. 문의 페이지에 수량과 필요한 날짜를 남겨주시면 안내해 드립니다. 회사 로고를 인쇄한 드립백은 100개부터 제작합니다."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.pnscoffee.com/"}, {"@type": "ListItem", "position": 2, "name": "드립백 커피", "item": "https://www.pnscoffee.com/products/"}]}</script>
 </head>
-<body class="products-list-page">
-
-  <header class="site-header notranslate" translate="no" id="top">
+<body>
+<header class="site-header notranslate" translate="no" id="top">
     <div class="container header-inner">
-      <a class="brand" href="../index.html" aria-label="홈으로">
+      <a class="brand" href="../index.html#top" aria-label="홈으로">
         <span class="brand-mark"><img src="../assets/img/web/pns-logo-upscaled.webp" alt="PNS 팔롬비니 로고"/></span>
         <span class="brand-name">PNS 팔롬비니</span>
       </a>
+
       <nav class="nav notranslate" translate="no" aria-label="주요 메뉴">
         <div class="nav-item">
           <a href="../index.html#about">브랜드</a>
           <div class="nav-dropdown">
             <a href="../index.html#tech">기술력</a>
-            <a href="../index.html#heritage">헤리티지</a>
+            <a href="../index.html#heritage">소스</a>
             <a href="../index.html#faq">FAQ</a>
             <div class="nav-sub-group">
               <a class="nav-sub-trigger">PNS Lab <svg class="nav-sub-arrow" width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 2 7 5 3 8"/></svg></a>
@@ -304,7 +50,7 @@
           </div>
         </div>
         <div class="nav-item">
-          <a href="#">제품</a>
+          <a href="../index.html#products">제품</a>
           <div class="nav-dropdown">
             <a href="../products/">PNS &#xD314;&#xB86C;&#xBE44;&#xB2C8; &#xC0C1;&#xD488; &#xB77C;&#xC778;&#xC5C5;</a>
             <a href="../lineup.html">&#xD611;&#xB825;&#xC0AC; &#xC0C1;&#xD488; &#xB77C;&#xC778;&#xC5C5;</a>
@@ -320,7 +66,9 @@
             <a href="../roasting-machines/">로스팅 머신 라인업</a>
           </div>
         </div>
-<div class="nav-item"><a href="../b2b-lineup.html">B2B</a><div class="nav-dropdown">
+<div class="nav-item">
+          <a href="../b2b-lineup.html">B2B</a>
+          <div class="nav-dropdown">
             <a href="../b2b-lineup.html">B2B 상품 라인업</a>
             <div class="nav-dropdown-label">드립백 B2B</div>
             <a href="../custom-edition.html">드립백 OEM 주문</a>
@@ -330,7 +78,8 @@
             <div class="nav-dropdown-label">봉투 필름지 B2B</div>
             <a href="../film-custom.html">봉투 필름지 맞춤 주문</a>
             <a href="../b2b-film.html">봉투 필름지 생산 현장 보기</a>
-          </div></div>
+          </div>
+        </div>
         <div class="nav-item"><a href="../contact.html">문의</a><div class="nav-dropdown">
             <a href="../contact.html">일반 문의</a>
             <a href="../contact-drip.html">B2B 드립백 문의</a>
@@ -341,6 +90,7 @@
           </div></div>
         <a href="../partners.html">고객·협력사</a>
       </nav>
+
       <div class="header-actions">
         <!-- 언어 토글 -->
         <div id="google_translate_element"></div>
@@ -349,341 +99,25 @@
           <button class="lang-btn" data-gtlang="en">EN</button>
           <button class="lang-btn" data-gtlang="zh-CN">中</button>
         </div>
+        <!-- 인스타그램 -->
         <a class="insta-link" href="https://www.instagram.com/palombini_eunhaeng" target="_blank" rel="noopener" aria-label="Instagram">
           <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
         </a>
-        <a class="store-link" href="https://smartstore.naver.com/palombini" target="_blank" rel="noopener" aria-label="네이버 스마트스토어" data-store-link>
-          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9h16"></path><path d="M6 9V7.8A2.8 2.8 0 0 1 8.8 5h6.4A2.8 2.8 0 0 1 18 7.8V9"></path><path d="M5.5 9h13l-.8 9.5a1.5 1.5 0 0 1-1.49 1.37H7.3a1.5 1.5 0 0 1-1.49-1.37L5.5 9Z"></path><path d="M9 13.5h6"></path><path d="M9 16.5h6"></path></svg>
-        </a>
-        <button type="button" class="menu-toggle" data-mobile-menu-toggle aria-controls="mobileNavPanel" aria-expanded="false" aria-label="모바일 메뉴 열기">
-          <span class="menu-toggle-icon" aria-hidden="true">
-            <span class="menu-toggle-bar"></span>
-            <span class="menu-toggle-bar"></span>
-            <span class="menu-toggle-bar"></span>
-          </span>
-        </button>
+        <a class="btn btn-primary" href="../contact-drip.html">제작 문의</a>
       </div>
     </div>
   </header>
-
-  <main>
-    <div class="container">
-      <div class="breadcrumb">
-        <a href="../index.html">홈</a>
-        <span class="breadcrumb-sep">›</span>
-        <span>프리미엄 드립백 커피</span>
-      </div>
-    </div>
-
-    <!-- 페이지 히어로 -->
-    <section class="page-hero">
-      <div class="container">
-        <div class="page-hero-inner">
-          <p class="eyebrow">Premium Drip Bag Coffee</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ── 원두 블렌드 섹션 ── -->
-    <section class="section blends-section" style="padding-top:16px;padding-bottom:0;">
-      <div class="container">
-        <div class="volcano-feature-row">
-          <div class="blend-card volcano-feature-card">
-            <img class="blend-poster" src="../assets/img/web/volcano-ruby-img-02-4f01.webp" alt="Volcano Ruby 원두 이미지"/>
-            <div class="blend-card-body">
-              <div>
-                <p style="font-size:11px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);margin:0 0 4px;">Volcano Ruby</p>
-                <h3 class="blend-name">볼케이노 루비 (VOLCANO RUBY)</h3>
-                <p class="blend-tagline">화산 고산지대 프리미엄 로부스타. 묵직한 바디와 베리 계열 단맛, 스모키한 피니시가 특징인 시그니처 원두.</p>
-              </div>
-              <div class="flavor-bars">
-                <div class="flavor-row"><span class="flavor-label">바디</span><div class="flavor-track"><div class="flavor-fill body" style="width:90%"></div></div><span class="flavor-val flavor-val--text">매우 강함</span></div>
-                <div class="flavor-row"><span class="flavor-label">단맛</span><div class="flavor-track"><div class="flavor-fill sweet" style="width:72%"></div></div><span class="flavor-val flavor-val--text">중간</span></div>
-                <div class="flavor-row"><span class="flavor-label">산미</span><div class="flavor-track"><div class="flavor-fill acid" style="width:48%"></div></div><span class="flavor-val flavor-val--text">중간 이상</span></div>
-                <div class="flavor-row"><span class="flavor-label">피니시</span><div class="flavor-track"><div class="flavor-fill roast" style="width:82%"></div></div><span class="flavor-val flavor-val--text">강함</span></div>
-              </div>
-              <div class="blend-tags">
-                <span class="blend-tag">다크 초콜릿</span><span class="blend-tag">체리</span><span class="blend-tag">스모키</span>
-              </div>
-              <a class="btn btn-ghost" href="volcano-ruby.html" style="justify-content:center;">상세 보기 →</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- 오늘의 일상 드립백 시리즈 -->
-        <div class="vr-drip-series">
-          <p class="vr-drip-eyebrow">Volcano Ruby × Drip Bag</p>
-          <h4>오늘의 일상 시리즈</h4>
-          <p class="vr-drip-desc">같은 볼케이노 루비 원두, 다른 배전. 하루의 시간에 맞춰 향의 결과 바디의 무게를 다르게 담았습니다.</p>
-          <div class="vr-drip-grid">
-
-            <a class="vr-drip-card" href="https://smartstore.naver.com/palombini/products/13361948982" target="_blank" rel="noopener">
-              <div class="vr-drip-img"><img src="../assets/img/web/volcano-ruby-6-6b70.webp" alt="새벽 6시 드립백" loading="lazy"/></div>
-              <div class="vr-drip-info">
-                <span class="vr-drip-time">새벽 6시</span>
-                <span class="vr-drip-cnt">10개입</span>
-                <span class="vr-drip-price">₩20,000</span>
-              </div>
-            </a>
-
-            <a class="vr-drip-card" href="https://smartstore.naver.com/palombini/products/13361967850" target="_blank" rel="noopener">
-              <div class="vr-drip-img"><img src="../assets/img/web/volcano-ruby-10-9223.webp" alt="아침 10시 드립백" loading="lazy"/></div>
-              <div class="vr-drip-info">
-                <span class="vr-drip-time">아침 10시</span>
-                <span class="vr-drip-cnt">10개입</span>
-                <span class="vr-drip-price">₩20,000</span>
-              </div>
-            </a>
-
-            <a class="vr-drip-card" href="https://smartstore.naver.com/palombini/products/13361974983" target="_blank" rel="noopener">
-              <div class="vr-drip-img"><img src="../assets/img/web/volcano-ruby-2-6986.webp" alt="낮 2시 드립백" loading="lazy"/></div>
-              <div class="vr-drip-info">
-                <span class="vr-drip-time">낮 2시</span>
-                <span class="vr-drip-cnt">10개입</span>
-                <span class="vr-drip-price">₩20,000</span>
-              </div>
-            </a>
-
-            <a class="vr-drip-card" href="https://smartstore.naver.com/palombini/products/13361987919" target="_blank" rel="noopener">
-              <div class="vr-drip-img"><img src="../assets/img/web/volcano-ruby-6-3fe5.webp" alt="저녁 6시 드립백" loading="lazy"/></div>
-              <div class="vr-drip-info">
-                <span class="vr-drip-time">저녁 6시</span>
-                <span class="vr-drip-cnt">10개입</span>
-                <span class="vr-drip-price">₩20,000</span>
-              </div>
-            </a>
-
-            <a class="vr-drip-card" href="https://smartstore.naver.com/palombini/products/13361995108" target="_blank" rel="noopener">
-              <div class="vr-drip-img"><img src="../assets/img/web/volcano-ruby-10-d96a.webp" alt="밤 10시 드립백" loading="lazy"/></div>
-              <div class="vr-drip-info">
-                <span class="vr-drip-time">밤 10시</span>
-                <span class="vr-drip-cnt">15개입</span>
-                <span class="vr-drip-price">₩20,000 <span class="vr-drip-orig">₩30,000</span></span>
-              </div>
-            </a>
-
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- 드립백 제품 목록 -->
-    <section class="section" id="productsCatalog">
-      <div class="container">
-        <div class="products-grid">
-
-          <!-- 제품 1: 10개입 스탠다드 -->
-          <div class="product-card">
-            <div class="product-card-img">
-              <img src="../assets/img/web/product-drip-10.webp" alt="팔롬비니 드립백 10개입" loading="lazy"/>
-            </div>
-            <div class="product-card-body">
-              <p class="product-card-tag">Best Seller</p>
-              <h3 class="product-card-name">팔롬비니 드립백 10개입</h3>
-              <p class="product-card-desc">이탈리아 로스팅 원두 100%. 팔롬비니 로마·그란바 블렌드를 드립백으로. 집, 사무실, 어디서든 편하게 즐기는 프리미엄 한 잔.</p>
-              <div class="product-card-badges">
-                <span class="product-card-badge">99% 실버스킨 제거</span>
-                <span class="product-card-badge">질소 충전</span>
-                <span class="product-card-badge">10개입</span>
-              </div>
-              <div class="product-card-actions">
-                <a class="btn btn-ghost" href="drip-10.html">상세 보기</a>
-                <a class="btn btn-primary" href="https://smartstore.naver.com/palombini" target="_blank" rel="noopener">구매하기</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- 제품 2: 10개입 선물용 -->
-          <div class="product-card">
-            <div class="product-card-img">
-              <img src="../assets/img/web/product-drip-10-gift.webp" alt="팔롬비니 드립백 10개입 선물용" loading="lazy"/>
-            </div>
-            <div class="product-card-body">
-              <p class="product-card-tag">Gift Set</p>
-              <h3 class="product-card-name">팔롬비니 드립백 10개입 선물용</h3>
-              <p class="product-card-desc">로마(ROMA)와 그란바(GRAN BAR) 블렌드로 구성된 선물 세트. 소중한 분께 드리는 이탈리아 헤리티지 커피 선물.</p>
-              <div class="product-card-badges">
-                <span class="product-card-badge">선물 패키징</span>
-                <span class="product-card-badge">Roma + Gran Bar</span>
-                <span class="product-card-badge">10개입</span>
-              </div>
-              <div class="product-card-actions">
-                <a class="btn btn-ghost" href="drip-10-gift.html">상세 보기</a>
-                <a class="btn btn-primary" href="https://smartstore.naver.com/palombini" target="_blank" rel="noopener">구매하기</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- 제품 3: 30개입 선물용 -->
-          <div class="product-card">
-            <div class="product-card-img">
-              <img src="../assets/img/web/product-drip-30-gift.webp" alt="팔롬비니 드립백 30개입 선물용" loading="lazy"/>
-            </div>
-            <div class="product-card-body">
-              <p class="product-card-tag">Premium Gift</p>
-              <h3 class="product-card-name">팔롬비니 드립백 30개입 선물용</h3>
-              <p class="product-card-desc">로마·그란바·돌체이탈리아 3종 블렌드 30개 구성. 명절, 기업 선물, 특별한 날을 위한 프리미엄 커피 선물 세트.</p>
-              <div class="product-card-badges">
-                <span class="product-card-badge">프리미엄 선물박스</span>
-                <span class="product-card-badge">3종 블렌드</span>
-                <span class="product-card-badge">30개입</span>
-              </div>
-              <div class="product-card-actions">
-                <a class="btn btn-ghost" href="drip-30-gift.html">상세 보기</a>
-                <a class="btn btn-primary" href="https://smartstore.naver.com/palombini" target="_blank" rel="noopener">구매하기</a>
-              </div>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- 하단 CTA -->
-        <div class="callout is-visible" style="text-align:center; margin-top: 0;">
-          <p style="margin:0 0 14px; font-size:16px;">대량 구매 또는 기업 선물 주문은 별도 문의해 주세요.</p>
-          <div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap;">
-            <a class="btn btn-primary" href="https://smartstore.naver.com/palombini" target="_blank" rel="noopener">스마트스토어 바로가기 →</a>
-            <a class="btn btn-ghost" href="../contact.html">대량 구매 문의</a>
-            <a class="btn btn-ghost" href="../flavor-guide.html">취향 찾기 가이드</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section flavor-guide-promo">
-      <div class="container">
-        <div class="card flavor-guide-promo-card is-visible">
-          <div class="flavor-guide-copy">
-            <p class="flavor-guide-label">Flavor Guide</p>
-            <h1 class="flavor-guide-title">내 취향에 맞는<br>PALOMBINI 드립백 찾기</h1>
-            <p class="flavor-guide-desc">세 가지 질문으로 지금의 기분과 취향에 가장 잘 맞는 PALOMBINI 드립백 블렌드를 추천해 드립니다. 먼저 감각적인 인상으로 접근하고, 그다음 왜 잘 맞는지 맛의 구조로 설명합니다.</p>
-            <div class="flavor-guide-points">
-              <span class="flavor-guide-chip">15가지 블렌드</span>
-              <span class="flavor-guide-chip">3단계 질문</span>
-              <span class="flavor-guide-chip">1~2개 추천 결과</span>
-            </div>
-            <div class="flavor-guide-actions">
-              <a class="btn btn-primary" href="../flavor-guide.html">취향 찾기 시작하기</a>
-              <a class="btn btn-ghost" href="volcano-ruby.html">볼케이노 루비 먼저 보기</a>
-            </div>
-          </div>
-          <div class="flavor-guide-media">
-            <img src="../assets/img/web/flavor-guide-roma-img.webp" alt="PALOMBINI 드립백 취향 찾기 가이드 대표 이미지" loading="lazy"/>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 브랜드 미니 섹션 -->
-    <section class="section alt">
-      <div class="container" style="text-align:center; max-width:680px; margin: 0 auto;">
-        <h2 class="section-title is-visible">왜 PNS 팔롬비니인가요?</h2>
-        <div class="grid-3" style="margin-top:24px; text-align:left;">
-          <div class="result-card is-visible">
-
-            <h4>99% 실버스킨 제거</h4>
-            <p>Inside-Out 공정으로 더 깨끗하고 선명한 맛.</p>
-          </div>
-          <div class="result-card is-visible">
-
-            <h4>이탈리아 헤리티지</h4>
-            <p>1940년대 로마, Caffè Palombini의 블렌딩 철학.</p>
-          </div>
-          <div class="result-card is-visible">
-
-            <h4>화산 토양 테루아</h4>
-            <p>베트남 중부고원 현무암 토양이 만든 풍부한 바디감.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 팔롬비니 블렌드 라인업 -->
-    <section class="section" style="padding-top:28px;padding-bottom:48px;">
-      <div class="container">
-        <p class="eyebrow">Caffè Palombini</p>
-        <h2 class="section-title is-visible" style="margin-bottom:20px;">팔롬비니 원두 블렌드</h2>
-        <div class="blends-grid blends-grid-secondary">
-          <!-- ROMA -->
-          <div class="blend-card">
-            <img class="blend-poster" src="../assets/img/web/blend-roma.webp" alt="Palombini Roma 블렌드 포스터"/>
-            <div class="blend-card-body">
-              <div>
-                <p style="font-size:11px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);margin:0 0 4px;">Roma</p>
-                <h3 class="blend-name">로마 (ROMA)</h3>
-                <p class="blend-tagline">100% 아라비카. 시트러스와 과일향의 산뜻한 산미, 아몬드와 건과일 아로마의 섬세한 블렌드.</p>
-              </div>
-              <div class="flavor-bars">
-                <div class="flavor-row"><span class="flavor-label">쓴맛</span><div class="flavor-track"><div class="flavor-fill bitter" style="width:38%"></div></div><span class="flavor-val">38</span></div>
-                <div class="flavor-row"><span class="flavor-label">단맛</span><div class="flavor-track"><div class="flavor-fill sweet" style="width:58%"></div></div><span class="flavor-val">58</span></div>
-                <div class="flavor-row"><span class="flavor-label">산미</span><div class="flavor-track"><div class="flavor-fill acid" style="width:72%"></div></div><span class="flavor-val">72</span></div>
-                <div class="flavor-row"><span class="flavor-label">바디</span><div class="flavor-track"><div class="flavor-fill body" style="width:50%"></div></div><span class="flavor-val">50</span></div>
-              </div>
-              <div class="blend-tags">
-                <span class="blend-tag">시트러스</span><span class="blend-tag">아몬드</span><span class="blend-tag">산뜻한 산미</span>
-              </div>
-              <a class="btn btn-ghost" href="roma.html" style="justify-content:center;">상세 보기 →</a>
-            </div>
-          </div>
-
-          <!-- GRAN BAR -->
-          <div class="blend-card">
-            <img class="blend-poster" src="../assets/img/web/blend-gran-bar.webp" alt="Palombini Gran Bar 블렌드 포스터"/>
-            <div class="blend-card-body">
-              <div>
-                <p style="font-size:11px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);margin:0 0 4px;">Gran Bar</p>
-                <h3 class="blend-name">그란바 (GRAN BAR)</h3>
-                <p class="blend-tagline">풍성하고 벨벳처럼 부드러운 블렌드. 이탈리아 프리미엄 바 전용 전문 바리스타용 블렌드.</p>
-              </div>
-              <div class="flavor-bars">
-                <div class="flavor-row"><span class="flavor-label">쓴맛</span><div class="flavor-track"><div class="flavor-fill bitter" style="width:72%"></div></div><span class="flavor-val">72</span></div>
-                <div class="flavor-row"><span class="flavor-label">단맛</span><div class="flavor-track"><div class="flavor-fill sweet" style="width:62%"></div></div><span class="flavor-val">62</span></div>
-                <div class="flavor-row"><span class="flavor-label">산미</span><div class="flavor-track"><div class="flavor-fill acid" style="width:25%"></div></div><span class="flavor-val">25</span></div>
-                <div class="flavor-row"><span class="flavor-label">바디</span><div class="flavor-track"><div class="flavor-fill body" style="width:80%"></div></div><span class="flavor-val">80</span></div>
-              </div>
-              <div class="blend-tags">
-                <span class="blend-tag">다크 카카오</span><span class="blend-tag">건과일</span><span class="blend-tag">달콤한 여운</span>
-              </div>
-              <a class="btn btn-ghost" href="gran-bar.html" style="justify-content:center;">상세 보기 →</a>
-            </div>
-          </div>
-
-          <!-- DOLCE ITALIA -->
-          <div class="blend-card">
-            <img class="blend-poster" src="../assets/img/web/blend-dolce-italia.webp" alt="Palombini Dolce Italia 블렌드 포스터"/>
-            <div class="blend-card-body">
-              <div>
-                <p style="font-size:11px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);margin:0 0 4px;">Dolce Italia</p>
-                <h3 class="blend-name">돌체 이탈리아 (DOLCE ITALIA)</h3>
-                <p class="blend-tagline">매일의 우아함. 아라비카 중심의 부드럽고 달콤한 이탈리아 정통 올데이 블렌드.</p>
-              </div>
-              <div class="flavor-bars">
-                <div class="flavor-row"><span class="flavor-label">쓴맛</span><div class="flavor-track"><div class="flavor-fill bitter" style="width:52%"></div></div><span class="flavor-val">52</span></div>
-                <div class="flavor-row"><span class="flavor-label">단맛</span><div class="flavor-track"><div class="flavor-fill sweet" style="width:78%"></div></div><span class="flavor-val">78</span></div>
-                <div class="flavor-row"><span class="flavor-label">산미</span><div class="flavor-track"><div class="flavor-fill acid" style="width:35%"></div></div><span class="flavor-val">35</span></div>
-                <div class="flavor-row"><span class="flavor-label">바디</span><div class="flavor-track"><div class="flavor-fill body" style="width:65%"></div></div><span class="flavor-val">65</span></div>
-              </div>
-              <div class="blend-tags">
-                <span class="blend-tag">바닐라</span><span class="blend-tag">건과일</span><span class="blend-tag">아몬드</span>
-              </div>
-              <a class="btn btn-ghost" href="dolce-italia.html" style="justify-content:center;">상세 보기 →</a>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="site-footer">
+<main class="hm">
+<section class="hm-top"><div class="w"><nav class="crumb" aria-label="현재 위치"><a href="../index.html">홈</a> › <span>드립백 커피</span></nav><div class="g"><div><h1>드립백 커피<small>팔롬비니 드립백 · 커피 선물세트 · 볼케이노 루비</small></h1><p class="d">로마의 커피 브랜드 카페 팔롬비니(Caffè Palombini)의 블렌드와 베트남 화산지대에서 자란 볼케이노 루비를 드립백으로 만듭니다.</p><div class="hm-acts"><a class="hm-btn" href="https://smartstore.naver.com/palombini" target="_blank" rel="noopener">스마트스토어에서 구매</a><a class="hm-link" href="../flavor-guide.html">세 가지 질문으로 취향 찾기</a></div></div><img src="../assets/img/web/scene-palombini.webp" alt="원목 테이블에 놓인 로마, 그란바, 돌체 이탈리아 드립백 (연출 이미지)" width="1536" height="1024" class="ph" fetchpriority="high"></div></div></section><section class="hm-sec pale"><div class="w"><h2>팔롬비니 드립백</h2><p class="lead">하나씩 질소를 채워 포장합니다. 직접 마실 용도인지, 선물할 용도인지에 따라 고르시면 됩니다.</p><div class="hm-plist wide"><div><a href="../products/drip-10.html"><img src="../assets/img/web/product-drip-10.webp" alt="빨간색과 초록색 팔롬비니 드립백 상자" width="1536" height="1024" loading="lazy"><h3>드립백 10개입</h3></a><p>집과 사무실에서 마시는 기본 구성<br>로마·그란바</p><p class="buy"><a class="hm-link" href="../products/drip-10.html">구성 보기</a></p></div><div><a href="../products/drip-10-gift.html"><img src="../assets/img/web/product-drip-10-gift.webp" alt="빨간 리본을 두른 흰 상자와 로마, 그란바 드립백" width="1500" height="1000" loading="lazy"><h3>드립백 10개입 선물세트</h3></a><p>리본 상자에 담은 작은 선물<br>로마·그란바</p><p class="buy"><a class="hm-link" href="../products/drip-10-gift.html">구성 보기</a></p></div><div><a href="../products/drip-30-gift.html"><img src="../assets/img/web/product-drip-30-gift.webp" alt="30개입 드립백 선물세트를 펼쳐 놓은 모습" width="1375" height="1400" loading="lazy"><h3>드립백 30개입 선물세트</h3></a><p>세 가지 블렌드를 모두 담은 선물<br>로마·그란바·돌체 이탈리아</p><p class="buy"><a class="hm-link" href="../products/drip-30-gift.html">구성 보기</a></p></div></div></div></section><section class="hm-sec"><div class="w"><h2>세 가지 블렌드, 이렇게 다릅니다</h2><div class="hm-scroll"><table class="hm-tbl wide"><thead><tr><td></td><th scope="col"><a href="../products/roma.html"><img class=thumb src="../assets/img/web/cut-16.webp" alt="" width="420" height="491" loading="lazy">로마</a></th><th scope="col"><a href="../products/gran-bar.html"><img class=thumb src="../assets/img/web/cut-15.webp" alt="" width="420" height="485" loading="lazy">그란바</a></th><th scope="col"><a href="../products/dolce-italia.html"><img class=thumb src="../assets/img/web/cut-14.webp" alt="" width="420" height="483" loading="lazy">돌체 이탈리아</a></th></tr></thead><tbody><tr><th scope="row">이런 분께</th><td>산뜻한 산미를 좋아하는 분</td><td>진하고 고소한 커피를 좋아하는 분</td><td>부드럽고 달콤한 커피를 좋아하는 분</td></tr><tr><th scope="row">맛</th><td>시트러스, 열대과일, 후추</td><td>다크카카오, 달콤한 견과류</td><td>카카오, 달콤한 견과류</td></tr><tr><th scope="row">향</th><td>아몬드, 건과일</td><td>건과일, 구운 과자 향</td><td>바닐라, 건과일, 아몬드</td></tr><tr><th scope="row">바디와 산미</th><td>미디엄 바디, 산뜻한 산미</td><td>두드러진 바디, 낮은 산미</td><td>미디엄 바디, 낮은 산미</td></tr><tr><th scope="row">원두 구성</th><td>100% 아라비카 (남미·아프리카산)</td><td>아라비카 40% + 로부스타 60%</td><td>아라비카 중심 블렌드</td></tr><tr><th scope="row">로스팅</th><td>미디엄 로스트</td><td>미디엄-다크 로스트</td><td>미디엄 로스트</td></tr><tr><td></td><td><a class="hm-link" href="../products/roma.html">자세히 보기</a></td><td><a class="hm-link" href="../products/gran-bar.html">자세히 보기</a></td><td><a class="hm-link" href="../products/dolce-italia.html">자세히 보기</a></td></tr></tbody></table></div></div></section><section class="hm-pal"><img src="../assets/img/home/volcano.webp" alt="볼케이노 루비 원두 봉투" width="800" height="1200" loading="lazy"><div class="tx"><h2>볼케이노 루비</h2><p>베트남 화산 고산지대에서 자란 프리미엄 로부스타입니다. 묵직한 바디에 베리 계열의 단맛이 있고, 다크 초콜릿과 스모키한 향이 길게 남습니다.</p><a class="hm-link" href="../products/volcano-ruby.html">산지와 가공 과정 보기</a></div></section><section class="hm-sec"><div class="w"><h2>오늘의 일상</h2><p class="lead">볼케이노 루비 원두를 시간대에 맞춰 다르게 볶은 드립백입니다. 사진을 누르면 스마트스토어로 이동합니다.</p><ul class="hm-five"><li><a href="https://smartstore.naver.com/palombini/products/13361948982" target="_blank" rel="noopener"><img src="../assets/img/web/volcano-ruby-6-6b70.webp" alt="오늘의 일상 새벽 6시 드립백" width="1450" height="1600" loading="lazy"><b>새벽 6시</b></a><span>10개입, 20,000원</span></li><li><a href="https://smartstore.naver.com/palombini/products/13361967850" target="_blank" rel="noopener"><img src="../assets/img/web/volcano-ruby-10-9223.webp" alt="오늘의 일상 아침 10시 드립백" width="1374" height="1600" loading="lazy"><b>아침 10시</b></a><span>10개입, 20,000원</span></li><li><a href="https://smartstore.naver.com/palombini/products/13361974983" target="_blank" rel="noopener"><img src="../assets/img/web/volcano-ruby-2-6986.webp" alt="오늘의 일상 낮 2시 드립백" width="1406" height="1600" loading="lazy"><b>낮 2시</b></a><span>10개입, 20,000원</span></li><li><a href="https://smartstore.naver.com/palombini/products/13361987919" target="_blank" rel="noopener"><img src="../assets/img/web/volcano-ruby-6-3fe5.webp" alt="오늘의 일상 저녁 6시 드립백" width="1420" height="1600" loading="lazy"><b>저녁 6시</b></a><span>10개입, 20,000원</span></li><li><a href="https://smartstore.naver.com/palombini/products/13361995108" target="_blank" rel="noopener"><img src="../assets/img/web/volcano-ruby-10-d96a.webp" alt="오늘의 일상 밤 10시 드립백" width="1407" height="1600" loading="lazy"><b>밤 10시</b></a><span>15개입, 20,000원 <s>30,000원</s></span></li></ul></div></section><section class="hm-faq" id="faq"><div class="w"><h2>자주 묻는 질문</h2><div><details><summary>드립백은 어떻게 내리나요?</summary><div>드립백을 컵에 걸고 뜨거운 물 15ml로 15초 동안 뜸을 들인 다음, 35ml씩 서너 번 나눠 부어주세요. 부드럽게 드시려면 85°C, 진하게 드시려면 92°C 물이 좋습니다.</div></details><details><summary>유통기한은 얼마나 되나요?</summary><div>제조일로부터 2년입니다. 드립백마다 질소를 채워 개별 포장합니다.</div></details><details><summary>실버스킨을 제거하면 무엇이 다른가요?</summary><div>실버스킨은 원두에 붙어 있는 얇은 껍질입니다. 자체 Inside-Out 공정으로 99% 제거해 맛이 더 깨끗하고 선명합니다.</div></details><details><summary>기업 선물로 많이 주문할 수 있나요?</summary><div>가능합니다. 문의 페이지에 수량과 필요한 날짜를 남겨주시면 안내해 드립니다. 회사 로고를 인쇄한 드립백은 100개부터 제작합니다.</div></details></div></div></section><section class="hm-ct" id="contact"><div class="w"><h2>여러 상자가 필요하신가요</h2><p style="margin-top:14px">기업 선물과 대량 구매는 수량과 날짜를 알려주시면 따로 안내해 드립니다.</p><a class="hm-btn" href="../contact.html" style="background:#fff;color:#2B1D14;margin-top:28px">대량 구매 문의</a> <a class="hm-link" href="tel:010-2604-5567" style="margin-left:20px">010-2604-5567</a></div></section>
+</main>
+<footer class="site-footer">
       <div class="container">
         <div class="footer-sitemap">
           <div class="footer-col">
             <h4>브랜드</h4>
             <a href="../index.html#about">회사 소개</a>
             <a href="../index.html#tech">기술력</a>
-            <a href="../index.html#heritage">헤리티지</a>
+            <a href="../index.html#heritage">소스</a>
             <a href="../index.html#faq">FAQ</a>
           </div>
           <div class="footer-col">
@@ -716,147 +150,20 @@
         </div>
         <div class="footer-bottom">
           <p>© <span id="year"></span> PNS 팔롬비니. All rights reserved.</p>
-          <p class="footer-sub">원두에서 패키지까지 · Caffè Palombini Heritage · Volcano Ruby · Custom Drip Bag · Packaging Machines</p>
+          <p class="footer-sub" data-i18n="footer-sub">원두에서 패키지까지 · Caffè Palombini Heritage · Volcano Ruby · Custom Drip Bag · Packaging Machines</p>
         </div>
       </div>
     </footer>
-
-  <script>
-    window.T = [
-      /* ── Breadcrumb ── */
-      ['.breadcrumb a', 'Home'],
-      ['.breadcrumb span:last-child', 'Premium Drip Bag Coffee'],
-
-      /* ── Volcano Ruby Feature ── */
-      ['.volcano-feature-card .blend-name', 'Volcano Ruby (VOLCANO RUBY)'],
-      ['.volcano-feature-card .blend-tagline', 'Premium Robusta from volcanic highlands. A signature bean with a heavy body, berry-toned sweetness, and a smoky finish.'],
-      ['.volcano-feature-card .flavor-label', 'Body', 0],
-      ['.volcano-feature-card .flavor-label', 'Sweetness', 1],
-      ['.volcano-feature-card .flavor-label', 'Acidity', 2],
-      ['.volcano-feature-card .flavor-label', 'Finish', 3],
-      ['.volcano-feature-card .flavor-val--text', 'Very Strong', 0],
-      ['.volcano-feature-card .flavor-val--text', 'Medium', 1],
-      ['.volcano-feature-card .flavor-val--text', 'Medium-High', 2],
-      ['.volcano-feature-card .flavor-val--text', 'Strong', 3],
-      ['.volcano-feature-card .blend-tag', 'Dark Chocolate', 0],
-      ['.volcano-feature-card .blend-tag', 'Cherry', 1],
-      ['.volcano-feature-card .blend-tag', 'Smoky', 2],
-      ['.volcano-feature-card .btn-ghost', 'View Details \u2192'],
-
-      /* ── Daily Routine Drip Bag Series ── */
-      ['.vr-drip-series h4', 'Daily Routine Series'],
-      ['.vr-drip-desc', 'Same Volcano Ruby beans, different roast levels. We crafted distinct aroma profiles and body weights to match each moment of your day.'],
-      ['.vr-drip-time', '6 AM', 0],
-      ['.vr-drip-time', '10 AM', 1],
-      ['.vr-drip-time', '2 PM', 2],
-      ['.vr-drip-time', '6 PM', 3],
-      ['.vr-drip-time', '10 PM', 4],
-      ['.vr-drip-cnt', '10 bags', 0],
-      ['.vr-drip-cnt', '10 bags', 1],
-      ['.vr-drip-cnt', '10 bags', 2],
-      ['.vr-drip-cnt', '10 bags', 3],
-      ['.vr-drip-cnt', '15 bags', 4],
-
-      /* ── Product Catalog Cards ── */
-      ['.product-card-name', 'Palombini Drip Bag \u2014 10 Bags', 0],
-      ['.product-card-name', 'Palombini Drip Bag \u2014 10 Bags (Gift Set)', 1],
-      ['.product-card-name', 'Palombini Drip Bag \u2014 30 Bags (Gift Set)', 2],
-      ['.product-card-desc', '100% Italian-roasted beans. Palombini Roma & Gran Bar blends in a drip bag. A premium cup you can enjoy anywhere \u2014 home, office, or on the go.', 0],
-      ['.product-card-desc', 'A gift set featuring Roma and Gran Bar blends. An Italian heritage coffee gift for someone special.', 1],
-      ['.product-card-desc', '30-bag set with three blends: Roma, Gran Bar, and Dolce Italia. A premium coffee gift for holidays, corporate gifting, and special occasions.', 2],
-      ['.product-card-badge', '99% Silverskin Removal', 0],
-      ['.product-card-badge', 'Nitrogen Flushed', 1],
-      ['.product-card-badge', '10 Bags', 2],
-      ['.product-card-badge', 'Gift Packaging', 3],
-      ['.product-card-badge', 'Roma + Gran Bar', 4],
-      ['.product-card-badge', '10 Bags', 5],
-      ['.product-card-badge', 'Premium Gift Box', 6],
-      ['.product-card-badge', '3 Blends', 7],
-      ['.product-card-badge', '30 Bags', 8],
-      ['.product-card-actions .btn-ghost', 'Details', 'all'],
-      ['.product-card-actions .btn-primary', 'Buy Now', 'all'],
-
-      /* ── Bottom CTA Callout ── */
-      ['.callout p', 'For bulk orders or corporate gifting, please contact us.'],
-      ['.callout .btn-primary', 'Visit Smart Store \u2192'],
-      ['.callout .btn-ghost', 'Bulk Order Inquiry', 0],
-      ['.callout .btn-ghost', 'Flavor Guide', 1],
-
-      /* ── Flavor Guide Promo ── */
-      ['.flavor-guide-title', 'Find Your Perfect<br>PALOMBINI Drip Bag'],
-      ['.flavor-guide-desc', 'Answer three simple questions and we will recommend the PALOMBINI drip bag blend that best matches your mood and taste. We start with sensory impressions, then explain the flavor structure behind the match.'],
-      ['.flavor-guide-chip', '15 Blends', 0],
-      ['.flavor-guide-chip', '3-Step Quiz', 1],
-      ['.flavor-guide-chip', '1\u20132 Recommendations', 2],
-      ['.flavor-guide-actions .btn-primary', 'Start the Flavor Guide'],
-      ['.flavor-guide-actions .btn-ghost', 'See Volcano Ruby First'],
-
-      /* ── Why PNS Palombini? ── */
-      ['.section.alt .section-title', 'Why PNS Palombini?'],
-      ['.section.alt .result-card h4', '99% Silverskin Removal', 0],
-      ['.section.alt .result-card p', 'Our Inside-Out process delivers a cleaner, more vibrant cup.', 0],
-      ['.section.alt .result-card h4', 'Italian Heritage', 1],
-      ['.section.alt .result-card p', 'The blending philosophy of Caff\u00E8 Palombini, born in 1940s Rome.', 1],
-      ['.section.alt .result-card h4', 'Volcanic Terroir', 2],
-      ['.section.alt .result-card p', 'Rich body from the basalt soils of Vietnam\u2019s Central Highlands.', 2],
-
-      /* ── Palombini Blend Lineup ── */
-      ['.blends-grid-secondary .blend-name', 'Roma (ROMA)', 0],
-      ['.blends-grid-secondary .blend-tagline', '100% Arabica. A delicate blend with bright citrus and fruit acidity, almond and dried fruit aromas.', 0],
-      ['.blends-grid-secondary .blend-name', 'Gran Bar (GRAN BAR)', 1],
-      ['.blends-grid-secondary .blend-tagline', 'Rich and velvety smooth. A professional barista blend for premium Italian bars.', 1],
-      ['.blends-grid-secondary .blend-name', 'Dolce Italia (DOLCE ITALIA)', 2],
-      ['.blends-grid-secondary .blend-tagline', 'Everyday elegance. A smooth, sweet, Arabica-forward all-day Italian blend.', 2],
-      ['.blends-grid-secondary .flavor-label', 'Bitterness', 0],
-      ['.blends-grid-secondary .flavor-label', 'Sweetness', 1],
-      ['.blends-grid-secondary .flavor-label', 'Acidity', 2],
-      ['.blends-grid-secondary .flavor-label', 'Body', 3],
-      ['.blends-grid-secondary .flavor-label', 'Bitterness', 4],
-      ['.blends-grid-secondary .flavor-label', 'Sweetness', 5],
-      ['.blends-grid-secondary .flavor-label', 'Acidity', 6],
-      ['.blends-grid-secondary .flavor-label', 'Body', 7],
-      ['.blends-grid-secondary .flavor-label', 'Bitterness', 8],
-      ['.blends-grid-secondary .flavor-label', 'Sweetness', 9],
-      ['.blends-grid-secondary .flavor-label', 'Acidity', 10],
-      ['.blends-grid-secondary .flavor-label', 'Body', 11],
-      ['.blends-grid-secondary .blend-tag', 'Citrus', 0],
-      ['.blends-grid-secondary .blend-tag', 'Almond', 1],
-      ['.blends-grid-secondary .blend-tag', 'Bright Acidity', 2],
-      ['.blends-grid-secondary .blend-tag', 'Dark Cacao', 3],
-      ['.blends-grid-secondary .blend-tag', 'Dried Fruit', 4],
-      ['.blends-grid-secondary .blend-tag', 'Sweet Aftertaste', 5],
-      ['.blends-grid-secondary .blend-tag', 'Vanilla', 6],
-      ['.blends-grid-secondary .blend-tag', 'Dried Fruit', 7],
-      ['.blends-grid-secondary .blend-tag', 'Almond', 8],
-      ['.blends-grid-secondary .btn-ghost', 'View Details \u2192', 'all'],
-
-      /* ── Blend Lineup Section Title ── */
-      ['section[style*="padding-bottom:48px"] .section-title', 'Palombini Bean Blends'],
-
-      /* ── Footer ── */
-      ['.footer-sub', '99% Silverskin Removal (in-house process) \u00B7 Caff\u00E8 Palombini Heritage \u00B7 Vietnamese Volcanic Terroir']
-    ];
-  </script>
-  <script src="../assets/js/main.js"></script>
-
-  <button class="scroll-top" id="scrollTopBtn" aria-label="맨 위로 이동" title="맨 위로">
-  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
-       fill="none" stroke="currentColor" stroke-width="2.5"
-       stroke-linecap="round" stroke-linejoin="round">
-    <polyline points="18 15 12 9 6 15"/>
-  </svg>
-</button>
-
-  <!-- Google Translate -->
-  <script>
-  function googleTranslateElementInit() {
-    new google.translate.TranslateElement({
-      pageLanguage: 'ko',
-      includedLanguages: 'en,zh-CN,zh-TW,ja,vi',
-      autoDisplay: false
-    }, 'google_translate_element');
-  }
-  </script>
+<script src="../assets/js/main.js"></script>
+<script>
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+      pageLanguage: 'ko',
+      includedLanguages: 'en,zh-CN,zh-TW,ja,vi',
+      autoDisplay: false
+    }, 'google_translate_element');
+  }
+  </script>
   <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>

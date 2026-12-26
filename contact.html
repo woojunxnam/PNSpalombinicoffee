@@ -1,443 +1,35 @@
-﻿<!--
-  ╔══════════════════════════════════════════════════════════════╗
-  ║  📄 FILE: contact.html  |  📁 LOCATION: / (루트)            ║
-  ║  🌐 URL: /PNSpalombinicoffee/contact.html                   ║
-  ╚══════════════════════════════════════════════════════════════╝
--->
 <!doctype html>
 <html lang="ko">
 <head>
+  <meta charset="utf-8"/>
   <link rel="canonical" href="https://www.pnscoffee.com/contact.html"/>
-  <meta charset="utf-8" />
   <link rel="icon" href="/favicon.png" type="image/png">
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>문의하기 — PNS 팔롬비니</title>
-  <meta name="description" content="PNS 팔롬비니에 문의하세요. 제품, 머신, B2B 관련 모든 문의를 환영합니다." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.pnscoffee.com/contact.html" />
-  <meta property="og:title" content="문의하기 — PNS 팔롬비니" />
-  <meta property="og:description" content="PNS 팔롬비니에 문의하세요. 제품, 머신, B2B 관련 모든 문의를 환영합니다." />
-  <meta property="og:image" content="https://www.pnscoffee.com/assets/img/pns-logo-upscaled.png" />
+  <meta name="theme-color" content="#4B2C1C"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>문의 · 드립백 제작 견적 · 포장기 도입 상담 — PNS 팔롬비니</title>
+  <meta name="description" content="드립백 제작 견적, 생두·원두 대량 주문, 포장기·선별기·로스팅 머신 도입 문의. 드립백 010-7754-5837, 장비·B2B 010-2604-5567. 영업일 1~2일 안에 답변드립니다."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://www.pnscoffee.com/contact.html"/>
+  <meta property="og:title" content="문의 · 드립백 제작 견적 · 포장기 도입 상담 — PNS 팔롬비니"/>
+  <meta property="og:description" content="드립백 제작 견적, 생두·원두 대량 주문, 포장기·선별기·로스팅 머신 도입 문의. 드립백 010-7754-5837, 장비·B2B 010-2604-5567. 영업일 1~2일 안에 답변드립니다."/>
+  <meta property="og:image" content="https://www.pnscoffee.com/assets/img/home/store.webp"/>
+  <meta property="og:locale" content="ko_KR"/>
+  <link rel="alternate" type="application/rss+xml" title="PNS 팔롬비니 제작 가이드" href="https://www.pnscoffee.com/rss.xml"/>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
-  <style>
-    /* ── Contact Page Specific Styles ── */
-    .contact-hero {
-      background: var(--accent2);
-      padding: 72px 0 56px;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
-    .contact-hero::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(ellipse at 60% 50%, rgba(192,122,61,.25) 0%, transparent 70%);
-    }
-    .contact-hero-eyebrow {
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 2.5px;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 14px;
-    }
-    .contact-hero h1 {
-      font-family: var(--serif);
-      font-size: clamp(28px, 4vw, 44px);
-      color: #fff;
-      margin: 0 0 14px;
-      position: relative;
-    }
-    .contact-hero p {
-      color: rgba(255,255,255,.60);
-      font-size: 15px;
-      max-width: 480px;
-      margin: 0 auto;
-      line-height: 1.7;
-      position: relative;
-    }
-    .contact-quick-links {
-      margin-top: 20px;
-      display: flex;
-      gap: 10px;
-      justify-content: center;
-      flex-wrap: wrap;
-      position: relative;
-    }
-    .contact-quick-links .btn {
-      min-width: 132px;
-    }
-
-    /* ── Contact Info Cards ── */
-    .contact-info-row {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 16px;
-      margin-bottom: 48px;
-    }
-    .contact-info-card {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--r);
-      padding: 28px 24px;
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      transition: box-shadow .2s ease;
-    }
-    .contact-info-card:hover {
-      box-shadow: var(--shadow2);
-    }
-    .contact-info-icon {
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
-      background: var(--accent-light);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      font-size: 20px;
-    }
-    .contact-info-card h3 {
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin: 0 0 4px;
-    }
-    .contact-info-card a,
-    .contact-info-card p {
-      font-size: 14px;
-      color: var(--text);
-      font-weight: 500;
-      margin: 0;
-      text-decoration: none;
-      word-break: break-all;
-    }
-    .contact-info-card a:hover { color: var(--accent); }
-
-    /* ── Contact Form ── */
-    .contact-layout {
-      display: grid;
-      grid-template-columns: 1fr 420px;
-      gap: 40px;
-      align-items: start;
-    }
-    .contact-form-wrap {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--r);
-      padding: 40px;
-    }
-    .contact-form-wrap h2 {
-      font-family: var(--serif);
-      font-size: 22px;
-      color: var(--text);
-      margin: 0 0 8px;
-    }
-    .contact-form-wrap > p {
-      font-size: 14px;
-      color: var(--muted);
-      margin: 0 0 32px;
-      line-height: 1.6;
-    }
-
-    .form-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 16px;
-    }
-    .form-group {
-      margin-bottom: 20px;
-    }
-    .form-group label {
-      display: block;
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--text);
-      margin-bottom: 7px;
-      letter-spacing: .3px;
-    }
-    .form-group label .required {
-      color: var(--accent);
-      margin-left: 3px;
-    }
-    .form-group input,
-    .form-group select,
-    .form-group textarea {
-      width: 100%;
-      padding: 11px 14px;
-      border: 1.5px solid var(--line);
-      border-radius: 10px;
-      background: var(--bg);
-      color: var(--text);
-      font-family: var(--sans);
-      font-size: 14px;
-      transition: border-color .2s, box-shadow .2s;
-      box-sizing: border-box;
-      outline: none;
-      appearance: none;
-    }
-    .form-group input:focus,
-    .form-group select:focus,
-    .form-group textarea:focus {
-      border-color: var(--accent);
-      box-shadow: 0 0 0 3px var(--accent-light);
-    }
-    .form-group select {
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%236B5E55' stroke-width='2.5'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
-      background-repeat: no-repeat;
-      background-position: right 14px center;
-      padding-right: 36px;
-      cursor: pointer;
-    }
-    .form-group textarea {
-      min-height: 140px;
-      resize: vertical;
-      line-height: 1.6;
-    }
-    .form-group input::placeholder,
-    .form-group textarea::placeholder {
-      color: #b0a49c;
-    }
-
-    /* Privacy consent — .form-consent .consent-label 명시도(0,2,0) > .form-group label(0,1,1) */
-    .form-consent {
-      background: rgba(192,122,61,.06);
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      padding: 14px 16px;
-      margin-top: 4px;
-    }
-    .form-consent .consent-label {
-      display: flex !important;
-      align-items: flex-start;
-      gap: 10px;
-      cursor: pointer;
-      font-size: 13.5px;
-      color: var(--accent2);
-      line-height: 1.55;
-      margin-bottom: 0 !important;
-      user-select: none;
-    }
-    .form-consent .consent-label input[type="checkbox"] {
-      flex-shrink: 0;
-      width: 18px;
-      height: 18px;
-      min-width: 18px;
-      margin-top: 2px;
-      accent-color: var(--accent);
-      cursor: pointer;
-    }
-    .form-consent .consent-label strong { color: #b33a3a; font-weight: 700; }
-    .form-consent .consent-label a {
-      color: var(--accent);
-      text-decoration: underline;
-      text-underline-offset: 2px;
-    }
-    .consent-note {
-      margin: 8px 0 0 28px;
-      font-size: 11.5px;
-      color: var(--muted);
-      line-height: 1.6;
-    }
-
-    /* Submit button */
-    .form-submit {
-      width: 100%;
-      padding: 14px 24px;
-      background: var(--accent);
-      color: #fff;
-      border: none;
-      border-radius: 10px;
-      font-family: var(--sans);
-      font-size: 15px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: background .2s, transform .15s, box-shadow .2s;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      margin-top: 8px;
-    }
-    .form-submit:hover {
-      background: #a8692e;
-      box-shadow: 0 6px 20px rgba(192,122,61,.35);
-      transform: translateY(-1px);
-    }
-    .form-submit:active { transform: translateY(0); }
-    .form-submit:disabled {
-      background: var(--muted);
-      cursor: not-allowed;
-      transform: none;
-      box-shadow: none;
-    }
-
-    /* Status messages */
-    .form-status {
-      display: none;
-      padding: 14px 18px;
-      border-radius: 10px;
-      font-size: 14px;
-      font-weight: 500;
-      margin-top: 16px;
-      line-height: 1.5;
-    }
-    .form-status.success {
-      display: block;
-      background: #edf7f0;
-      border: 1px solid #a3d9b3;
-      color: #2d7a4e;
-    }
-    .form-status.error {
-      display: block;
-      background: #fdf0f0;
-      border: 1px solid #f0b8b8;
-      color: #b33a3a;
-    }
-
-    /* ── Side Panel ── */
-    .contact-side {
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-      position: sticky;
-      top: 90px;
-    }
-    .contact-side-card {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--r);
-      padding: 28px;
-    }
-    .contact-side-card h3 {
-      font-family: var(--serif);
-      font-size: 16px;
-      color: var(--text);
-      margin: 0 0 12px;
-    }
-    .contact-side-card p {
-      font-size: 13px;
-      color: var(--muted);
-      line-height: 1.7;
-      margin: 0;
-    }
-    .contact-faq-list {
-      list-style: none;
-      padding: 0;
-      margin: 12px 0 0;
-    }
-    .contact-faq-list li {
-      padding: 10px 0;
-      border-bottom: 1px solid var(--line);
-      font-size: 13px;
-      color: var(--muted);
-      line-height: 1.5;
-    }
-    .contact-faq-list li:last-child { border-bottom: none; }
-    .contact-faq-list li strong {
-      display: block;
-      color: var(--text);
-      font-weight: 600;
-      margin-bottom: 2px;
-    }
-
-    .contact-insta-link {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      color: var(--accent);
-      font-weight: 600;
-      font-size: 14px;
-      text-decoration: none;
-      margin-top: 14px;
-      transition: color .2s;
-    }
-    .contact-insta-link:hover { color: var(--accent2); }
-
-    /* ── Responsive ── */
-    /* ── Person Cards ── */
-    .contact-person-row {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 16px;
-      margin-bottom: 48px;
-    }
-    .contact-person-card {
-      background: var(--bg2);
-      border: 1px solid var(--line);
-      border-radius: var(--r);
-      padding: 20px 22px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-    .contact-person-role {
-      font-size: 10px;
-      font-weight: 800;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 6px;
-    }
-    .contact-person-name {
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--text);
-    }
-    .contact-person-name-en {
-      font-size: 11px;
-      color: var(--muted);
-      letter-spacing: .5px;
-      margin-bottom: 10px;
-    }
-    .contact-person-contact {
-      display: inline-block;
-      font-size: 13px;
-      color: var(--muted);
-      text-decoration: none;
-      line-height: 1.8;
-    }
-    .contact-person-contact:hover { color: var(--accent); }
-
-    @media (max-width: 860px) {
-      .contact-layout {
-        grid-template-columns: 1fr;
-      }
-      .contact-side {
-        position: static;
-      }
-      .contact-info-row {
-        grid-template-columns: 1fr;
-      }
-      .contact-person-row {
-        grid-template-columns: 1fr;
-      }
-      .form-row {
-        grid-template-columns: 1fr;
-      }
-      .contact-form-wrap {
-        padding: 28px 20px;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="assets/css/hm.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.pnscoffee.com/"}, {"@type": "ListItem", "position": 2, "name": "문의", "item": "https://www.pnscoffee.com/contact.html"}]}</script>
 </head>
-
 <body>
-  <!-- ── Header ── -->
-  <header class="site-header notranslate" translate="no" id="top">
+<header class="site-header notranslate" translate="no" id="top">
     <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="홈으로">
+      <a class="brand" href="index.html#top" aria-label="홈으로">
         <span class="brand-mark"><img src="assets/img/web/pns-logo-upscaled.webp" alt="PNS 팔롬비니 로고"/></span>
         <span class="brand-name">PNS 팔롬비니</span>
       </a>
+
       <nav class="nav notranslate" translate="no" aria-label="주요 메뉴">
         <div class="nav-item">
           <a href="index.html#about">브랜드</a>
@@ -457,7 +49,7 @@
           </div>
         </div>
         <div class="nav-item">
-          <a href="#">제품</a>
+          <a href="index.html#products">제품</a>
           <div class="nav-dropdown">
             <a href="products/">PNS &#xD314;&#xB86C;&#xBE44;&#xB2C8; &#xC0C1;&#xD488; &#xB77C;&#xC778;&#xC5C5;</a>
             <a href="lineup.html">&#xD611;&#xB825;&#xC0AC; &#xC0C1;&#xD488; &#xB77C;&#xC778;&#xC5C5;</a>
@@ -473,7 +65,9 @@
             <a href="roasting-machines/">로스팅 머신 라인업</a>
           </div>
         </div>
-<div class="nav-item"><a href="b2b-lineup.html">B2B</a><div class="nav-dropdown">
+<div class="nav-item">
+          <a href="b2b-lineup.html">B2B</a>
+          <div class="nav-dropdown">
             <a href="b2b-lineup.html">B2B 상품 라인업</a>
             <div class="nav-dropdown-label">드립백 B2B</div>
             <a href="custom-edition.html">드립백 OEM 주문</a>
@@ -483,7 +77,8 @@
             <div class="nav-dropdown-label">봉투 필름지 B2B</div>
             <a href="film-custom.html">봉투 필름지 맞춤 주문</a>
             <a href="b2b-film.html">봉투 필름지 생산 현장 보기</a>
-          </div></div>
+          </div>
+        </div>
         <div class="nav-item"><a href="contact.html">문의</a><div class="nav-dropdown">
             <a href="contact.html">일반 문의</a>
             <a href="contact-drip.html">B2B 드립백 문의</a>
@@ -494,6 +89,7 @@
           </div></div>
         <a href="partners.html">고객·협력사</a>
       </nav>
+
       <div class="header-actions">
         <!-- 언어 토글 -->
         <div id="google_translate_element"></div>
@@ -502,84 +98,34 @@
           <button class="lang-btn" data-gtlang="en">EN</button>
           <button class="lang-btn" data-gtlang="zh-CN">中</button>
         </div>
-        <a class="insta-link" href="https://www.instagram.com/palombini_eunhaeng"
-           target="_blank" rel="noopener" aria-label="Instagram">
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
-               fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
-          </svg>
+        <!-- 인스타그램 -->
+        <a class="insta-link" href="https://www.instagram.com/palombini_eunhaeng" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
         </a>
-        <a class="btn btn-primary" href="contact.html">문의하기</a>
+        <a class="btn btn-primary" href="contact-drip.html">제작 문의</a>
       </div>
     </div>
   </header>
-
-  <main>
-    <!-- ── Hero ── -->
-    <section class="contact-hero">
-      <div class="container">
-        <p class="contact-hero-eyebrow">Contact Us</p>
-        <h1>무엇이든 물어보세요</h1>
-        <p>제품, 머신 도입, B2B 협업 등 어떤 문의도 환영합니다.<br>빠르게 확인 후 답변 드리겠습니다.</p>
-        <div class="contact-quick-links">
-          <a class="btn btn-ghost" href="index.html">홈으로 돌아가기</a>
-          <a class="btn btn-ghost" href="products/">제품 보기</a>
-          <a class="btn btn-ghost" href="machines/">머신 보기</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ── Main Section ── -->
-    <section class="section">
-      <div class="container">
-
-        <!-- 담당자 안내 -->
-        <div class="contact-person-row">
-          <div class="contact-person-card">
-            <div class="contact-person-role">드립백 · 봉투 · 필름지</div>
-            <div class="contact-person-name">담당자 남우현</div>
-            <div class="contact-person-name-en">NAM, WOO HYUN</div>
-            <a class="contact-person-contact" href="tel:01077545837">010-7754-5837</a>
-            <a class="contact-person-contact" href="mailto:skdngus77@naver.com">skdngus77@naver.com</a>
-          </div>
-          <div class="contact-person-card">
-            <div class="contact-person-role">기계 장비 · B2B</div>
-            <div class="contact-person-name">담당자 성기용</div>
-            <div class="contact-person-name-en">SUNG, KI YONG</div>
-            <a class="contact-person-contact" href="tel:01026045567">010-2604-5567</a>
-            <a class="contact-person-contact" href="mailto:sungpavla@daum.net">sungpavla@daum.net</a>
-          </div>
-        </div>
-
-        <!-- Layout: Form + Side -->
-        <div class="contact-layout">
-
-          <!-- Form -->
-          <div class="contact-form-wrap">
-            <h2>문의 남기기</h2>
-            <p>아래 양식을 작성해 주시면 확인 후 빠르게 연락드리겠습니다.</p>
-
-            <form id="contactForm">
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="name">이름 <span class="required">*</span></label>
-                  <input type="text" id="name" name="name" placeholder="홍길동" required />
+<main class="hm">
+<section class="hm-top" style="padding-bottom:clamp(28px,4vw,48px)"><div class="w"><nav class="crumb" aria-label="현재 위치"><a href="index.html">홈</a> › <span>문의</span></nav><h1>문의<small>제품 · 견적 · 장비 도입</small></h1><p class="d" style="margin-bottom:0">급한 일이라면 전화가 가장 빠릅니다. 견적은 아래 전용 양식을 쓰시면 필요한 내용을 빠짐없이 전하실 수 있습니다.</p></div></section><section><div class="w"><ul class="hm-who"><li>드립백 · 봉투 · 필름지<a class="tel" href="tel:010-7754-5837">010-7754-5837</a><b>남우현</b> <a href="mailto:skdngus77@naver.com">skdngus77@naver.com</a></li><li>기계 장비 · B2B<a class="tel" href="tel:010-2604-5567">010-2604-5567</a><b>성기용</b> <a href="mailto:sungpavla@daum.net">sungpavla@daum.net</a></li></ul></div></section><section class="hm-sec"><div class="w"><h2>견적 양식</h2><ul class="hm-uses"><li><a href="contact-drip.html"><img src="assets/img/web/scene-oem.webp" alt="" width="1536" height="1024" loading="lazy"><h3>드립백 제작</h3></a><p>디자인, 원두, 수량, 포장을 골라 견적을 요청합니다.</p></li><li><a href="contact-bean.html"><img src="assets/img/home/green-bean.webp" alt="" width="900" height="1200" loading="lazy"><h3>생두·원두 대량 주문</h3></a><p>종류와 무게, 수량을 골라 견적을 요청합니다.</p></li><li><a href="film-custom.html"><img src="assets/img/home/film-factory.webp" alt="" width="1200" height="675" loading="lazy"><h3>봉투·필름지</h3></a><p>재질과 규격을 먼저 확인하실 수 있습니다.</p></li></ul></div></section><section class="hm-sec pale hm-form" id="form"><div class="w hm-fg"><div><h2>그 밖의 문의</h2><p class="cd-form-subtitle">제품 구매, 장비 도입, 협업 문의를 남겨주세요.</p><form id="contactForm">
+              <div class="cd-row">
+                <div class="cd-group">
+                  <label for="name">이름 <span class="req">*</span></label>
+                  <input type="text" id="name" autocomplete="name" name="name" placeholder="홍길동" required />
                 </div>
-                <div class="form-group">
+                <div class="cd-group">
                   <label for="phone">전화번호</label>
-                  <input type="tel" id="phone" name="phone" placeholder="010-0000-0000" />
+                  <input type="tel" id="phone" autocomplete="tel" name="phone" placeholder="010-0000-0000" />
                 </div>
               </div>
 
-              <div class="form-group">
-                <label for="email">이메일 주소 <span class="required">*</span></label>
-                <input type="email" id="email" name="email" placeholder="example@email.com" required />
+              <div class="cd-group">
+                <label for="email">이메일 주소 <span class="req">*</span></label>
+                <input type="email" id="email" autocomplete="email" name="email" placeholder="example@email.com" required />
               </div>
 
-              <div class="form-group">
-                <label for="inquiry_type">문의 유형 <span class="required">*</span></label>
+              <div class="cd-group">
+                <label for="inquiry_type">문의 유형 <span class="req">*</span></label>
                 <select id="inquiry_type" name="inquiry_type" required>
                   <option value="" disabled selected>문의 유형을 선택해 주세요</option>
                   <option value="제품 (드립백 커피)">제품 (드립백 커피)</option>
@@ -589,110 +135,31 @@
                 </select>
               </div>
 
-              <div class="form-group">
-                <label for="message">메시지 <span class="required">*</span></label>
+              <div class="cd-group">
+                <label for="message">메시지 <span class="req">*</span></label>
                 <textarea id="message" name="message" placeholder="문의 내용을 자유롭게 작성해 주세요." required></textarea>
               </div>
 
-              <div class="form-group form-consent">
-                <label class="consent-label">
-                  <input type="checkbox" id="privacyConsent" name="privacy_consent" required />
-                  <span><strong>[필수]</strong> 개인정보 수집·이용에 동의합니다. <a href="privacy.html" target="_blank" rel="noopener">자세히 보기</a></span>
-                </label>
-                <p class="consent-note">수집 항목: 이름, 이메일, 전화번호(선택), 문의 내용 · 이용 목적: 문의 응대 · 보유 기간: 3년</p>
-              </div>
-
-              <button type="submit" class="form-submit" id="submitBtn">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
-                     fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="22" y1="2" x2="11" y2="13"/>
-                  <polygon points="22 2 15 22 11 13 2 9 22 2"/>
-                </svg>
+              <div class="cd-check"><input type="checkbox" id="privacyConsent" name="privacy_consent" required><label for="privacyConsent"><strong>[필수] 개인정보 수집·이용에 동의합니다.</strong> 이름, 이메일, 전화번호(선택), 문의 내용을 문의 응대에만 사용하며, 응대가 끝나면 지체 없이 파기합니다. <a href="privacy.html" target="_blank" rel="noopener">자세히 보기</a></label></div><button type="submit" class="cd-btn" id="submitBtn">
                 문의 보내기
               </button>
 
-              <div class="form-status" id="formStatus"></div>
-            </form>
-          </div>
-
-          <!-- Side Panel -->
-          <div class="contact-side">
-            <div class="contact-side-card">
-              <h3>자주 묻는 질문</h3>
-              <ul class="contact-faq-list">
-                <li>
-                  <strong>답변까지 얼마나 걸리나요?</strong>
-                  영업일 기준 1~2일 내에 답변 드립니다.
-                </li>
-                <li>
-                  <strong>B2B 대량 구매도 가능한가요?</strong>
-                  네, 기업 단체 구매 및 OEM 문의 환영합니다.
-                </li>
-                <li>
-                  <strong>머신 시연이 가능한가요?</strong>
-                  문의 주시면 시연 일정을 조율해 드립니다.
-                </li>
-                <li>
-                  <strong>네이버 스토어에서도 구매할 수 있나요?</strong>
-                  네, 스마트스토어에서 바로 구매 가능합니다.
-                </li>
-              </ul>
-            </div>
-
-            <div class="contact-side-card">
-              <h3>소셜 미디어</h3>
-              <p>인스타그램에서 최신 소식과 커피 이야기를 확인하세요.</p>
-              <a class="contact-insta-link" href="https://www.instagram.com/palombini_eunhaeng"
-                 target="_blank" rel="noopener">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
-                     fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
-                </svg>
-                @palombini_eunhaeng
-              </a>
-            </div>
-
-            <div class="contact-side-card">
-              <h3>네이버 스마트스토어</h3>
-              <p>지금 바로 팔롬비니 드립백 커피를 주문하실 수 있습니다.</p>
-              <a class="btn btn-primary" href="https://smartstore.naver.com/palombini"
-                 target="_blank" rel="noopener"
-                 style="margin-top:14px;display:inline-flex;align-items:center;gap:8px;font-size:13px;padding:10px 18px;">
-                스토어 바로가기
-              </a>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-    <!-- ── MAP ── -->
-    <section class="section" style="padding-top:0; padding-bottom:48px;">
-      <div class="container">
-        <div class="card" style="padding:0; overflow:hidden;">
-          <div style="padding:24px 28px 16px;">
-            <p style="font-family:var(--serif);font-size:17px;font-weight:600;margin:0 0 4px;">PNS 한국 본사 오시는 길</p>
-            <p style="font-size:13px;font-weight:600;color:var(--accent);margin:0 0 2px;">팔롬비니 홍보관</p>
-            <p style="font-size:13px;color:var(--muted);margin:0;">대전 중구 중앙로164번길 21-6, 1층(은행동)</p>
-          </div>
-          <iframe
-            src="https://maps.google.com/maps?q=팔롬비니+은행점&t=m&z=17&output=embed&iwloc=near"
-            width="100%" height="280" style="border:0;display:block;" allowfullscreen loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade" title="PNS 팔롬비니 위치"></iframe>
-          <div style="padding:14px 28px;display:flex;gap:10px;flex-wrap:wrap;">
-            <a href="https://www.google.com/maps/search/팔롬비니+은행점" target="_blank" rel="noopener" class="btn btn-outline" style="flex:1;text-align:center;font-size:0.82rem;padding:8px 12px;">Google Maps</a>
-            <a href="https://map.naver.com/v5/search/팔롬비니+은행점" target="_blank" rel="noopener" class="btn btn-outline" style="flex:1;text-align:center;font-size:0.82rem;padding:8px 12px;">네이버 지도</a>
-            <a href="https://map.kakao.com/?q=팔롬비니+은행점" target="_blank" rel="noopener" class="btn btn-outline" style="flex:1;text-align:center;font-size:0.82rem;padding:8px 12px;">카카오맵</a>
+              <div class="cd-status" id="formStatus"></div>
+            </form></div><aside></aside></div></section><section class="hm-faq" id="faq"><div class="w"><h2>자주 묻는 질문</h2><div><details><summary>답변까지 얼마나 걸리나요?</summary><div>영업일 기준 1~2일 안에 답변드립니다.</div></details><details><summary>머신 시연을 볼 수 있나요?</summary><div>문의해 주시면 시연 일정을 맞춰 드립니다.</div></details><details><summary>드립백을 바로 구매하고 싶어요.</summary><div><a class="hm-link" href="https://smartstore.naver.com/palombini" target="_blank" rel="noopener">네이버 스마트스토어</a>에서 바로 주문하실 수 있습니다.</div></details></div></div></section><section class="hm-map" id="map">
+      <div class="w">
+        <div>
+          <h2>오시는 길</h2>
+          <p><strong>팔롬비니 홍보관</strong><br/>대전 중구 중앙로164번길 21-6, 1층(은행동)</p>
+          <div class="b">
+            <a class="btn btn-outline" href="https://map.naver.com/v5/search/팔롬비니+은행점" target="_blank" rel="noopener">네이버 지도</a>
+            <a class="btn btn-outline" href="https://www.google.com/maps/search/팔롬비니+은행점" target="_blank" rel="noopener">Google Maps</a>
           </div>
         </div>
+        <iframe src="https://maps.google.com/maps?q=팔롬비니+은행점&amp;t=m&amp;z=17&amp;output=embed&amp;iwloc=near" title="팔롬비니 홍보관 지도" loading="lazy" allowfullscreen></iframe>
       </div>
     </section>
-  </main>
-
-  <!-- ── Footer ── -->
-  <footer class="site-footer">
+</main>
+<footer class="site-footer">
       <div class="container">
         <div class="footer-sitemap">
           <div class="footer-col">
@@ -732,36 +199,13 @@
         </div>
         <div class="footer-bottom">
           <p>© <span id="year"></span> PNS 팔롬비니. All rights reserved.</p>
-          <p class="footer-sub">원두에서 패키지까지 · Caffè Palombini Heritage · Volcano Ruby · Custom Drip Bag · Packaging Machines</p>
+          <p class="footer-sub" data-i18n="footer-sub">원두에서 패키지까지 · Caffè Palombini Heritage · Volcano Ruby · Custom Drip Bag · Packaging Machines</p>
         </div>
       </div>
     </footer>
-
-  <!-- Scroll-to-top button -->
-  <button class="scroll-top" id="scrollTopBtn" aria-label="맨 위로 이동" title="맨 위로">
-    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
-         fill="none" stroke="currentColor" stroke-width="2.5"
-         stroke-linecap="round" stroke-linejoin="round">
-      <polyline points="18 15 12 9 6 15"/>
-    </svg>
-  </button>
-
-  <script>
-    // Year & header scroll
-    document.getElementById('year').textContent = new Date().getFullYear();
-    const h = document.querySelector('.site-header');
-    window.addEventListener('scroll', () => h.classList.toggle('scrolled', window.scrollY > 20), {passive:true});
-
-    // Scroll-to-top
-    const scrollBtn = document.getElementById('scrollTopBtn');
-    window.addEventListener('scroll', () => {
-      scrollBtn.classList.toggle('visible', window.scrollY > 300);
-    }, {passive:true});
-    scrollBtn.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
-
-    // ── Contact Form: Google Apps Script 연동 ──
-    // 아래 GAS_URL을 Google Apps Script 배포 후 받은 URL로 교체하세요
-    const GAS_URL = 'https://script.google.com/macros/s/AKfycbz_YMOtKlhnpF2F51dhyHlpCn99C1AKoTJQ59W5hCWzZCDwbzCKDgHd-WMfs60SE4I0Sw/exec';
+<script src="assets/js/main.js"></script>
+<script>
+const GAS_URL = 'https://script.google.com/macros/s/AKfycbz_YMOtKlhnpF2F51dhyHlpCn99C1AKoTJQ59W5hCWzZCDwbzCKDgHd-WMfs60SE4I0Sw/exec';
 
     document.getElementById('contactForm').addEventListener('submit', async function(e) {
       e.preventDefault();
@@ -772,7 +216,7 @@
       // 개인정보 동의 확인
       const consent = document.getElementById('privacyConsent');
       if (!consent.checked) {
-        status.className = 'form-status error';
+        status.className = 'cd-status error';
         status.textContent = '개인정보 수집·이용 동의가 필요합니다.';
         consent.focus();
         return;
@@ -780,8 +224,8 @@
 
       // 전송 중 상태
       btn.disabled = true;
-      btn.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="animation:spin 1s linear infinite"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-.3-4.7"/></svg> 보내는 중...`;
-      status.className = 'form-status';
+      btn.innerHTML = `보내는 중...`;
+      status.className = 'cd-status';
       status.textContent = '';
 
       const data = {
@@ -802,80 +246,28 @@
         });
 
         // no-cors 모드는 응답을 읽을 수 없으므로 성공으로 처리
-        status.className = 'form-status success';
+        status.className = 'cd-status success';
         status.textContent = '문의가 성공적으로 전달되었습니다! 영업일 1~2일 내로 답변 드리겠습니다.';
         this.reset();
 
       } catch (err) {
-        status.className = 'form-status error';
+        status.className = 'cd-status error';
         status.textContent = '전송 중 오류가 발생했습니다. 이메일(sungpavla@daum.net)로 직접 문의해 주세요.';
       } finally {
         btn.disabled = false;
-        btn.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg> 문의 보내기`;
+        btn.innerHTML = `문의 보내기`;
       }
     });
   </script>
-  <style>
-    @keyframes spin { to { transform: rotate(360deg); } }
-  </style>
-  <!-- ── EN translation map (consumed by main.js applyLang) ── -->
-  <script>
-    window.T = [
-      /* ── Hero ── */
-      ['.contact-hero h1', 'Ask Us Anything'],
-      ['.contact-hero p:not(.contact-hero-eyebrow)', 'We welcome all inquiries — products, machines, B2B partnerships, and more.<br>We will review and respond promptly.'],
-      ['.contact-quick-links .btn', 'Back to Home', 0],
-      ['.contact-quick-links .btn', 'View Products', 1],
-      ['.contact-quick-links .btn', 'View Machines', 2],
-
-      /* ── Contact Person Cards ── */
-      ['.contact-person-role', 'Drip Bags · Pouches · Film', 0],
-      ['.contact-person-role', 'Machines · B2B', 1],
-      ['.contact-person-name', 'Manager NAM WOO HYUN', 0],
-      ['.contact-person-name', 'Manager SUNG KI YONG', 1],
-
-      /* ── Contact Form ── */
-      ['.contact-form-wrap h2', 'Send an Inquiry'],
-      ['.contact-form-wrap > p', 'Please fill out the form below and we will get back to you promptly.'],
-      ['label[for="name"]', 'Name <span class="required">*</span>'],
-      ['label[for="phone"]', 'Phone'],
-      ['label[for="email"]', 'Email Address <span class="required">*</span>'],
-      ['label[for="inquiry_type"]', 'Inquiry Type <span class="required">*</span>'],
-      ['label[for="message"]', 'Message <span class="required">*</span>'],
-      ['.form-submit', '<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg> Send Inquiry'],
-
-      /* ── FAQ Side Panel ── */
-      ['.contact-side-card h3', 'Frequently Asked Questions', 0],
-      ['.contact-faq-list li', '<strong>How long does it take to get a response?</strong> We typically respond within 1\u20132 business days.', 0],
-      ['.contact-faq-list li', '<strong>Is bulk B2B purchasing available?</strong> Yes, we welcome corporate bulk orders and OEM inquiries.', 1],
-      ['.contact-faq-list li', '<strong>Can I request a machine demo?</strong> Please contact us and we will arrange a demo schedule.', 2],
-      ['.contact-faq-list li', '<strong>Can I buy from the Naver Store?</strong> Yes, you can purchase directly from our Naver Smart Store.', 3],
-
-      /* ── Social Media Side Panel ── */
-      ['.contact-side-card h3', 'Social Media', 1],
-      ['.contact-side-card:nth-child(2) p', 'Follow us on Instagram for the latest news and coffee stories.'],
-
-      /* ── Naver Smart Store Side Panel ── */
-      ['.contact-side-card h3', 'Naver Smart Store', 2],
-      ['.contact-side-card:nth-child(3) p', 'Order Palombini drip bag coffee right now.'],
-      ['.contact-side-card:nth-child(3) .btn', '\uD83D\uDED2 Visit Store'],
-
-      /* ── Footer ── */
-      ['.footer-sub', '99% Silverskin Removal (in-house process) · Caff\u00E8 Palombini Heritage · Vietnamese Volcanic Terroir']
-    ];
-  </script>
-  <script src="assets/js/main.js"></script>
-
-  <!-- Google Translate -->
-  <script>
-  function googleTranslateElementInit() {
-    new google.translate.TranslateElement({
-      pageLanguage: 'ko',
-      includedLanguages: 'en,zh-CN,zh-TW,ja,vi',
-      autoDisplay: false
-    }, 'google_translate_element');
-  }
-  </script>
+<script>
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+      pageLanguage: 'ko',
+      includedLanguages: 'en,zh-CN,zh-TW,ja,vi',
+      autoDisplay: false
+    }, 'google_translate_element');
+  }
+  </script>
   <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>

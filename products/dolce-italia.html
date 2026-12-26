@@ -1,95 +1,35 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="ko">
 <head>
   <meta charset="utf-8"/>
   <link rel="canonical" href="https://www.pnscoffee.com/products/dolce-italia.html"/>
   <link rel="icon" href="/favicon.png" type="image/png">
-  
-  <meta name="theme-color" content="#C07A3D"/>
+  <meta name="theme-color" content="#4B2C1C"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="description" content="Dolce Italia — 부드러운 이탈리아 스타일 드립백 커피. 팔롬비니 헤리티지 블렌드."/>
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.pnscoffee.com/products/dolce-italia.html" />
-  <meta property="og:title" content="Dolce Italia — 팔롬비니 원두 블렌드 · PNS 팔롬비니" />
-  <meta property="og:description" content="Dolce Italia — 부드러운 이탈리아 스타일 드립백 커피. 팔롬비니 헤리티지 블렌드." />
-  <meta property="og:image" content="https://www.pnscoffee.com/assets/img/blend-dolce-italia.png" />
-  <title>Dolce Italia — 팔롬비니 원두 블렌드 · PNS 팔롬비니</title>
+  <title>돌체 이탈리아(Dolce Italia) 드립백 커피 — 팔롬비니 블렌드 | PNS 팔롬비니</title>
+  <meta name="description" content="아라비카 중심의 부드럽고 달콤한 블렌드입니다. 바닐라와 건과일 향에 카카오 여운이 남아 아침부터 저녁까지 편하게 마실 수 있습니다. 미디엄 로스트, 아라비카 중심 블렌드."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://www.pnscoffee.com/products/dolce-italia.html"/>
+  <meta property="og:title" content="돌체 이탈리아(Dolce Italia) 드립백 커피 — 팔롬비니 블렌드 | PNS 팔롬비니"/>
+  <meta property="og:description" content="아라비카 중심의 부드럽고 달콤한 블렌드입니다. 바닐라와 건과일 향에 카카오 여운이 남아 아침부터 저녁까지 편하게 마실 수 있습니다. 미디엄 로스트, 아라비카 중심 블렌드."/>
+  <meta property="og:image" content="https://www.pnscoffee.com/assets/img/web/blend-dolce-italia.webp"/>
+  <meta property="og:locale" content="ko_KR"/>
+  <link rel="alternate" type="application/rss+xml" title="PNS 팔롬비니 제작 가이드" href="https://www.pnscoffee.com/rss.xml"/>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/style.css">
-  <style>
-    .blend-detail-grid {
-      display: grid;
-      grid-template-columns: .95fr 1.05fr;
-      gap: 48px;
-      align-items: start;
-    }
-    .blend-poster-wrap {
-      position: sticky;
-      top: 96px;
-      border-radius: 20px;
-      overflow: hidden;
-      box-shadow: var(--shadow);
-    }
-    .blend-poster-wrap img { width: 100%; display: block; }
-    .blend-detail-info { display: flex; flex-direction: column; gap: 28px; }
-    .blend-detail-name {
-      font-family: var(--serif);
-      font-size: clamp(28px, 5vw, 44px);
-      font-weight: 600;
-      margin: 0;
-      line-height: 1.2;
-    }
-    .blend-detail-desc {
-      font-size: 15px;
-      color: var(--muted);
-      line-height: 1.85;
-      margin: 0;
-      word-break: keep-all;
-    }
-    .flavor-section h3,
-    .tasting-section h3,
-    .pairing-section h3 {
-      font-family: var(--serif);
-      font-size: 17px;
-      margin: 0 0 14px;
-      font-weight: 600;
-    }
-    .tasting-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
-    .tasting-box {
-      background: var(--bg);
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      padding: 14px 16px;
-    }
-    .tasting-box .tasting-icon { font-size: 22px; margin-bottom: 6px; }
-    .tasting-box .tasting-label { font-size: 11px; font-weight: 800; letter-spacing: .8px; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
-    .tasting-box .tasting-value { font-size: 14px; font-weight: 700; color: var(--text); word-break: keep-all; }
-    .pairing-chips { display: flex; flex-wrap: wrap; gap: 8px; }
-    .pairing-chip {
-      font-size: 13px; padding: 6px 14px;
-      border-radius: 99px;
-      background: var(--card);
-      border: 1px solid var(--line);
-      color: var(--text);
-      word-break: keep-all;
-    }
-    @media (max-width: 860px) {
-      .blend-detail-grid { grid-template-columns: 1fr; }
-      .blend-poster-wrap { position: static; max-width: 400px; margin: 0 auto; }
-    }
-  </style>
+  <link rel="stylesheet" href="../assets/css/hm.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.pnscoffee.com/"}, {"@type": "ListItem", "position": 2, "name": "드립백 커피", "item": "https://www.pnscoffee.com/products/"}, {"@type": "ListItem", "position": 3, "name": "돌체 이탈리아", "item": "https://www.pnscoffee.com/products/dolce-italia.html"}]}</script>
 </head>
 <body>
-  <header class="site-header notranslate" translate="no">
+<header class="site-header notranslate" translate="no" id="top">
     <div class="container header-inner">
-      <a class="brand" href="../index.html"><span class="brand-mark"><img src="../assets/img/web/pns-logo-upscaled.webp" alt="PNS 팔롬비니 로고"/></span><span class="brand-name">PNS 팔롬비니</span></a>
+      <a class="brand" href="../index.html#top" aria-label="홈으로">
+        <span class="brand-mark"><img src="../assets/img/web/pns-logo-upscaled.webp" alt="PNS 팔롬비니 로고"/></span>
+        <span class="brand-name">PNS 팔롬비니</span>
+      </a>
+
       <nav class="nav notranslate" translate="no" aria-label="주요 메뉴">
         <div class="nav-item">
           <a href="../index.html#about">브랜드</a>
@@ -109,7 +49,7 @@
           </div>
         </div>
         <div class="nav-item">
-          <a href="#">제품</a>
+          <a href="../index.html#products">제품</a>
           <div class="nav-dropdown">
             <a href="../products/">PNS &#xD314;&#xB86C;&#xBE44;&#xB2C8; &#xC0C1;&#xD488; &#xB77C;&#xC778;&#xC5C5;</a>
             <a href="../lineup.html">&#xD611;&#xB825;&#xC0AC; &#xC0C1;&#xD488; &#xB77C;&#xC778;&#xC5C5;</a>
@@ -125,7 +65,9 @@
             <a href="../roasting-machines/">로스팅 머신 라인업</a>
           </div>
         </div>
-<div class="nav-item"><a href="../b2b-lineup.html">B2B</a><div class="nav-dropdown">
+<div class="nav-item">
+          <a href="../b2b-lineup.html">B2B</a>
+          <div class="nav-dropdown">
             <a href="../b2b-lineup.html">B2B 상품 라인업</a>
             <div class="nav-dropdown-label">드립백 B2B</div>
             <a href="../custom-edition.html">드립백 OEM 주문</a>
@@ -135,7 +77,8 @@
             <div class="nav-dropdown-label">봉투 필름지 B2B</div>
             <a href="../film-custom.html">봉투 필름지 맞춤 주문</a>
             <a href="../b2b-film.html">봉투 필름지 생산 현장 보기</a>
-          </div></div>
+          </div>
+        </div>
         <div class="nav-item"><a href="../contact.html">문의</a><div class="nav-dropdown">
             <a href="../contact.html">일반 문의</a>
             <a href="../contact-drip.html">B2B 드립백 문의</a>
@@ -146,6 +89,7 @@
           </div></div>
         <a href="../partners.html">고객·협력사</a>
       </nav>
+
       <div class="header-actions">
         <!-- 언어 토글 -->
         <div id="google_translate_element"></div>
@@ -154,115 +98,18 @@
           <button class="lang-btn" data-gtlang="en">EN</button>
           <button class="lang-btn" data-gtlang="zh-CN">中</button>
         </div>
-        <a class="btn btn-primary" href="https://smartstore.naver.com/palombini" target="_blank" rel="noopener">구매하기</a>
+        <!-- 인스타그램 -->
+        <a class="insta-link" href="https://www.instagram.com/palombini_eunhaeng" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a class="btn btn-primary" href="../contact-drip.html">제작 문의</a>
       </div>
     </div>
   </header>
-
-  <main>
-    <div class="container">
-      <div class="breadcrumb">
-        <a href="../index.html">홈</a><span class="breadcrumb-sep">›</span>
-        <a href="../products/">프리미엄 드립백 커피</a><span class="breadcrumb-sep">›</span>
-        <span>Dolce Italia 블렌드</span>
-      </div>
-    </div>
-
-    <section class="section">
-      <div class="container">
-        <div class="blend-detail-grid">
-
-          <!-- 포스터 -->
-          <div class="blend-poster-wrap">
-            <img src="../assets/img/web/blend-dolce-italia.webp" alt="Palombini Qualità Dolce Italia 블렌드 포스터"/>
-          </div>
-
-          <!-- 상세 정보 -->
-          <div class="blend-detail-info">
-            <div>
-              <p style="font-size:11px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);margin:0 0 8px;">Caffè Palombini · dal 1946 · DOLCE ITALIA</p>
-              <h1 class="blend-detail-name">Dolce Italia</h1>
-              <p class="blend-detail-desc">매일의 우아함을 담은 올데이 블렌드. 아라비카 중심의 부드럽고 달콤한 구성으로, 바닐라와 건과일 향이 편안하게 어우러집니다. 균형 잡힌 미디엄 바디와 카카오 여운으로 아침부터 저녁까지 언제든 즐길 수 있는 이탈리아 정통 블렌드입니다.</p>
-            </div>
-
-            <!-- 맛 프로파일 바 -->
-            <div class="flavor-section">
-              <h3>맛 프로파일</h3>
-              <div class="flavor-bars">
-                <div class="flavor-row"><span class="flavor-label">쓴맛</span><div class="flavor-track"><div class="flavor-fill bitter" style="width:52%"></div></div><span class="flavor-val">52</span></div>
-                <div class="flavor-row"><span class="flavor-label">단맛</span><div class="flavor-track"><div class="flavor-fill sweet" style="width:78%"></div></div><span class="flavor-val">78</span></div>
-                <div class="flavor-row"><span class="flavor-label">산미</span><div class="flavor-track"><div class="flavor-fill acid" style="width:35%"></div></div><span class="flavor-val">35</span></div>
-                <div class="flavor-row"><span class="flavor-label">바디</span><div class="flavor-track"><div class="flavor-fill body" style="width:65%"></div></div><span class="flavor-val">65</span></div>
-                <div class="flavor-row"><span class="flavor-label">로스팅</span><div class="flavor-track"><div class="flavor-fill roast" style="width:55%"></div></div><span class="flavor-val">55</span></div>
-              </div>
-            </div>
-
-            <!-- 테이스팅 노트 -->
-            <div class="tasting-section">
-              <h3>테이스팅 노트</h3>
-              <div class="tasting-grid">
-                <div class="tasting-box">
-
-                  <div class="tasting-label">아로마</div>
-                  <div class="tasting-value">바닐라, 건과일, 아몬드</div>
-                </div>
-                <div class="tasting-box">
-
-                  <div class="tasting-label">맛</div>
-                  <div class="tasting-value">카카오, 달콤한 견과류</div>
-                </div>
-                <div class="tasting-box">
-
-                  <div class="tasting-label">바디</div>
-                  <div class="tasting-value">미디엄 바디 · 낮은 산미</div>
-                </div>
-                <div class="tasting-box">
-
-                  <div class="tasting-label">여운</div>
-                  <div class="tasting-value">달콤한 카카오 여운</div>
-                </div>
-              </div>
-            </div>
-
-            <!-- 스펙 -->
-            <div class="card" style="padding:0;overflow:hidden;">
-              <table class="specs-table">
-                <tbody>
-                  <tr><th>로스팅 스타일</th><td>미디엄 로스트</td></tr>
-                  <tr><th>원산지</th><td>이탈리아 (Caffè Palombini, 로마)</td></tr>
-                  <tr><th>블렌드 구성</th><td>아라비카 중심 블렌드 (Arabica-dominant)</td></tr>
-                  <tr><th>로스팅 헤리티지</th><td>Caffè di Roma dal 1946</td></tr>
-                  <tr><th>브루잉 추천</th><td>에스프레소, 모카포트, 드립백</td></tr>
-                  <tr><th>강도</th><td>EQUILIBRATO · MORBIDO · PERSISTENTE</td></tr>
-                </tbody>
-              </table>
-            </div>
-
-            <!-- 페어링 -->
-            <div class="pairing-section">
-              <h3>추천 페어링</h3>
-              <div class="pairing-chips">
-                <span class="pairing-chip">바닐라 케이크</span>
-                <span class="pairing-chip">아몬드 쿠키</span>
-                <span class="pairing-chip">마카롱</span>
-                <span class="pairing-chip">카페라떼</span>
-                <span class="pairing-chip">밀크 초콜릿</span>
-              </div>
-            </div>
-
-            <div class="product-detail-cta">
-              <p>돌체 이탈리아 블렌드가 담긴 팔롬비니 드립백을 스마트스토어에서 구매하실 수 있습니다.</p>
-              <a class="btn btn-primary" href="https://smartstore.naver.com/palombini" target="_blank" rel="noopener">스마트스토어에서 구매하기 →</a>
-              <a class="btn btn-ghost" href="../products/">← 제품 목록으로</a>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
+<main class="hm">
+<section class="hm-top"><div class="w"><nav class="crumb" aria-label="현재 위치"><a href="../index.html">홈</a> › <a href="../products/">드립백 커피</a> › <span>돌체 이탈리아</span></nav><div class="g"><div><h1>돌체 이탈리아<small>Dolce Italia 블렌드 드립백</small></h1><p class="d">아라비카 중심의 부드럽고 달콤한 블렌드입니다. 바닐라와 건과일 향에 카카오 여운이 남아 아침부터 저녁까지 편하게 마실 수 있습니다.</p><div class="hm-acts"><a class="hm-btn" href="https://smartstore.naver.com/palombini" target="_blank" rel="noopener">스마트스토어에서 구매</a><a class="hm-link" href="../products/">다른 제품 보기</a></div></div><div class="pack"><img src="../assets/img/web/cut-14.webp" alt="팔롬비니 돌체 이탈리아 드립백" width="420" height="483" fetchpriority="high"></div></div></div></section><section class="hm-sec pale"><div class="w hm-two" style="align-items:start"><div><h2>맛</h2><dl class="hm-taste"><div><dt>쓴맛</dt><dd><i style="--v:52%"></i></dd><dd>52</dd></div><div><dt>단맛</dt><dd><i style="--v:78%"></i></dd><dd>78</dd></div><div><dt>산미</dt><dd><i style="--v:35%"></i></dd><dd>35</dd></div><div><dt>바디</dt><dd><i style="--v:65%"></i></dd><dd>65</dd></div><div><dt>로스팅</dt><dd><i style="--v:55%"></i></dd><dd>55</dd></div></dl></div><div><table class="hm-tbl"><tbody><tr><th scope="row">아로마</th><td>바닐라, 건과일, 아몬드</td></tr><tr><th scope="row">맛</th><td>카카오, 달콤한 견과류</td></tr><tr><th scope="row">바디</th><td>미디엄 바디, 낮은 산미</td></tr><tr><th scope="row">여운</th><td>달콤한 카카오 여운</td></tr><tr><th scope="row">어울리는 음식</th><td>바닐라 케이크, 아몬드 쿠키, 마카롱, 카페라떼, 밀크 초콜릿</td></tr></tbody></table></div></div></section><section class="hm-sec"><div class="w hm-two"><img src="../assets/img/web/blend-dolce-italia.webp" alt="팔롬비니 돌체 이탈리아 블렌드 포스터" width="1024" height="1536" class="poster" loading="lazy"><div><h2>원두 정보</h2><table class="hm-tbl"><tbody><tr><th scope="row">로스팅 스타일</th><td>미디엄 로스트</td></tr><tr><th scope="row">원산지</th><td>이탈리아 (Caffè Palombini, 로마)</td></tr><tr><th scope="row">블렌드 구성</th><td>아라비카 중심 블렌드</td></tr><tr><th scope="row">브루잉 추천</th><td>에스프레소, 모카포트, 드립백</td></tr></tbody></table></div></div></section><section class="hm-sec pale"><div class="w"><h2>다른 블렌드</h2><ul class="hm-uses"><li><a href="../products/roma.html"><img src="../assets/img/web/cut-16.webp" alt="" width="420" height="491" class="cut" loading="lazy"><h3>로마</h3></a><p>산뜻한 산미를 좋아하는 분께 맞습니다.</p></li><li><a href="../products/gran-bar.html"><img src="../assets/img/web/cut-15.webp" alt="" width="420" height="485" class="cut" loading="lazy"><h3>그란바</h3></a><p>진하고 고소한 커피를 좋아하는 분께 맞습니다.</p></li><li><a href="../products/drip-30-gift.html"><img src="../assets/img/web/product-drip-30-gift.webp" alt="" width="1375" height="1400" loading="lazy"><h3>30개입 선물세트</h3></a><p>세 가지 블렌드를 모두 담았습니다.</p></li></ul></div></section><section class="hm-ct" id="contact"><div class="w"><h2>여러 상자가 필요하신가요</h2><p style="margin-top:14px">기업 선물과 대량 구매는 수량과 날짜를 알려주시면 따로 안내해 드립니다.</p><a class="hm-btn" href="../contact.html" style="background:#fff;color:#2B1D14;margin-top:28px">대량 구매 문의</a> <a class="hm-link" href="tel:010-2604-5567" style="margin-left:20px">010-2604-5567</a></div></section>
+</main>
+<footer class="site-footer">
       <div class="container">
         <div class="footer-sitemap">
           <div class="footer-col">
@@ -302,35 +149,20 @@
         </div>
         <div class="footer-bottom">
           <p>© <span id="year"></span> PNS 팔롬비니. All rights reserved.</p>
-          <p class="footer-sub">원두에서 패키지까지 · Caffè Palombini Heritage · Volcano Ruby · Custom Drip Bag · Packaging Machines</p>
+          <p class="footer-sub" data-i18n="footer-sub">원두에서 패키지까지 · Caffè Palombini Heritage · Volcano Ruby · Custom Drip Bag · Packaging Machines</p>
         </div>
       </div>
     </footer>
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-    const h = document.querySelector('.site-header');
-    window.addEventListener('scroll', () => h.classList.toggle('scrolled', window.scrollY > 20), {passive:true});
-  </script>
-  <script src="../assets/js/main.js"></script>
-
-  <button class="scroll-top" id="scrollTopBtn" aria-label="맨 위로 이동" title="맨 위로">
-  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
-       fill="none" stroke="currentColor" stroke-width="2.5"
-       stroke-linecap="round" stroke-linejoin="round">
-    <polyline points="18 15 12 9 6 15"/>
-  </svg>
-</button>
-
-  <!-- Google Translate -->
-  <script>
-  function googleTranslateElementInit() {
-    new google.translate.TranslateElement({
-      pageLanguage: 'ko',
-      includedLanguages: 'en,zh-CN,zh-TW,ja,vi',
-      autoDisplay: false
-    }, 'google_translate_element');
-  }
-  </script>
+<script src="../assets/js/main.js"></script>
+<script>
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+      pageLanguage: 'ko',
+      includedLanguages: 'en,zh-CN,zh-TW,ja,vi',
+      autoDisplay: false
+    }, 'google_translate_element');
+  }
+  </script>
   <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>
