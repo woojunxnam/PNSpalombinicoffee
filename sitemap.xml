@@ -78,6 +78,12 @@
   <url><loc>https://www.pnscoffee.com/sorting-machines/tk-pro.html</loc><lastmod>2026-09-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.pnscoffee.com/sorting-machines/tkd-tcm.html</loc><lastmod>2026-09-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
+  <!-- 로스팅 머신 -->
+  <url><loc>https://www.pnscoffee.com/roasting-machines/</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.pnscoffee.com/roasting-machines/sd-20-30-pro.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.pnscoffee.com/roasting-machines/sd-60-120-pro.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.pnscoffee.com/roasting-machines/sd-240-360-pro.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
   <!-- 상품 -->
   <url><loc>https://www.pnscoffee.com/products/dolce-italia.html</loc><lastmod>2026-09-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.pnscoffee.com/products/drip-10-gift.html</loc><lastmod>2026-09-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>

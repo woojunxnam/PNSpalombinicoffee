@@ -13,6 +13,8 @@ GitHub: https://github.com/woojunxnam/PNSpalombinicoffee
 ```
 /                   ← 메인 랜딩 (index.html)
 /machines/          ← 패키징 머신 라인업 (index.html + 26개 상세 페이지)
+/sorting-machines/  ← 선별기 머신 라인업 (Anysort)
+/roasting-machines/ ← 로스팅 머신 라인업 (YOSHAN SD Pro, index + 상세 3개)
 /products/          ← PNS 자사 상품 (index.html + 개별 상품 페이지)
 /b2b.html           ← B2B 생산 현장 페이지 (다크 테마)
 /contact.html       ← 문의 페이지
@@ -86,6 +88,12 @@ window.T = [
 
 ---
 
+### 로스팅 머신 페이지 (`/roasting-machines/`)
+- 이미지 `assets/img/yoshan/`, 영상 `assets/video/roaster-*.mp4`
+- **공급사 게시 금지**: Weishaupt 버너·SKF 베어링 사진/영상, `Roasting Process(pls don't post…)` 영상(= `SD-60-120 Pro/Videos/6.mp4`)은 사이트에 올리지 말 것
+
+---
+
 ## 네비게이션 (헤더)
 모든 46개+ HTML 파일에 동일한 헤더가 있음. **헤더/네비 변경 시 반드시 전체 파일에 적용 필요.**
 
@@ -102,7 +110,7 @@ window.T = [
 - Products (제품) → PNS 팔롬비니 상품 라인업, 계열사 상품 라인업
 - 드립백 OEM 주문 (단독 링크 → custom-edition.html, 제품과 볼케이노 루비 사이)
 - 🌋 볼케이노 루비 (단독 링크, .nav-volcano 클래스)
-- Machines (자동화 장비) → 드립백·패키징 머신 라인업
+- Machines (자동화 장비) → 드립백·패키징 머신 라인업, 선별기 머신 라인업, 로스팅 머신 라인업
 - B2B → B2B 상품 라인업, 드립백 OEM 주문(→ custom-edition.html), 드립백 생산 현장 보기(현재 `style="display:none"`로 숨김 — 페이지 b2b.html은 유지), 생두 원두 대량 주문, 봉투 필름지 맞춤 주문, 봉투 필름지 생산 현장 보기(준비중)
 - Contact (문의)
 - Partners (고객·협력사)

@@ -1,0 +1,899 @@
+<!--
+  FILE: index.html  |  LOCATION: /roasting-machines/
+  URL: /roasting-machines/
+-->
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <link rel="canonical" href="https://www.pnscoffee.com/roasting-machines/"/>
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <meta name="theme-color" content="#C07A3D"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="산업용 전자동 커피 로스팅 머신 라인업. YOSHAN SD Pro 6종, 배치 15~360kg, 시간당 최대 1,440kg. 사양 비교와 작동 영상, 도입 상담까지."/>
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.pnscoffee.com/roasting-machines/" />
+  <meta property="og:title" content="로스팅 머신 라인업 — 산업용 커피 로스터 | PNS 팔롬비니" />
+  <meta property="og:description" content="산업용 전자동 커피 로스팅 머신 라인업. YOSHAN SD Pro 6종, 배치 15~360kg, 시간당 최대 1,440kg. 사양 비교와 작동 영상, 도입 상담까지." />
+  <meta property="og:image" content="https://www.pnscoffee.com/assets/img/yoshan/sd-120-black.jpg" />
+  <title>로스팅 머신 라인업 — 산업용 커피 로스터 | PNS 팔롬비니</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    /* ── BRAND BANNER ── */
+    .partner-banner {
+      background: linear-gradient(135deg, #faf8f5 0%, #f0ebe1 100%);
+      border-top: 3px solid var(--accent);
+      border-bottom: 1px solid var(--line);
+      padding: 28px 0;
+    }
+    .partner-inner {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+    .partner-logos {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-shrink: 0;
+    }
+    .partner-logo-pns {
+      height: 48px;
+      width: auto;
+      display: block;
+    }
+    .partner-times {
+      font-size: 1.4rem;
+      font-weight: 200;
+      color: var(--muted);
+      line-height: 1;
+    }
+    .partner-logo-brand-img {
+      height: 42px;
+      width: auto;
+      display: block;
+      object-fit: contain;
+    }
+    .brand-sub {
+      font-size: 0.55rem;
+      font-weight: 700;
+      letter-spacing: 3.5px;
+      color: var(--accent);
+      opacity: 0.7;
+      text-transform: uppercase;
+    }
+    .partner-divider {
+      width: 1px;
+      height: 64px;
+      background: var(--line);
+      flex-shrink: 0;
+    }
+    .partner-info { flex: 1; min-width: 220px; }
+    .partner-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(192,122,61,.1);
+      border: 1px solid rgba(192,122,61,.3);
+      color: var(--accent);
+      font-size: 0.7rem; font-weight: 800; letter-spacing: 1px;
+      text-transform: uppercase; padding: 4px 10px; border-radius: 4px;
+      margin-bottom: 10px;
+    }
+    .partner-title {
+      font-size: 1rem; font-weight: 700; color: var(--accent2);
+      margin: 0 0 7px; line-height: 1.3;
+    }
+    .partner-desc {
+      font-size: 0.82rem; color: var(--muted); line-height: 1.75;
+      margin: 0 0 12px; word-break: keep-all;
+    }
+    .partner-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .partner-pill {
+      font-size: 0.72rem; font-weight: 600;
+      background: rgba(255,255,255,.6); color: var(--accent2);
+      padding: 4px 10px; border-radius: 999px;
+      border: 1px solid var(--line);
+    }
+
+    /* ── HERO ── */
+    .sort-hero {
+      background: linear-gradient(160deg, #1a1208 0%, #2e1f10 50%, #1a1208 100%);
+      padding: 56px 0 36px; color: #fff; position: relative; overflow: hidden;
+    }
+    .sort-hero::before {
+      content: ''; position: absolute; inset: 0;
+      background: radial-gradient(ellipse 60% 60% at 50% 0%, rgba(192,122,61,.18), transparent);
+    }
+    .sort-hero-inner { position: relative; display: flex; gap: 40px; align-items: center; flex-wrap: wrap; }
+    .sort-hero-copy { flex: 1 1 320px; min-width: 280px; }
+    .sort-hero-eyebrow {
+      font-size: 11px; font-weight: 800; letter-spacing: 2px;
+      text-transform: uppercase; color: rgba(192,122,61,.9); margin: 0 0 10px;
+    }
+    .sort-hero h1 {
+      font-family: var(--serif); font-size: clamp(26px, 4vw, 42px);
+      font-weight: 600; color: #f5ede1; margin: 0 0 14px; line-height: 1.25;
+    }
+    .sort-hero-desc {
+      font-size: 14px; color: rgba(245,237,225,.72);
+      line-height: 1.75; margin: 0 0 22px; max-width: 520px; word-break: keep-all;
+    }
+    .sort-hero-stats { display: flex; gap: 28px; flex-wrap: wrap; margin: 0 0 22px; }
+    .sort-hero-stat { border-left: 2px solid var(--accent); padding-left: 14px; }
+    .sort-hero-stat strong {
+      display: block; font-size: 22px; font-weight: 700; color: #fff;
+      letter-spacing: 0.02em;
+    }
+    .sort-hero-stat span {
+      font-size: 11px; color: rgba(245,237,225,.55); letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    .sort-hero-visual { flex: 1 1 420px; min-width: 280px; }
+    .sort-hero-slideshow {
+      position: relative; width: 100%; aspect-ratio: 4/3;
+      border-radius: 16px; overflow: hidden;
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.08);
+      box-shadow: 0 20px 50px rgba(0,0,0,.4);
+    }
+    .sh-slide {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      object-fit: contain; padding: 22px;
+      background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01));
+      opacity: 0; transition: opacity 1s ease;
+    }
+    .sh-slide.active { opacity: 1; }
+    .sh-caption {
+      position: absolute; bottom: 12px; left: 14px; right: 14px;
+      font-size: 11px; font-weight: 700; letter-spacing: 1px;
+      text-transform: uppercase; color: rgba(245,237,225,.9);
+      text-align: center; padding: 6px 10px;
+      background: rgba(20,14,10,.6); border-radius: 8px;
+      backdrop-filter: blur(6px);
+      pointer-events: none;
+      transition: opacity .5s ease;
+    }
+    .sh-dots {
+      position: absolute; top: 14px; right: 14px;
+      display: flex; gap: 4px;
+    }
+    .sh-dot {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: rgba(245,237,225,.25); transition: background .3s;
+    }
+    .sh-dot.active { background: var(--accent); }
+
+    /* ── SECTIONS ── */
+    .sort-section { padding: 48px 0; }
+    .sort-section.alt { background: var(--bg2, #f8f3ea); }
+
+    .sort-intro { max-width: 760px; margin: 0 auto 36px; text-align: center; }
+    .sort-intro h2 {
+      font-family: var(--serif); font-size: clamp(22px, 3vw, 30px);
+      color: var(--accent2); margin: 0 0 10px;
+    }
+    .sort-intro h2 span {
+      display: block; font-size: 14px; font-weight: 400;
+      color: var(--muted); letter-spacing: 1px; margin-top: 4px;
+    }
+    .sort-intro p {
+      font-size: 14px; line-height: 1.85; color: var(--muted);
+      margin: 0; word-break: keep-all;
+    }
+
+    /* ── VIDEO DEMOS (top section) ── */
+    .sort-videos {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 22px; margin-top: 24px;
+    }
+    .sort-video-card {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 16px; overflow: hidden; box-shadow: var(--shadow2);
+      transition: transform .2s;
+    }
+    .sort-video-card:hover { transform: translateY(-3px); }
+    .sort-video-card video {
+      width: 100%; aspect-ratio: 16/9; object-fit: cover;
+      background: #000; display: block;
+    }
+    .sort-video-body { padding: 18px 20px 22px; }
+    .sort-video-num {
+      font-size: 11px; font-weight: 800; letter-spacing: 2px;
+      color: var(--accent); margin: 0 0 4px;
+    }
+    .sort-video-body h4 {
+      font-family: var(--serif);
+      font-size: 16px; font-weight: 700; color: var(--accent2); margin: 0 0 8px;
+    }
+    .sort-video-body p {
+      font-size: 12.5px; color: var(--muted); line-height: 1.75; margin: 0;
+    }
+
+    /* ── PRODUCT SHOWCASE ── */
+    /* Normal (H series): img LEFT + content RIGHT — img narrower, content wider */
+    .sort-showcase {
+      background: #fff; border: 1px solid var(--line); border-radius: 20px;
+      padding: 36px 44px; box-shadow: var(--shadow2);
+      display: grid; grid-template-columns: 1fr 1.4fr; gap: 44px;
+      align-items: center; margin-bottom: 28px;
+    }
+    /* Reverse (SMART): content LEFT + img RIGHT — content wider, img narrower */
+    .sort-showcase.reverse { grid-template-columns: 1.4fr 1fr; }
+
+    .sort-showcase-img {
+      position: relative;
+      display: flex; align-items: center; justify-content: center;
+      background: linear-gradient(135deg, #f9f5ec 0%, #efe6d5 100%);
+      border-radius: 16px; padding: 22px;
+      aspect-ratio: 4/3;
+      overflow: hidden;
+    }
+    .sort-showcase-img::after {
+      content: '';
+      position: absolute; bottom: 14px; left: 14%; right: 14%; height: 10px;
+      background: radial-gradient(ellipse at center, rgba(0,0,0,0.18), transparent 70%);
+      filter: blur(4px);
+      pointer-events: none;
+    }
+    .sort-showcase-img img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+      position: relative;
+      z-index: 1;
+      filter: drop-shadow(0 8px 16px rgba(0,0,0,.08));
+    }
+
+    .sort-showcase-content .eyebrow {
+      font-size: 11px; font-weight: 800; letter-spacing: 2px;
+      text-transform: uppercase; color: var(--accent); margin: 0 0 8px;
+    }
+    .sort-showcase-content h3 {
+      font-family: var(--serif); font-size: 1.55rem; font-weight: 600;
+      color: var(--accent2); margin: 0 0 16px; line-height: 1.3;
+    }
+    .sort-showcase-content > p {
+      font-size: 14px; line-height: 1.85; color: var(--muted);
+      margin: 0 0 18px; word-break: keep-all;
+    }
+    .sort-showcase-points {
+      list-style: none; padding: 0; margin: 0;
+      display: flex; flex-direction: column; gap: 12px;
+    }
+    .sort-showcase-points li {
+      display: flex; gap: 12px; align-items: flex-start;
+      font-size: 13px; line-height: 1.7; color: var(--accent2);
+    }
+    .sort-showcase-points .pt-icon {
+      flex-shrink: 0; width: 28px; height: 28px;
+      background: rgba(192,122,61,.1); border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 14px;
+    }
+    .sort-showcase-points strong { color: var(--accent); font-weight: 700; }
+
+    /* ── TECH CARDS ── */
+    .sort-tech-title {
+      font-family: var(--serif); font-size: 1.3rem; color: var(--accent2);
+      margin: 36px 0 6px; text-align: center;
+    }
+    .sort-tech-subtitle {
+      font-size: 13px; color: var(--muted); text-align: center;
+      margin: 0 0 22px; letter-spacing: 0.5px;
+    }
+    .sort-tech-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px; margin-bottom: 32px;
+    }
+    .sort-tech-card {
+      background: #fff; border: 1px solid var(--line); border-radius: 12px;
+      padding: 18px 20px; transition: transform .2s, box-shadow .2s;
+    }
+    .sort-tech-card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,.06); }
+    .sort-tech-card .tc-icon { font-size: 24px; margin-bottom: 8px; }
+    .sort-tech-card .tc-title {
+      font-size: 14px; font-weight: 700; color: var(--accent2); margin: 0 0 6px;
+    }
+    .sort-tech-card .tc-desc {
+      font-size: 12px; color: var(--muted); line-height: 1.7; margin: 0;
+      word-break: keep-all;
+    }
+
+    /* ── SPECS TABLE ── */
+    .sort-specs-title {
+      font-family: var(--serif); font-size: 1.2rem; color: var(--accent2);
+      margin: 0 0 14px; text-align: center;
+    }
+    .sort-specs-wrap { overflow-x: auto; margin-bottom: 8px; }
+    .sort-specs {
+      width: 100%; border-collapse: collapse;
+      background: #fff; border-radius: 12px; overflow: hidden;
+      border: 1px solid var(--line); box-shadow: var(--shadow2);
+    }
+    .sort-specs th {
+      background: var(--accent2); color: #fff;
+      font-size: 12px; font-weight: 700; letter-spacing: .5px;
+      padding: 11px 12px; text-align: left; white-space: nowrap;
+    }
+    .sort-specs td {
+      padding: 11px 12px; font-size: 13px; color: var(--accent2);
+      border-top: 1px solid var(--line); white-space: nowrap;
+    }
+    .sort-specs tr:nth-child(even) td { background: rgba(192,122,61,.035); }
+    .sort-specs .model-cell { font-weight: 800; color: var(--accent); }
+
+    /* ── LINEUP CARDS ── */
+    .lineup-group { margin-bottom: 44px; }
+    .lineup-group:last-child { margin-bottom: 0; }
+    .lineup-group-header {
+      text-align: center; margin-bottom: 22px;
+      padding-bottom: 14px; border-bottom: 1px solid rgba(192,122,61,.2);
+    }
+    .lineup-group-title {
+      font-family: var(--serif); font-size: 1.35rem; font-weight: 600;
+      color: var(--accent2); margin: 0 0 4px;
+    }
+    .lineup-group-desc {
+      font-size: 12.5px; color: var(--muted); margin: 0; letter-spacing: 0.3px;
+    }
+
+    .lineup-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .lineup-card {
+      background: #fff; border: 1px solid var(--line); border-radius: 14px;
+      overflow: hidden; box-shadow: var(--shadow2);
+      transition: transform .2s, box-shadow .2s;
+      display: flex; flex-direction: column;
+      text-decoration: none; color: inherit;
+    }
+    .lineup-card:hover {
+      transform: translateY(-3px); box-shadow: 0 12px 28px rgba(0,0,0,.08);
+    }
+    .lineup-card-img {
+      background: linear-gradient(180deg, #fafafa 0%, #f0ebe1 100%);
+      padding: 14px;
+      aspect-ratio: 4/3;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .lineup-card-img img {
+      max-width: 100%; max-height: 100%; object-fit: contain; display: block;
+    }
+    .lineup-card-body {
+      padding: 16px 18px 18px; flex: 1;
+      display: flex; flex-direction: column;
+    }
+    .lineup-tag {
+      display: inline-block;
+      font-size: 10.5px; font-weight: 800; letter-spacing: 1.2px;
+      text-transform: uppercase; color: var(--accent);
+      background: rgba(192,122,61,.1); padding: 3px 8px;
+      border-radius: 4px; margin: 0 0 8px; width: fit-content;
+    }
+    .lineup-name {
+      font-family: var(--serif); font-size: 1.05rem; font-weight: 700;
+      color: var(--accent2); margin: 0 0 2px; line-height: 1.3;
+    }
+    .lineup-sub {
+      font-size: 11.5px; color: var(--muted); margin: 0 0 10px;
+      letter-spacing: 0.3px; font-style: italic;
+    }
+    .lineup-desc {
+      font-size: 12.5px; color: var(--accent2); line-height: 1.7;
+      margin: 0; word-break: keep-all; flex: 1;
+    }
+
+    .lineup-inquiry-box {
+      margin-top: 36px;
+      background: #fff; border: 2px dashed var(--accent);
+      border-radius: 16px; padding: 26px 32px;
+      display: flex; gap: 22px; align-items: center; flex-wrap: wrap;
+    }
+    .lineup-inquiry-icon {
+      flex-shrink: 0; width: 56px; height: 56px;
+      background: rgba(192,122,61,.12); border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 28px;
+    }
+    .lineup-inquiry-text { flex: 1; min-width: 220px; }
+    .lineup-inquiry-text h4 {
+      font-family: var(--serif); font-size: 1.1rem;
+      color: var(--accent2); margin: 0 0 4px;
+    }
+    .lineup-inquiry-text p {
+      font-size: 13px; color: var(--muted); margin: 0; line-height: 1.7;
+      word-break: keep-all;
+    }
+
+    /* ── CTA ── */
+    .sort-cta {
+      background: linear-gradient(160deg, #1a1208 0%, #2e1f10 100%);
+      color: #fff; padding: 48px 0; text-align: center;
+    }
+    .sort-cta h3 {
+      font-family: var(--serif); font-size: clamp(20px, 2.6vw, 28px);
+      color: #fff; margin: 0 0 10px;
+    }
+    .sort-cta p {
+      font-size: 14px; color: rgba(255,255,255,.65);
+      max-width: 580px; margin: 0 auto 24px; line-height: 1.8;
+    }
+    .sort-cta-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 860px) {
+      .sort-showcase, .sort-showcase.reverse {
+        grid-template-columns: 1fr; padding: 26px 24px; gap: 24px;
+      }
+      /* On mobile, always show image first (above text) for both layouts */
+      .sort-showcase .sort-showcase-img { order: 1; }
+      .sort-showcase .sort-showcase-content { order: 2; }
+      .sort-showcase-img { aspect-ratio: 16/10; max-height: 280px; }
+      .sort-tech-grid { grid-template-columns: 1fr 1fr; }
+      .sort-hero { padding: 40px 0 28px; }
+      .sort-hero-inner { gap: 28px; }
+      .sort-hero-stats { gap: 16px; }
+      .sort-hero-stat strong { font-size: 18px; }
+      .partner-divider { display: none; }
+    }
+    @media (max-width: 520px) {
+      .sort-tech-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header notranslate" translate="no" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html"><span class="brand-mark"><img src="../assets/img/pns-logo-upscaled.png" alt="PNS 팔롬비니 로고"/></span><span class="brand-name">PNS 팔롬비니</span></a>
+      <nav class="nav notranslate" translate="no" aria-label="주요 메뉴">
+        <div class="nav-item">
+          <a href="../index.html#about">브랜드</a>
+          <div class="nav-dropdown">
+            <a href="../index.html#tech"><span class="nav-dropdown-icon">&#x1F52C;</span> 기술력</a>
+            <a href="../index.html#heritage"><span class="nav-dropdown-icon">&#x1F3DB;</span> 헤리티지</a>
+            <a href="../index.html#reviews"><span class="nav-dropdown-icon">&#x2B50;</span> 고객 후기</a>
+            <a href="../index.html#faq"><span class="nav-dropdown-icon">&#x2753;</span> FAQ</a>
+            <div class="nav-sub-group">
+              <a class="nav-sub-trigger"><span class="nav-dropdown-icon">&#x1F9EA;</span> PNS Lab <svg class="nav-sub-arrow" width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 2 7 5 3 8"/></svg></a>
+              <div class="nav-sub-menu">
+                <a href="../flavor-guide.html"><span class="nav-dropdown-icon">&#x1F3AF;</span> 드립백 취향 찾기</a>
+                <a href="../flavor-lab.html"><span class="nav-dropdown-icon">&#x1F3A8;</span> Flavor-Color Lab</a>
+                <a href="../menu.html"><span class="nav-dropdown-icon">&#x2615;</span> 카페 메뉴</a>
+                <a href="../game/"><span class="nav-dropdown-icon">&#x1F331;</span> 커피나무 키우기 <span class="nav-badge-small">BETA</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="#">제품</a>
+          <div class="nav-dropdown">
+            <a href="../products/"><span class="nav-dropdown-icon">&#x2615;</span> PNS 팔롬비니 상품 라인업</a>
+            <a href="../lineup.html"><span class="nav-dropdown-icon">&#x1F3EA;</span> 협력사 상품 라인업</a>
+          </div>
+        </div>
+        <a href="../custom-edition.html">드립백 OEM 주문</a>
+        <a href="../products/volcano-ruby.html" class="nav-volcano">🌋 볼케이노 루비</a>
+        <div class="nav-item">
+          <a href="../machines/">자동화 장비</a>
+          <div class="nav-dropdown">
+            <a href="../machines/"><span class="nav-dropdown-icon">&#x2699;&#xFE0F;</span> 드립백·패키징 머신 라인업</a>
+            <a href="../sorting-machines/"><span class="nav-dropdown-icon">&#x1F50D;</span> 선별기 머신 라인업</a>
+            <a href="./"><span class="nav-dropdown-icon">&#x1F525;</span> 로스팅 머신 라인업</a>
+          </div>
+        </div>
+        <div class="nav-item"><a href="../b2b-lineup.html">B2B</a><div class="nav-dropdown">
+            <a href="../b2b-lineup.html"><span class="nav-dropdown-icon">📋</span> B2B 상품 라인업</a>
+            <div class="nav-dropdown-label">드립백 B2B</div>
+            <a href="../custom-edition.html"><span class="nav-dropdown-icon">🎨</span> 드립백 OEM 주문</a>
+            <a href="../b2b.html" style="display:none"><span class="nav-dropdown-icon">🏭</span> 드립백 생산 현장 보기</a>
+            <div class="nav-dropdown-label">원두 생두 B2B</div>
+            <a href="../b2b-bean.html"><span class="nav-dropdown-icon">☕</span> 생두 원두 대량 주문</a>
+            <div class="nav-dropdown-label">봉투 필름지 B2B</div>
+            <a href="../film-custom.html"><span class="nav-dropdown-icon">📦</span> 봉투 필름지 맞춤 주문</a>
+            <a href="../b2b-film.html"><span class="nav-dropdown-icon">🎞️</span> 봉투 필름지 생산 현장 보기</a>
+          </div></div>
+        <div class="nav-item"><a href="../contact.html">문의</a><div class="nav-dropdown">
+            <a href="../contact.html"><span class="nav-dropdown-icon">💬</span> 일반 문의</a>
+            <a href="../contact-drip.html"><span class="nav-dropdown-icon">☕</span> B2B 드립백 문의</a>
+            <a href="../contact-bean.html"><span class="nav-dropdown-icon">🫘</span> B2B 생두 원두 문의</a>
+            <a href="#" style="opacity:.5"><span class="nav-dropdown-icon">📦</span> B2B 봉투 필름지 문의 <span style="font-size:10px;background:var(--muted);color:#fff;padding:1px 5px;border-radius:4px;margin-left:3px;">준비중</span></a>
+            <div class="nav-dropdown-label">디자인 리소스</div>
+            <a href="../design-templates.html" style="color:var(--accent)"><span class="nav-dropdown-icon">📐</span> 디자인 템플릿 다운로드</a>
+          </div></div>
+        <a href="../partners.html">고객·협력사</a>
+      </nav>
+      <div class="header-actions">
+        <div id="google_translate_element"></div>
+        <div class="lang-toggle" role="group" aria-label="언어 선택">
+          <button class="lang-btn active" data-gtlang="ko">KO</button>
+          <button class="lang-btn" data-gtlang="en">EN</button>
+          <button class="lang-btn" data-gtlang="zh-CN">中</button>
+        </div>
+        <a class="insta-link" href="https://www.instagram.com/palombini_eunhaeng" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a class="btn btn-primary" href="../contact.html">문의하기</a>
+        <button type="button" class="menu-toggle" data-mobile-menu-toggle aria-controls="mobileNavPanel" aria-expanded="false" aria-label="모바일 메뉴 열기">
+          <span class="menu-toggle-icon" aria-hidden="true"><span class="menu-toggle-bar"></span><span class="menu-toggle-bar"></span><span class="menu-toggle-bar"></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="../index.html">홈</a><span class="breadcrumb-sep">›</span><a href="../machines/">자동화 장비</a><span class="breadcrumb-sep">›</span><span>로스팅 머신</span>
+      </div>
+    </div>
+
+    <!-- ═══ HERO ═══ -->
+    <section class="sort-hero">
+      <div class="container">
+        <div class="sort-hero-inner">
+          <div class="sort-hero-copy">
+            <p class="sort-hero-eyebrow">Industrial Coffee Roaster · YOSHAN</p>
+            <h1>산업용 커피 로스팅 머신<br/>전체 라인업</h1>
+            <p class="sort-hero-desc">생두 투입부터 로스팅·냉각·석발까지 자동으로 이어지는 YOSHAN SD Pro 시리즈입니다. 배치 15kg부터 360kg까지 6개 모델로, 납품용 로스터리부터 대규모 로스팅 공장까지 대응합니다.</p>
+            <div class="sort-hero-stats">
+              <div class="sort-hero-stat"><strong>6종</strong><span>로스터 라인업</span></div>
+              <div class="sort-hero-stat"><strong>15~360 kg</strong><span>배치 용량</span></div>
+              <div class="sort-hero-stat"><strong>1,440 kg/h</strong><span>최대 생산량</span></div>
+            </div>
+            <a class="btn btn-primary" href="../contact.html">로스팅 머신 문의하기 →</a>
+          </div>
+          <div class="sort-hero-visual">
+            <div class="sort-hero-slideshow" aria-label="로스팅 머신 제품 슬라이드쇼">
+              <img class="sh-slide active" src="../assets/img/yoshan/sd-30-red.jpg" data-name="SD-20 · 30 Pro · 배치 15~38kg" alt="SD-20 · 30 Pro · 배치 15~38kg"/>
+              <img class="sh-slide" src="../assets/img/yoshan/sd-120-black.jpg" data-name="SD-60 · 120 Pro · 배치 50~120kg" alt="SD-60 · 120 Pro · 배치 50~120kg" loading="lazy"/>
+              <img class="sh-slide" src="../assets/img/yoshan/sd-240-front.jpg" data-name="SD-240 · 360 Pro · 배치 240~360kg" alt="SD-240 · 360 Pro · 배치 240~360kg" loading="lazy"/>
+              <img class="sh-slide" src="../assets/img/yoshan/sd-120-navy.jpg" data-name="주문 색상 제작 · 네이비" alt="주문 색상 제작 · 네이비" loading="lazy"/>
+              <img class="sh-slide" src="../assets/img/yoshan/sd-240-panel.jpg" data-name="YOSHAN 전자동 로스팅 시스템" alt="YOSHAN 전자동 로스팅 시스템" loading="lazy"/>
+              <div class="sh-caption">SD-20 · 30 Pro · 배치 15~38kg</div>
+              <div class="sh-dots" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ YOSHAN 파트너십 배너 ═══ -->
+    <div class="partner-banner">
+      <div class="container">
+        <div class="partner-inner">
+          <div class="partner-logos">
+            <img src="../assets/img/pns-logo-upscaled.png" alt="PNS 팔롬비니" class="partner-logo-pns">
+            <span class="partner-times">×</span>
+            <img src="../assets/img/partners/yoshan.png" alt="YOSHAN" class="partner-logo-brand-img" style="height:26px;"/>
+          </div>
+          <div class="partner-divider"></div>
+          <div class="partner-info">
+            <div class="partner-badge">★ 국내 공식 파트너 · Official Partner</div>
+            <p class="partner-title">PNS 팔롬비니는 YOSHAN의 국내 공식 파트너사입니다</p>
+            <p class="partner-desc">YOSHAN(Shenzhen Yangshan Coffee Industry)은 산업용 전자동 커피 로스터 전문 제조사로, 100여 개국에 로스팅 장비와 생산 라인을 공급합니다. 모델 선택부터 라인 구성까지 PNS 팔롬비니에서 한국어로 상담하실 수 있습니다.</p>
+            <div class="partner-pills">
+              <span class="partner-pill">✓ 정품 머신 공급</span>
+              <span class="partner-pill">✓ 한국어 상담</span>
+              <span class="partner-pill">✓ 맞춤 사양·색상 협의</span>
+              <span class="partner-pill">✓ 라인 구성 상담</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ 작동 영상 ═══ -->
+    <section class="sort-section">
+      <div class="container">
+        <div class="sort-intro">
+          <h2>실제 작동 영상 먼저 확인하세요 <span>Roasting Machine Demos — See It in Action</span></h2>
+          <p>생두 투입, 로스팅, 배출, 냉각까지 실제 장비가 움직이는 모습을 용량대별로 확인하실 수 있습니다.</p>
+        </div>
+        <div class="sort-videos">
+          <div class="sort-video-card">
+            <video muted loop playsinline preload="none" data-src="../assets/video/roaster-sd30-cycle.mp4" aria-label="생두 투입부터 냉각까지 한 사이클"></video>
+            <div class="sort-video-body">
+              <p class="sort-video-num">01 · SD-30 PRO</p>
+              <h4>생두 투입부터 냉각까지 한 사이클</h4>
+              <p>공급기에 부은 생두가 호퍼로 올라가 로스팅되고, 배출된 원두가 냉각 트레이에서 식는 <strong>전체 과정</strong>입니다.</p>
+            </div>
+          </div>
+          <div class="sort-video-card">
+            <video muted loop playsinline preload="none" data-src="../assets/video/roaster-sd120-cooling.mp4" aria-label="대용량 배출과 냉각"></video>
+            <div class="sort-video-body">
+              <p class="sort-video-num">02 · SD-60 · 120 PRO</p>
+              <h4>대용량 배출과 냉각</h4>
+              <p>갓 볶은 원두가 냉각 트레이로 배출되고, <strong>교반 날개</strong>가 원두를 고르게 저어 빠르게 식힙니다.</p>
+            </div>
+          </div>
+          <div class="sort-video-card">
+            <video muted loop playsinline preload="none" data-src="../assets/video/roaster-sd240-beanout.mp4" aria-label="대형 라인 원두 배출"></video>
+            <div class="sort-video-body">
+              <p class="sort-video-num">03 · SD-240 · 360 PRO</p>
+              <h4>대형 라인 원두 배출</h4>
+              <p>대형 드럼에서 쏟아지는 원두를 넓은 냉각 트레이가 받아 <strong>고르게 펼치는</strong> 모습입니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 라인업 ═══ -->
+    <section class="sort-section alt">
+      <div class="container">
+        <div class="sort-intro">
+          <h2>SD Pro 시리즈 라인업 <span>Choose by Batch Capacity</span></h2>
+          <p>필요한 배치 용량에 맞춰 선택하세요. 카드를 누르면 상세 사양과 사진, 영상을 보실 수 있습니다.</p>
+        </div>
+        <div class="lineup-group">
+          <div class="lineup-grid">
+            <a class="lineup-card" href="sd-20-30-pro.html">
+              <div class="lineup-card-img"><img src="../assets/img/yoshan/sd-30-red.jpg" alt="SD-20 · SD-30 Pro 로스팅 머신" loading="lazy"/></div>
+              <div class="lineup-card-body">
+                <p class="lineup-tag">배치 15~38kg</p>
+                <h4 class="lineup-name">SD-20 · SD-30 Pro</h4>
+                <p class="lineup-sub">Fully Automatic Coffee Roaster</p>
+                <p class="lineup-desc">시간당 60~120kg. 로스터리 카페에서 납품용 생산으로 규모를 키우는 단계에 맞는 산업용 입문 라인입니다.</p>
+              </div>
+            </a>
+            <a class="lineup-card" href="sd-60-120-pro.html">
+              <div class="lineup-card-img"><img src="../assets/img/yoshan/sd-120-black.jpg" alt="SD-60 · SD-120 Pro 로스팅 머신" loading="lazy"/></div>
+              <div class="lineup-card-body">
+                <p class="lineup-tag">배치 50~120kg</p>
+                <h4 class="lineup-name">SD-60 · SD-120 Pro</h4>
+                <p class="lineup-sub">Industrial Coffee Roaster</p>
+                <p class="lineup-desc">시간당 120~480kg. 자동 공급부터 석발·후연소까지 하나로 잇는 중대형 로스팅 공장용 라인입니다.</p>
+              </div>
+            </a>
+            <a class="lineup-card" href="sd-240-360-pro.html">
+              <div class="lineup-card-img"><img src="../assets/img/yoshan/sd-240-front.jpg" alt="SD-240 · SD-360 Pro 로스팅 머신" loading="lazy"/></div>
+              <div class="lineup-card-body">
+                <p class="lineup-tag">배치 240~360kg</p>
+                <h4 class="lineup-name">SD-240 · SD-360 Pro</h4>
+                <p class="lineup-sub">Large-scale Industrial Roaster</p>
+                <p class="lineup-desc">시간당 720~1,440kg. 대규모 로스팅 공장의 연속 생산을 위한 SD Pro 최대 용량 라인입니다.</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 기술 ═══ -->
+    <section class="sort-section">
+      <div class="container">
+        <div class="sort-intro">
+          <h2>SD Pro 공통 핵심 기술 <span>Core Technologies</span></h2>
+          <p>6개 모델 모두 같은 로스팅 방식과 제어 시스템을 사용합니다.</p>
+        </div>
+        <div class="sort-tech-grid">
+          <div class="sort-tech-card"><div class="tc-icon">🔥</div><p class="tc-title">완전 열풍 로스팅</p><p class="tc-desc">뜨거운 공기로 원두를 고르게 익히는 완전 열풍식 구조. 주철 드럼의 안정적인 복사열과 함께 대용량 배치도 균일하게 로스팅합니다.</p></div>
+          <div class="sort-tech-card"><div class="tc-icon">📈</div><p class="tc-title">전자동 로스팅 시스템</p><p class="tc-desc">목표 커브를 따라 화력·댐퍼·드럼을 자동으로 조절합니다. 원두 온도 편차 ±1°C 이내로 커브를 재현합니다.</p></div>
+          <div class="sort-tech-card"><div class="tc-icon">🎛️</div><p class="tc-title">수동·자동 모드 전환</p><p class="tc-desc">커브를 직접 만드는 수동 모드와 저장한 커브를 그대로 반복하는 자동 모드를 자유롭게 오갈 수 있습니다.</p></div>
+          <div class="sort-tech-card"><div class="tc-icon">💾</div><p class="tc-title">로스팅 커브 저장·공유</p><p class="tc-desc">1만 개 이상의 로스팅 커브를 저장하고 공유할 수 있어 제품별 레시피를 체계적으로 관리합니다.</p></div>
+          <div class="sort-tech-card"><div class="tc-icon">🌐</div><p class="tc-title">원격 로스팅</p><p class="tc-desc">원격 제어를 지원해 떨어진 곳에서도 로스팅 상태를 확인하고 조작할 수 있습니다.</p></div>
+          <div class="sort-tech-card"><div class="tc-icon">🛡️</div><p class="tc-title">다중 안전 보호</p><p class="tc-desc">고온 경보와 과열 보호, 비상 정지 버튼을 갖춰 장시간 연속 생산에 대비했습니다.</p></div>
+        </div>
+        <div class="sort-showcase">
+          <div class="sort-showcase-img"><img src="../assets/img/yoshan/sd-240-panel.jpg" alt="YOSHAN 전자동 로스팅 시스템 터치스크린" loading="lazy"/></div>
+          <div class="sort-showcase-content">
+            <p class="eyebrow">Built with proven components</p>
+            <h3>핵심 부품까지 산업용 기준으로</h3>
+            <p>장시간 가동하는 로스팅 공장을 위해 버너와 드럼, 전장 부품을 산업용으로 구성했습니다.</p>
+            <ul class="sort-showcase-points">
+              <li><span class="pt-icon">🔥</span><span><strong>독일 Weishaupt 버너</strong> — 연료와 공기 비율을 정밀하게 조절해 안정적으로 연소합니다</span></li>
+              <li><span class="pt-icon">⚙️</span><span><strong>주철 드럼</strong> — 열을 안정적으로 머금어 배치마다 온도가 고르게 유지됩니다</span></li>
+              <li><span class="pt-icon">🔌</span><span><strong>Schneider / Siemens 전장</strong> — 널리 쓰이는 산업용 전장 부품을 사용합니다</span></li>
+              <li><span class="pt-icon">✅</span><span><strong>CE · RoHS · ISO9001</strong> — 제조사가 보유한 인증입니다</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 사양 비교 ═══ -->
+    <section class="sort-section alt">
+      <div class="container">
+        <h3 class="sort-specs-title">SD Pro 전체 모델 사양 (6종)</h3>
+        <div class="sort-specs-wrap">
+          <table class="sort-specs">
+            <thead><tr><th>모델</th><th>배치 용량</th><th>시간당 생산량</th><th>로스팅 시간 (참고)</th><th>냉각 시간</th><th>총 전력</th><th>천연가스 (LNG)</th><th>LPG</th><th>라인 설치 공간 (L×W×H)</th></tr></thead>
+            <tbody>
+              <tr><td class="model-cell">SD-20 Pro</td><td>15~25 kg</td><td>60~80 kg</td><td>15~20분</td><td>3~5분</td><td>7.2 kW</td><td>5~10 kPa · 3.6~8 m³/h</td><td>5~8 kPa · 1.3~2.9 m³/h</td><td>별도 문의</td></tr>
+              <tr><td class="model-cell">SD-30 Pro</td><td>25~38 kg</td><td>90~120 kg</td><td>15~22분</td><td>3~5분</td><td>7.2 kW</td><td>5~10 kPa · 4.5~10 m³/h</td><td>5~8 kPa · 1.7~3.7 m³/h</td><td>별도 문의</td></tr>
+              <tr><td class="model-cell">SD-60 Pro</td><td>50~60 kg</td><td>120~180 kg</td><td>15~22분</td><td>3~5분</td><td>15.8 kW</td><td>10 kPa · 8.5~19 m³/h</td><td>8 kPa · 3~6.8 m³/h</td><td>5,815 × 5,132 × 3,277 mm</td></tr>
+              <tr><td class="model-cell">SD-120 Pro</td><td>100~120 kg</td><td>240~480 kg</td><td>12~22분</td><td>6분</td><td>19 kW</td><td>10 kPa · 6~33 m³/h</td><td>8 kPa · 2~11 m³/h</td><td>6,328 × 5,616 × 3,490 mm</td></tr>
+              <tr><td class="model-cell">SD-240 Pro</td><td>240 kg</td><td>720~960 kg</td><td>12~15분</td><td>6분</td><td>28.7 kW</td><td>5~10 kPa · 26~52 m³/h</td><td>5~8 kPa · 9~18 m³/h</td><td>7,000 × 7,300 × 3,843 mm</td></tr>
+              <tr><td class="model-cell">SD-360 Pro</td><td>360 kg</td><td>1,080~1,440 kg</td><td>12~15분</td><td>6분</td><td>36.1 kW</td><td>5~10 kPa · 42~95 m³/h</td><td>5~8 kPa · 15~34 m³/h</td><td>7,000 × 7,000 × 4,160 mm *</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="sort-tech-subtitle" style="margin:12px 0 0;">* SD-360 Pro는 로스터 본체와 집진 장치 기준 공간입니다. 제조사 자료 기준이며 생두 종류·로스팅 포인트·설치 환경에 따라 달라질 수 있습니다. 장비 개선으로 사양이 변경될 수 있어 견적 시 최종 사양을 다시 안내드립니다.</p>
+      </div>
+    </section>
+
+    <!-- ═══ 라인 구성 ═══ -->
+    <section class="sort-section">
+      <div class="container">
+        <div class="sort-intro">
+          <h2>하나로 이어지는 로스팅 라인 <span>Complete Roasting Line</span></h2>
+          <p>로스터 한 대가 아니라 생산 라인으로 도입하실 수 있습니다. 공간과 생산량에 맞춰 구성을 협의합니다.</p>
+        </div>
+        <div class="sort-tech-grid">
+          <div class="sort-tech-card"><div class="tc-icon">⬆️</div><p class="tc-title">생두 자동 공급기</p><p class="tc-desc">투입구에 생두를 부으면 로스터 상단 호퍼까지 자동으로 이송합니다.</p></div>
+          <div class="sort-tech-card"><div class="tc-icon">☕</div><p class="tc-title">SD Pro 로스터</p><p class="tc-desc">전자동 로스팅 시스템을 탑재한 본체. 배출과 냉각까지 이어집니다.</p></div>
+          <div class="sort-tech-card"><div class="tc-icon">🪨</div><p class="tc-title">석발기 (Destoner)</p><p class="tc-desc">냉각된 원두에서 돌 등 무거운 이물질을 분리합니다.</p></div>
+          <div class="sort-tech-card"><div class="tc-icon">♨️</div><p class="tc-title">애프터버너</p><p class="tc-desc">로스팅 중 발생하는 연기를 처리하는 후연소 장치입니다. 용량별 전용 모델로 구성합니다.</p></div>
+        </div>
+        <div class="lineup-inquiry-box">
+          <div class="lineup-inquiry-icon">🔍</div>
+          <div class="lineup-inquiry-text">
+            <h4>선별·포장까지 함께 구성하세요</h4>
+            <p>로스팅 전후의 색채 선별기와 드립백·패키징 머신도 PNS 팔롬비니에서 함께 상담하실 수 있습니다.</p>
+          </div>
+          <a class="btn btn-ghost" href="../sorting-machines/">선별기 보기</a>
+          <a class="btn btn-ghost" href="../machines/">패키징 머신 보기</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ CTA ═══ -->
+    <section class="sort-cta">
+      <div class="container">
+        <h3>생산 규모에 맞는 로스팅 머신을 찾아드립니다</h3>
+        <p>하루 생산량과 설치 공간, 사용 가능한 가스 종류를 알려주시면 알맞은 모델을 제안하고 견적과 납기를 안내해 드립니다.</p>
+        <div class="sort-cta-btns">
+          <a class="btn btn-primary" href="../contact.html">로스팅 머신 문의하기 →</a>
+          <a class="btn btn-ghost" href="mailto:skdngus77@naver.com" style="color:#fff;border-color:rgba(255,255,255,.3);">이메일 보내기</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-sitemap">
+        <div class="footer-col">
+          <h4>브랜드</h4>
+          <a href="../index.html#about">회사 소개</a>
+          <a href="../index.html#tech">기술력</a>
+          <a href="../index.html#heritage">헤리티지</a>
+          <a href="../index.html#reviews">고객 후기</a>
+          <a href="../index.html#faq">FAQ</a>
+        </div>
+        <div class="footer-col">
+          <h4>제품</h4>
+          <a href="../products/">팔롬비니 상품 라인업</a>
+          <a href="../lineup.html">협력사 상품 라인업</a>
+          <a href="../products/volcano-ruby.html">볼케이노 루비</a>
+          <a href="../machines/">패키징 머신 라인업</a>
+          <a href="../sorting-machines/">선별기 머신 라인업</a>
+          <a href="./">로스팅 머신 라인업</a>
+        </div>
+        <div class="footer-col">
+          <h4>B2B</h4>
+          <a href="../b2b-lineup.html">B2B 상품 라인업</a>
+          <a href="../custom-edition.html">드립백 제조·주문제작 OEM</a>
+          <a href="../b2b.html">드립백 생산 현장</a>
+          <a href="../b2b-bean.html">생두·원두 대량 주문</a>
+          <a href="../film-custom.html">봉투 필름지 맞춤 주문</a>
+        </div>
+        <div class="footer-col">
+          <h4>고객지원</h4>
+          <a href="../contact.html">문의하기</a>
+          <a href="../privacy.html">개인정보처리방침</a>
+          <a href="../partners.html">고객·협력사</a>
+          <a href="https://smartstore.naver.com/palombini" target="_blank" rel="noopener">네이버 스마트스토어</a>
+          <a href="https://www.instagram.com/palombini_eunhaeng" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+      <div class="footer-biz">
+        <p><strong>상호명</strong> 팔롬비니 &nbsp;·&nbsp; <strong>대표자명</strong> 성기용 &nbsp;·&nbsp; <strong>사업장 주소</strong> 대전 중구 중앙로164번길 21-6 &nbsp;·&nbsp; <strong>대표 전화</strong> 010-2604-5567</p>
+        <p><strong>사업자 등록번호</strong> 785-15-02383 &nbsp;·&nbsp; <strong>개인정보보호책임자</strong> 남우현 &nbsp;·&nbsp; <strong>이메일</strong> skdngus77@naver.com</p>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> PNS 팔롬비니. All rights reserved.</p>
+        <p class="footer-sub">산업용 전자동 커피 로스터 · YOSHAN SD Pro Series · 배치 15~360kg</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    var header = document.querySelector('.site-header');
+    window.addEventListener('scroll', function() { header.classList.toggle('scrolled', window.scrollY > 20); }, {passive:true});
+  </script>
+  <script src="../assets/js/main.js"></script>
+
+  <!-- JSON-LD: BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.pnscoffee.com/" },
+      { "@type": "ListItem", "position": 2, "name": "자동화 장비", "item": "https://www.pnscoffee.com/machines/" },
+      { "@type": "ListItem", "position": 3, "name": "로스팅 머신 라인업", "item": "https://www.pnscoffee.com/roasting-machines/" }
+    ]
+  }
+  </script>
+
+  <button class="scroll-top" id="scrollTopBtn" aria-label="맨 위로 이동" title="맨 위로">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+         fill="none" stroke="currentColor" stroke-width="2.5"
+         stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <!-- Google Translate -->
+  <script>
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+      pageLanguage: 'ko',
+      includedLanguages: 'en,zh-CN,zh-TW,ja,vi',
+      autoDisplay: false
+    }, 'google_translate_element');
+  }
+  </script>
+  <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+  <!-- 히어로 슬라이드쇼 -->
+  <script>
+  (function(){
+    var slides = document.querySelectorAll('.sort-hero-slideshow .sh-slide');
+    var caption = document.querySelector('.sort-hero-slideshow .sh-caption');
+    var dotsWrap = document.querySelector('.sort-hero-slideshow .sh-dots');
+    if (slides.length < 2) return;
+
+    // Build dots
+    if (dotsWrap) {
+      for (var i = 0; i < slides.length; i++) {
+        var d = document.createElement('span');
+        d.className = 'sh-dot' + (i === 0 ? ' active' : '');
+        dotsWrap.appendChild(d);
+      }
+    }
+    var dots = dotsWrap ? dotsWrap.querySelectorAll('.sh-dot') : [];
+
+    var idx = 0;
+    setInterval(function(){
+      slides[idx].classList.remove('active');
+      if (dots[idx]) dots[idx].classList.remove('active');
+      idx = (idx + 1) % slides.length;
+      slides[idx].classList.add('active');
+      if (dots[idx]) dots[idx].classList.add('active');
+      if (caption) caption.textContent = slides[idx].getAttribute('data-name') || '';
+    }, 3500);
+  })();
+  </script>
+
+  <!-- 비디오 lazy load/unload -->
+  <script>
+  (function(){
+    var videos = document.querySelectorAll('.sort-video-card video[data-src]');
+    if (!videos.length) return;
+    var io = new IntersectionObserver(function(entries) {
+      entries.forEach(function(e) {
+        var v = e.target;
+        if (e.isIntersecting) {
+          if (!v.getAttribute('src') && v.dataset.src) { v.src = v.dataset.src; }
+          v.play().catch(function(){});
+        } else {
+          v.pause();
+          if (v.getAttribute('src')) { v.removeAttribute('src'); v.load(); }
+        }
+      });
+    }, { threshold: 0.15 });
+    videos.forEach(function(v) { io.observe(v); });
+  })();
+  </script>
+</body>
+</html>

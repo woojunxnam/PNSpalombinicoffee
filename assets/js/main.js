@@ -157,7 +157,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 /* ── 8.5. Mobile Navigation ── */
 (function () {
   const pathname = window.location.pathname.replace(/\\/g, '/');
-  const nestedPage = /\/(products|machines)\//.test(pathname);
+  const nestedPage = /\/(products|(?:sorting-|roasting-)?machines)\//.test(pathname);
   const prefix = nestedPage ? '../' : '';
 
   const siteHeader = document.querySelector('.site-header');
@@ -289,6 +289,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       items: [
         { href: `${prefix}machines/`, label: '드립백·패키징 머신 라인업' },
         { href: `${prefix}sorting-machines/`, label: '선별기 머신 라인업' },
+        { href: `${prefix}roasting-machines/`, label: '로스팅 머신 라인업' },
       ]
     },
     {
@@ -390,9 +391,9 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   });
 
   if (!/\/contact\.html$/.test(pathname)) {
-    const isMachinePage = /\/machines\//.test(pathname);
+    const isMachinePage = /\/(?:sorting-|roasting-)?machines\//.test(pathname);
     const isProductPage = /\/products\//.test(pathname);
-    const isListPage = /\/(?:products|machines)\/(?:index\.html)?$/.test(pathname);
+    const isListPage = /\/(?:products|(?:sorting-|roasting-)?machines)\/(?:index\.html)?$/.test(pathname);
     const isProductsListPage = /\/products\/(?:index\.html)?$/.test(pathname);
 
     let secondaryLabel = '제품 보기';
@@ -400,7 +401,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
     if (isMachinePage) {
       secondaryLabel = isListPage ? '홈으로' : '머신 보기';
-      secondaryHref = isListPage ? `${prefix}index.html` : `${prefix}machines/`;
+      secondaryHref = isListPage ? `${prefix}index.html` : './';
     } else if (isProductPage) {
       secondaryLabel = '제품 보기';
       secondaryHref = isProductsListPage ? '#productsCatalog' : `${prefix}products/`;
@@ -680,6 +681,7 @@ document.addEventListener('DOMContentLoaded', () => {
     '계열사 상품 라인업': 'Partner Products',
     '드립백·패키징 머신 라인업': 'Drip Bag & Packaging Machines',
     '선별기 머신 라인업': 'Color Sorter Machines',
+    '로스팅 머신 라인업': 'Coffee Roasting Machines',
     'B2B 상품 라인업': 'B2B Product Lineup',
     '드립백 OEM 주문': 'Drip Bag OEM',
     '드립백 생산 현장 보기': 'Drip Bag Production',
