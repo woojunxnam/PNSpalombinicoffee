@@ -316,6 +316,15 @@ body:has(.hm-form) .mobile-sticky-cta{display:none!important}
 .hm-pick b{display:block;letter-spacing:-.03em;line-height:1.4}
 .hm-pick span{color:var(--soft);font-size:15px}
 .hm-pick a:hover b,.hm-mg a:hover h3{text-decoration:underline;text-underline-offset:5px}
+.hm-beans{list-style:none;padding:0}
+.hm-beans img{padding:0;object-fit:cover;border-radius:50%}
+.hm-beans b{font-size:16px;text-align:center}
+.hm-two .hm-tall{max-height:560px;width:auto;max-width:100%;justify-self:center}
+.hm-two video.wide{width:100%;aspect-ratio:16/9;object-fit:cover}
+.hm-two>img:not([class]),.hm-two .hm-mulp{width:100%;height:auto}
+.pale .hm-mul img,.hm-mulp{mix-blend-mode:multiply}
+.hm .hm-gh{margin:72px 0 6px;font-size:26px}
+.hm-steps.hm-four{grid-template-columns:repeat(4,1fr)}
 .hm-cat+.hm-cat{padding-top:0}
 .hm-mg{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:48px 24px}
 .hm-mg.five{grid-template-columns:repeat(5,1fr)}
@@ -339,6 +348,7 @@ body:has(.hm-form) .mobile-sticky-cta{display:none!important}
 @media(max-width:860px){
   .hm-spec,.hm-vids{grid-template-columns:minmax(0,1fr)}
   .hm-spec{gap:20px}
+  .hm-steps.hm-four{grid-template-columns:1fr 1fr}
   .hm-pick{grid-template-columns:repeat(3,1fr);gap:22px 12px}
   .hm-mg,.hm-mg.five{grid-template-columns:1fr 1fr;gap:32px 16px}
   .hm-mg h3{font-size:18px}

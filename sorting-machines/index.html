@@ -1,496 +1,43 @@
-<!--
-  ╔══════════════════════════════════════════════════════════════╗
-  ║  📄 FILE: index.html  |  📁 LOCATION: /sorting-machines/     ║
-  ║  🌐 URL: /sorting-machines/  |  선별기 머신 라인업              ║
-  ╚══════════════════════════════════════════════════════════════╝
--->
 <!doctype html>
 <html lang="ko">
 <head>
+  <meta charset="utf-8"/>
   <link rel="canonical" href="https://www.pnscoffee.com/sorting-machines/"/>
   <link rel="icon" href="/favicon.png" type="image/png">
-  <meta charset="utf-8"/>
-  <meta name="theme-color" content="#C07A3D"/>
+  <meta name="theme-color" content="#4B2C1C"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="description" content="AI 색채 선별기 전체 라인업. 생두용 H-시리즈(H-1~H-12)와 로스팅 원두용 SMART 시리즈. Anysort 국내 공식 파트너."/>
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.pnscoffee.com/sorting-machines/" />
-  <meta property="og:title" content="선별기 머신 라인업 — PNS 팔롬비니" />
-  <meta property="og:description" content="AI 색채 선별기 전체 라인업. 생두용 H-시리즈와 로스팅 원두용 SMART 시리즈." />
-  <meta property="og:image" content="https://www.pnscoffee.com/assets/img/pns-logo-upscaled.png" />
-  <title>선별기 머신 라인업 — PNS 팔롬비니</title>
+  <title>커피 선별기 · 생두 색채선별기 · 원두 선별기 — PNS 팔롬비니</title>
+  <meta name="description" content="생두 이물질과 결점두, 볶은 원두의 탄 콩과 깨진 콩을 골라내는 커피 색채선별기입니다. 시간당 0.2톤부터 30톤까지 Anysort SMART·H 시리즈 12종의 사양을 비교하고 상담받으세요."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://www.pnscoffee.com/sorting-machines/"/>
+  <meta property="og:title" content="커피 선별기 · 생두 색채선별기 · 원두 선별기 — PNS 팔롬비니"/>
+  <meta property="og:description" content="생두 이물질과 결점두, 볶은 원두의 탄 콩과 깨진 콩을 골라내는 커피 색채선별기입니다. 시간당 0.2톤부터 30톤까지 Anysort SMART·H 시리즈 12종의 사양을 비교하고 상담받으세요."/>
+  <meta property="og:image" content="https://www.pnscoffee.com/assets/img/web/anysort-h-coffee.webp"/>
+  <meta property="og:locale" content="ko_KR"/>
+  <link rel="alternate" type="application/rss+xml" title="PNS 팔롬비니 제작 가이드" href="https://www.pnscoffee.com/rss.xml"/>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/style.css">
-  <style>
-    /* ── ANYSORT PARTNER BANNER ── */
-    .partner-banner {
-      background: linear-gradient(135deg, #faf8f5 0%, #f0ebe1 100%);
-      border-top: 3px solid var(--accent);
-      border-bottom: 1px solid var(--line);
-      padding: 28px 0;
-    }
-    .partner-inner {
-      display: flex;
-      align-items: center;
-      gap: 32px;
-      flex-wrap: wrap;
-    }
-    .partner-logos {
-      display: flex;
-      align-items: center;
-      gap: 18px;
-      flex-shrink: 0;
-    }
-    .partner-logo-pns {
-      height: 48px;
-      width: auto;
-      display: block;
-    }
-    .partner-times {
-      font-size: 1.4rem;
-      font-weight: 200;
-      color: var(--muted);
-      line-height: 1;
-    }
-    .partner-logo-brand-img {
-      height: 42px;
-      width: auto;
-      display: block;
-      object-fit: contain;
-    }
-    .brand-sub {
-      font-size: 0.55rem;
-      font-weight: 700;
-      letter-spacing: 3.5px;
-      color: #4A2B8F;
-      opacity: 0.7;
-      text-transform: uppercase;
-    }
-    .partner-divider {
-      width: 1px;
-      height: 64px;
-      background: var(--line);
-      flex-shrink: 0;
-    }
-    .partner-info { flex: 1; min-width: 220px; }
-    .partner-badge {
-      display: inline-flex; align-items: center; gap: 6px;
-      background: rgba(74,43,143,.1);
-      border: 1px solid rgba(74,43,143,.3);
-      color: #4A2B8F;
-      font-size: 0.7rem; font-weight: 800; letter-spacing: 1px;
-      text-transform: uppercase; padding: 4px 10px; border-radius: 4px;
-      margin-bottom: 10px;
-    }
-    .partner-title {
-      font-size: 1rem; font-weight: 700; color: var(--accent2);
-      margin: 0 0 7px; line-height: 1.3;
-    }
-    .partner-desc {
-      font-size: 0.82rem; color: var(--muted); line-height: 1.75;
-      margin: 0 0 12px; word-break: keep-all;
-    }
-    .partner-pills { display: flex; flex-wrap: wrap; gap: 6px; }
-    .partner-pill {
-      font-size: 0.72rem; font-weight: 600;
-      background: rgba(255,255,255,.6); color: var(--accent2);
-      padding: 4px 10px; border-radius: 999px;
-      border: 1px solid var(--line);
-    }
-
-    /* ── HERO ── */
-    .sort-hero {
-      background: linear-gradient(160deg, #1a1208 0%, #2e1f10 50%, #1a1208 100%);
-      padding: 56px 0 36px; color: #fff; position: relative; overflow: hidden;
-    }
-    .sort-hero::before {
-      content: ''; position: absolute; inset: 0;
-      background: radial-gradient(ellipse 60% 60% at 50% 0%, rgba(192,122,61,.18), transparent);
-    }
-    .sort-hero-inner { position: relative; display: flex; gap: 40px; align-items: center; flex-wrap: wrap; }
-    .sort-hero-copy { flex: 1 1 320px; min-width: 280px; }
-    .sort-hero-eyebrow {
-      font-size: 11px; font-weight: 800; letter-spacing: 2px;
-      text-transform: uppercase; color: rgba(192,122,61,.9); margin: 0 0 10px;
-    }
-    .sort-hero h1 {
-      font-family: var(--serif); font-size: clamp(26px, 4vw, 42px);
-      font-weight: 600; color: #f5ede1; margin: 0 0 14px; line-height: 1.25;
-    }
-    .sort-hero-desc {
-      font-size: 14px; color: rgba(245,237,225,.72);
-      line-height: 1.75; margin: 0 0 22px; max-width: 520px; word-break: keep-all;
-    }
-    .sort-hero-stats { display: flex; gap: 28px; flex-wrap: wrap; margin: 0 0 22px; }
-    .sort-hero-stat { border-left: 2px solid var(--accent); padding-left: 14px; }
-    .sort-hero-stat strong {
-      display: block; font-size: 22px; font-weight: 700; color: #fff;
-      letter-spacing: 0.02em;
-    }
-    .sort-hero-stat span {
-      font-size: 11px; color: rgba(245,237,225,.55); letter-spacing: 1px;
-      text-transform: uppercase;
-    }
-    .sort-hero-visual { flex: 1 1 420px; min-width: 280px; }
-    .sort-hero-slideshow {
-      position: relative; width: 100%; aspect-ratio: 4/3;
-      border-radius: 16px; overflow: hidden;
-      background: rgba(255,255,255,.04);
-      border: 1px solid rgba(255,255,255,.08);
-      box-shadow: 0 20px 50px rgba(0,0,0,.4);
-    }
-    .sh-slide {
-      position: absolute; inset: 0; width: 100%; height: 100%;
-      object-fit: contain; padding: 22px;
-      background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01));
-      opacity: 0; transition: opacity 1s ease;
-    }
-    .sh-slide.active { opacity: 1; }
-    .sh-caption {
-      position: absolute; bottom: 12px; left: 14px; right: 14px;
-      font-size: 11px; font-weight: 700; letter-spacing: 1px;
-      text-transform: uppercase; color: rgba(245,237,225,.9);
-      text-align: center; padding: 6px 10px;
-      background: rgba(20,14,10,.6); border-radius: 8px;
-      backdrop-filter: blur(6px);
-      pointer-events: none;
-      transition: opacity .5s ease;
-    }
-    .sh-dots {
-      position: absolute; top: 14px; right: 14px;
-      display: flex; gap: 4px;
-    }
-    .sh-dot {
-      width: 6px; height: 6px; border-radius: 50%;
-      background: rgba(245,237,225,.25); transition: background .3s;
-    }
-    .sh-dot.active { background: var(--accent); }
-
-    /* ── SECTIONS ── */
-    .sort-section { padding: 48px 0; }
-    .sort-section.alt { background: var(--bg2, #f8f3ea); }
-
-    .sort-intro { max-width: 760px; margin: 0 auto 36px; text-align: center; }
-    .sort-intro h2 {
-      font-family: var(--serif); font-size: clamp(22px, 3vw, 30px);
-      color: var(--accent2); margin: 0 0 10px;
-    }
-    .sort-intro h2 span {
-      display: block; font-size: 14px; font-weight: 400;
-      color: var(--muted); letter-spacing: 1px; margin-top: 4px;
-    }
-    .sort-intro p {
-      font-size: 14px; line-height: 1.85; color: var(--muted);
-      margin: 0; word-break: keep-all;
-    }
-
-    /* ── VIDEO DEMOS (top section) ── */
-    .sort-videos {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 22px; margin-top: 24px;
-    }
-    .sort-video-card {
-      background: var(--card); border: 1px solid var(--line);
-      border-radius: 16px; overflow: hidden; box-shadow: var(--shadow2);
-      transition: transform .2s;
-    }
-    .sort-video-card:hover { transform: translateY(-3px); }
-    .sort-video-card video {
-      width: 100%; aspect-ratio: 16/9; object-fit: cover;
-      background: #000; display: block;
-    }
-    .sort-video-body { padding: 18px 20px 22px; }
-    .sort-video-num {
-      font-size: 11px; font-weight: 800; letter-spacing: 2px;
-      color: var(--accent); margin: 0 0 4px;
-    }
-    .sort-video-body h4 {
-      font-family: var(--serif);
-      font-size: 16px; font-weight: 700; color: var(--accent2); margin: 0 0 8px;
-    }
-    .sort-video-body p {
-      font-size: 12.5px; color: var(--muted); line-height: 1.75; margin: 0;
-    }
-
-    /* ── PRODUCT SHOWCASE ── */
-    /* Normal (H series): img LEFT + content RIGHT — img narrower, content wider */
-    .sort-showcase {
-      background: #fff; border: 1px solid var(--line); border-radius: 20px;
-      padding: 36px 44px; box-shadow: var(--shadow2);
-      display: grid; grid-template-columns: 1fr 1.4fr; gap: 44px;
-      align-items: center; margin-bottom: 28px;
-    }
-    /* Reverse (SMART): content LEFT + img RIGHT — content wider, img narrower */
-    .sort-showcase.reverse { grid-template-columns: 1.4fr 1fr; }
-
-    .sort-showcase-img {
-      position: relative;
-      display: flex; align-items: center; justify-content: center;
-      background: linear-gradient(135deg, #f9f5ec 0%, #efe6d5 100%);
-      border-radius: 16px; padding: 22px;
-      aspect-ratio: 4/3;
-      overflow: hidden;
-    }
-    .sort-showcase-img::after {
-      content: '';
-      position: absolute; bottom: 14px; left: 14%; right: 14%; height: 10px;
-      background: radial-gradient(ellipse at center, rgba(0,0,0,0.18), transparent 70%);
-      filter: blur(4px);
-      pointer-events: none;
-    }
-    .sort-showcase-img img {
-      max-width: 100%;
-      max-height: 100%;
-      width: auto;
-      height: auto;
-      object-fit: contain;
-      display: block;
-      position: relative;
-      z-index: 1;
-      filter: drop-shadow(0 8px 16px rgba(0,0,0,.08));
-    }
-
-    .sort-showcase-content .eyebrow {
-      font-size: 11px; font-weight: 800; letter-spacing: 2px;
-      text-transform: uppercase; color: var(--accent); margin: 0 0 8px;
-    }
-    .sort-showcase-content h3 {
-      font-family: var(--serif); font-size: 1.55rem; font-weight: 600;
-      color: var(--accent2); margin: 0 0 16px; line-height: 1.3;
-    }
-    .sort-showcase-content > p {
-      font-size: 14px; line-height: 1.85; color: var(--muted);
-      margin: 0 0 18px; word-break: keep-all;
-    }
-    .sort-showcase-points {
-      list-style: none; padding: 0; margin: 0;
-      display: flex; flex-direction: column; gap: 12px;
-    }
-    .sort-showcase-points li {
-      display: flex; gap: 12px; align-items: flex-start;
-      font-size: 13px; line-height: 1.7; color: var(--accent2);
-    }
-    .sort-showcase-points .pt-icon {
-      flex-shrink: 0; width: 28px; height: 28px;
-      background: rgba(192,122,61,.1); border-radius: 50%;
-      display: flex; align-items: center; justify-content: center;
-      font-size: 14px;
-    }
-    .sort-showcase-points strong { color: var(--accent); font-weight: 700; }
-
-    /* ── TECH CARDS ── */
-    .sort-tech-title {
-      font-family: var(--serif); font-size: 1.3rem; color: var(--accent2);
-      margin: 36px 0 6px; text-align: center;
-    }
-    .sort-tech-subtitle {
-      font-size: 13px; color: var(--muted); text-align: center;
-      margin: 0 0 22px; letter-spacing: 0.5px;
-    }
-    .sort-tech-grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 14px; margin-bottom: 32px;
-    }
-    .sort-tech-card {
-      background: #fff; border: 1px solid var(--line); border-radius: 12px;
-      padding: 18px 20px; transition: transform .2s, box-shadow .2s;
-    }
-    .sort-tech-card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,.06); }
-    .sort-tech-card .tc-icon { font-size: 24px; margin-bottom: 8px; }
-    .sort-tech-card .tc-title {
-      font-size: 14px; font-weight: 700; color: var(--accent2); margin: 0 0 6px;
-    }
-    .sort-tech-card .tc-desc {
-      font-size: 12px; color: var(--muted); line-height: 1.7; margin: 0;
-      word-break: keep-all;
-    }
-
-    /* ── DEFECTS ── */
-    .sort-defects {
-      background: var(--card); border: 1px solid var(--line);
-      border-radius: 16px; padding: 24px 28px; margin: 24px 0 32px;
-    }
-    .sort-defects-title {
-      font-size: 13px; font-weight: 800; letter-spacing: 1px;
-      text-transform: uppercase; color: var(--accent); margin: 0 0 6px;
-    }
-    .sort-defects-desc {
-      font-size: 12.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.7;
-    }
-    .sort-defects-grid {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
-      gap: 10px;
-    }
-    .sort-defect {
-      text-align: center; padding: 12px 6px;
-      border-radius: 10px; background: var(--bg2, #f8f3ea);
-      border: 1px solid transparent;
-      transition: border-color .2s, background .2s;
-    }
-    .sort-defect:hover { border-color: var(--accent); background: #fff; }
-    .sort-defect .df-ko {
-      display: block; font-size: 13px; font-weight: 700; color: var(--accent2);
-      margin-bottom: 3px;
-    }
-    .sort-defect .df-en {
-      display: block; font-size: 10.5px; color: var(--muted); letter-spacing: 0.3px;
-    }
-
-    /* ── SPECS TABLE ── */
-    .sort-specs-title {
-      font-family: var(--serif); font-size: 1.2rem; color: var(--accent2);
-      margin: 0 0 14px; text-align: center;
-    }
-    .sort-specs-wrap { overflow-x: auto; margin-bottom: 8px; }
-    .sort-specs {
-      width: 100%; border-collapse: collapse;
-      background: #fff; border-radius: 12px; overflow: hidden;
-      border: 1px solid var(--line); box-shadow: var(--shadow2);
-    }
-    .sort-specs th {
-      background: var(--accent2); color: #fff;
-      font-size: 12px; font-weight: 700; letter-spacing: .5px;
-      padding: 11px 12px; text-align: left; white-space: nowrap;
-    }
-    .sort-specs td {
-      padding: 11px 12px; font-size: 13px; color: var(--accent2);
-      border-top: 1px solid var(--line); white-space: nowrap;
-    }
-    .sort-specs tr:nth-child(even) td { background: rgba(192,122,61,.035); }
-    .sort-specs .model-cell { font-weight: 800; color: var(--accent); }
-
-    /* ── ANYSORT LINEUP CARDS ── */
-    .lineup-group { margin-bottom: 44px; }
-    .lineup-group:last-child { margin-bottom: 0; }
-    .lineup-group-header {
-      text-align: center; margin-bottom: 22px;
-      padding-bottom: 14px; border-bottom: 1px solid rgba(192,122,61,.2);
-    }
-    .lineup-group-title {
-      font-family: var(--serif); font-size: 1.35rem; font-weight: 600;
-      color: var(--accent2); margin: 0 0 4px;
-    }
-    .lineup-group-desc {
-      font-size: 12.5px; color: var(--muted); margin: 0; letter-spacing: 0.3px;
-    }
-
-    .lineup-grid {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-      gap: 18px;
-    }
-    .lineup-card {
-      background: #fff; border: 1px solid var(--line); border-radius: 14px;
-      overflow: hidden; box-shadow: var(--shadow2);
-      transition: transform .2s, box-shadow .2s;
-      display: flex; flex-direction: column;
-      text-decoration: none; color: inherit;
-    }
-    .lineup-card:hover {
-      transform: translateY(-3px); box-shadow: 0 12px 28px rgba(0,0,0,.08);
-    }
-    .lineup-card-img {
-      background: linear-gradient(180deg, #fafafa 0%, #f0ebe1 100%);
-      padding: 14px;
-      aspect-ratio: 4/3;
-      display: flex; align-items: center; justify-content: center;
-    }
-    .lineup-card-img img {
-      max-width: 100%; max-height: 100%; object-fit: contain; display: block;
-    }
-    .lineup-card-body {
-      padding: 16px 18px 18px; flex: 1;
-      display: flex; flex-direction: column;
-    }
-    .lineup-tag {
-      display: inline-block;
-      font-size: 10.5px; font-weight: 800; letter-spacing: 1.2px;
-      text-transform: uppercase; color: var(--accent);
-      background: rgba(192,122,61,.1); padding: 3px 8px;
-      border-radius: 4px; margin: 0 0 8px; width: fit-content;
-    }
-    .lineup-name {
-      font-family: var(--serif); font-size: 1.05rem; font-weight: 700;
-      color: var(--accent2); margin: 0 0 2px; line-height: 1.3;
-    }
-    .lineup-sub {
-      font-size: 11.5px; color: var(--muted); margin: 0 0 10px;
-      letter-spacing: 0.3px; font-style: italic;
-    }
-    .lineup-desc {
-      font-size: 12.5px; color: var(--accent2); line-height: 1.7;
-      margin: 0; word-break: keep-all; flex: 1;
-    }
-
-    .lineup-inquiry-box {
-      margin-top: 36px;
-      background: #fff; border: 2px dashed var(--accent);
-      border-radius: 16px; padding: 26px 32px;
-      display: flex; gap: 22px; align-items: center; flex-wrap: wrap;
-    }
-    .lineup-inquiry-icon {
-      flex-shrink: 0; width: 56px; height: 56px;
-      background: rgba(192,122,61,.12); border-radius: 14px;
-      display: flex; align-items: center; justify-content: center;
-      font-size: 28px;
-    }
-    .lineup-inquiry-text { flex: 1; min-width: 220px; }
-    .lineup-inquiry-text h4 {
-      font-family: var(--serif); font-size: 1.1rem;
-      color: var(--accent2); margin: 0 0 4px;
-    }
-    .lineup-inquiry-text p {
-      font-size: 13px; color: var(--muted); margin: 0; line-height: 1.7;
-      word-break: keep-all;
-    }
-
-    /* ── CTA ── */
-    .sort-cta {
-      background: linear-gradient(160deg, #1a1208 0%, #2e1f10 100%);
-      color: #fff; padding: 48px 0; text-align: center;
-    }
-    .sort-cta h3 {
-      font-family: var(--serif); font-size: clamp(20px, 2.6vw, 28px);
-      color: #fff; margin: 0 0 10px;
-    }
-    .sort-cta p {
-      font-size: 14px; color: rgba(255,255,255,.65);
-      max-width: 580px; margin: 0 auto 24px; line-height: 1.8;
-    }
-    .sort-cta-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
-
-    /* ── RESPONSIVE ── */
-    @media (max-width: 860px) {
-      .sort-showcase, .sort-showcase.reverse {
-        grid-template-columns: 1fr; padding: 26px 24px; gap: 24px;
-      }
-      /* On mobile, always show image first (above text) for both layouts */
-      .sort-showcase .sort-showcase-img { order: 1; }
-      .sort-showcase .sort-showcase-content { order: 2; }
-      .sort-showcase-img { aspect-ratio: 16/10; max-height: 280px; }
-      .sort-tech-grid { grid-template-columns: 1fr 1fr; }
-      .sort-hero { padding: 40px 0 28px; }
-      .sort-hero-inner { gap: 28px; }
-      .sort-hero-stats { gap: 16px; }
-      .sort-hero-stat strong { font-size: 18px; }
-      .partner-divider { display: none; }
-    }
-    @media (max-width: 520px) {
-      .sort-tech-grid { grid-template-columns: 1fr; }
-    }
-  </style>
+  <link rel="stylesheet" href="../assets/css/hm.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Anysort 선별기", "numberOfItems": 17, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PRO 시리즈 쌀 선별기", "url": "https://www.pnscoffee.com/sorting-machines/pro-series.html"}, {"@type": "ListItem", "position": 2, "name": "PLUS 시리즈 쌀·좁쌀 선별기", "url": "https://www.pnscoffee.com/sorting-machines/plus-series.html"}, {"@type": "ListItem", "position": 3, "name": "H 시리즈 고속형 곡물·견과 고속 선별기", "url": "https://www.pnscoffee.com/sorting-machines/h-highspeed.html"}, {"@type": "ListItem", "position": 4, "name": "SH PLUS 시리즈 잡곡 선별기", "url": "https://www.pnscoffee.com/sorting-machines/sh-plus.html"}, {"@type": "ListItem", "position": 5, "name": "MK 시리즈 습기·기름기 많은 재료 선별기", "url": "https://www.pnscoffee.com/sorting-machines/mk-grains.html"}, {"@type": "ListItem", "position": 6, "name": "DF 시리즈 찻잎 선별기", "url": "https://www.pnscoffee.com/sorting-machines/df-tea.html"}, {"@type": "ListItem", "position": 7, "name": "DF-R 시리즈 적외선 찻잎 선별기", "url": "https://www.pnscoffee.com/sorting-machines/df-r-infrared.html"}, {"@type": "ListItem", "position": 8, "name": "TK 시리즈 땅콩 선별기", "url": "https://www.pnscoffee.com/sorting-machines/tk-peanut.html"}, {"@type": "ListItem", "position": 9, "name": "TK-L 시리즈 경량 벨트 선별기", "url": "https://www.pnscoffee.com/sorting-machines/tk-l.html"}, {"@type": "ListItem", "position": 10, "name": "TK PRO 시리즈 식품용 스테인리스 선별기", "url": "https://www.pnscoffee.com/sorting-machines/tk-pro.html"}, {"@type": "ListItem", "position": 11, "name": "TKD 시리즈 한약재 선별기", "url": "https://www.pnscoffee.com/sorting-machines/tkd-tcm.html"}, {"@type": "ListItem", "position": 12, "name": "KY 시리즈 천일염·원염 선별기", "url": "https://www.pnscoffee.com/sorting-machines/ky-salt.html"}, {"@type": "ListItem", "position": 13, "name": "SSY7T 정제염 선별기", "url": "https://www.pnscoffee.com/sorting-machines/ssy7t.html"}, {"@type": "ListItem", "position": 14, "name": "SS 시리즈 광물 선별기", "url": "https://www.pnscoffee.com/sorting-machines/ss-minerals.html"}, {"@type": "ListItem", "position": 15, "name": "LK 시리즈 대형 습식 광물 선별기", "url": "https://www.pnscoffee.com/sorting-machines/lk-minerals.html"}, {"@type": "ListItem", "position": 16, "name": "AI X-ray RX64 엑스레이 선별기", "url": "https://www.pnscoffee.com/sorting-machines/ai-xray.html"}, {"@type": "ListItem", "position": 17, "name": "Jiexun 클라우드 관리 선별기 원격 관리 시스템", "url": "https://www.pnscoffee.com/sorting-machines/cloud-control.html"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "생두용과 원두용 선별기는 무엇이 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "생두용 H 시리즈는 이물질과 결점두를 대량으로 골라내는 장비이고, 원두용 SMART 시리즈는 볶은 정도의 차이와 깨진 콩을 골라내는 작은 장비입니다. 볶은 콩은 부서지기 쉬워 부드럽게 떨어지는 구조를 씁니다."}}, {"@type": "Question", "name": "작은 로스터리에도 놓을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "SMART 1은 크기가 530 × 880 × 1,210mm, 무게가 172kg입니다. 220V 전원을 쓰고 시간당 0.2톤을 선별합니다."}}, {"@type": "Question", "name": "어떤 모델을 골라야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "시간당 처리할 양이 가장 중요한 기준입니다. 재료의 종류와 이물질 비율, 설치 공간까지 알려주시면 맞는 모델을 골라 드립니다."}}, {"@type": "Question", "name": "가격은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "모델과 구성, 운송과 설치 조건에 따라 달라 문의 주시면 견적으로 안내해 드립니다."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.pnscoffee.com/"}, {"@type": "ListItem", "position": 2, "name": "선별기", "item": "https://www.pnscoffee.com/sorting-machines/"}]}</script>
 </head>
 <body>
-  <header class="site-header notranslate" translate="no" id="top">
+<header class="site-header notranslate" translate="no" id="top">
     <div class="container header-inner">
-      <a class="brand" href="../index.html"><span class="brand-mark"><img src="../assets/img/web/pns-logo-upscaled.webp" alt="PNS 팔롬비니 로고"/></span><span class="brand-name">PNS 팔롬비니</span></a>
+      <a class="brand" href="../index.html#top" aria-label="홈으로">
+        <span class="brand-mark"><img src="../assets/img/web/pns-logo-upscaled.webp" alt="PNS 팔롬비니 로고"/></span>
+        <span class="brand-name">PNS 팔롬비니</span>
+      </a>
+
       <nav class="nav notranslate" translate="no" aria-label="주요 메뉴">
         <div class="nav-item">
           <a href="../index.html#about">브랜드</a>
           <div class="nav-dropdown">
             <a href="../index.html#tech">기술력</a>
-            <a href="../index.html#heritage">헤리티지</a>
+            <a href="../index.html#heritage">소스</a>
             <a href="../index.html#faq">FAQ</a>
             <div class="nav-sub-group">
               <a class="nav-sub-trigger">PNS Lab <svg class="nav-sub-arrow" width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 2 7 5 3 8"/></svg></a>
@@ -504,23 +51,25 @@
           </div>
         </div>
         <div class="nav-item">
-          <a href="#">제품</a>
+          <a href="../index.html#products">제품</a>
           <div class="nav-dropdown">
-            <a href="../products/">PNS 팔롬비니 상품 라인업</a>
-            <a href="../lineup.html">협력사 상품 라인업</a>
+            <a href="../products/">PNS &#xD314;&#xB86C;&#xBE44;&#xB2C8; &#xC0C1;&#xD488; &#xB77C;&#xC778;&#xC5C5;</a>
+            <a href="../lineup.html">&#xD611;&#xB825;&#xC0AC; &#xC0C1;&#xD488; &#xB77C;&#xC778;&#xC5C5;</a>
           </div>
         </div>
         <a href="../custom-edition.html">드립백 OEM 주문</a>
         <a href="../products/volcano-ruby.html" class="nav-volcano">볼케이노 루비</a>
-        <div class="nav-item">
+                <div class="nav-item">
           <a href="../machines/">자동화 장비</a>
           <div class="nav-dropdown">
             <a href="../machines/">드립백·패키징 머신 라인업</a>
-            <a href="./" aria-current="page">선별기 머신 라인업</a>
+            <a href="../sorting-machines/">선별기 머신 라인업</a>
             <a href="../roasting-machines/">로스팅 머신 라인업</a>
           </div>
         </div>
-        <div class="nav-item"><a href="../b2b-lineup.html">B2B</a><div class="nav-dropdown">
+<div class="nav-item">
+          <a href="../b2b-lineup.html">B2B</a>
+          <div class="nav-dropdown">
             <a href="../b2b-lineup.html">B2B 상품 라인업</a>
             <div class="nav-dropdown-label">드립백 B2B</div>
             <a href="../custom-edition.html">드립백 OEM 주문</a>
@@ -530,7 +79,8 @@
             <div class="nav-dropdown-label">봉투 필름지 B2B</div>
             <a href="../film-custom.html">봉투 필름지 맞춤 주문</a>
             <a href="../b2b-film.html">봉투 필름지 생산 현장 보기</a>
-          </div></div>
+          </div>
+        </div>
         <div class="nav-item"><a href="../contact.html">문의</a><div class="nav-dropdown">
             <a href="../contact.html">일반 문의</a>
             <a href="../contact-drip.html">B2B 드립백 문의</a>
@@ -541,710 +91,84 @@
           </div></div>
         <a href="../partners.html">고객·협력사</a>
       </nav>
+
       <div class="header-actions">
+        <!-- 언어 토글 -->
         <div id="google_translate_element"></div>
         <div class="lang-toggle" role="group" aria-label="언어 선택">
           <button class="lang-btn active" data-gtlang="ko">KO</button>
           <button class="lang-btn" data-gtlang="en">EN</button>
           <button class="lang-btn" data-gtlang="zh-CN">中</button>
         </div>
+        <!-- 인스타그램 -->
         <a class="insta-link" href="https://www.instagram.com/palombini_eunhaeng" target="_blank" rel="noopener" aria-label="Instagram">
           <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
         </a>
-        <a class="btn btn-primary" href="../contact.html">선별기 문의하기</a>
-        <button type="button" class="menu-toggle" data-mobile-menu-toggle aria-controls="mobileNavPanel" aria-expanded="false" aria-label="모바일 메뉴 열기">
-          <span class="menu-toggle-icon" aria-hidden="true"><span class="menu-toggle-bar"></span><span class="menu-toggle-bar"></span><span class="menu-toggle-bar"></span></span>
-        </button>
+        <a class="btn btn-primary" href="../contact-drip.html">제작 문의</a>
       </div>
     </div>
   </header>
-
-  <main>
-    <div class="container">
-      <div class="breadcrumb">
-        <a href="../index.html">홈</a><span class="breadcrumb-sep">›</span><a href="../machines/">자동화 장비</a><span class="breadcrumb-sep">›</span><span>선별기 머신</span>
-      </div>
-    </div>
-
-    <!-- ═══ HERO ═══ -->
-    <section class="sort-hero">
+<main class="hm">
+<section class="hm-top hm-mc"><div class="w"><nav class="crumb" aria-label="현재 위치"><a href="../index.html">홈</a> › <span>선별기</span></nav><div class="g"><div><h1>커피 선별기<small>생두 · 로스팅 원두 · 곡물 · 차 · 견과</small></h1><p class="d">카메라로 한 알씩 살펴 색과 모양이 다른 콩을 공기로 밀어내는 색채선별기입니다. 작은 로스터리용부터 시간당 30톤을 처리하는 공장용까지 소개합니다.</p><div class="hm-acts"><a class="hm-btn" href="../contact.html">도입 상담</a><a class="hm-link" href="tel:010-2604-5567">010-2604-5567</a></div></div><img src="../assets/img/web/anysort-h-coffee.webp" alt="Anysort H 시리즈 생두 선별기" width="1200" height="621" class="mc" fetchpriority="high"></div></div></section><nav class="hm-jump" aria-label="선별기 종류"><div class="w"><a href="../sorting-machines/#smart">로스팅 원두용</a><a href="../sorting-machines/#h-series">생두용</a><a href="../sorting-machines/#others">곡물·차·견과·소금</a><a href="../sorting-machines/#faq">자주 묻는 질문</a></div></nav><section class="hm-sec" id="smart"><div class="w"><div class="hm-two"><div><h2>볶은 원두를 고르는 SMART 시리즈</h2><p>너무 타거나 덜 볶인 콩, 깨진 콩을 골라내 매번 비슷한 맛을 내도록 돕습니다. 가장 작은 SMART 1은 폭 53cm, 무게 172kg으로 매장 안쪽 로스팅실에도 놓을 수 있습니다.</p><p>볶은 콩은 부서지기 쉬워, 부드럽게 떨어지는 구조로 만들었습니다.</p></div><img src="../assets/img/web/anysort-smart.webp" alt="SMART 시리즈 로스팅 원두 선별기" width="585" height="764" class="hm-tall" loading="lazy"></div></div></section><section class="hm-sec pale"><div class="w"><h2>SMART가 구분하는 콩</h2><ul class="hm-pick hm-beans"><li><img src="../assets/img/web/bean-roast-good.webp" alt="정상 원두" width="163" height="163" loading="lazy"><b>정상 원두</b></li><li><img src="../assets/img/web/bean-roast-burnt.webp" alt="과하게 볶인 콩" width="163" height="163" loading="lazy"><b>과하게 볶인 콩</b></li><li><img src="../assets/img/web/bean-roast-light.webp" alt="색이 연한 콩" width="163" height="163" loading="lazy"><b>색이 연한 콩</b></li><li><img src="../assets/img/web/bean-roast-wormhole.webp" alt="벌레 먹은 콩" width="163" height="163" loading="lazy"><b>벌레 먹은 콩</b></li><li><img src="../assets/img/web/bean-roast-broken.webp" alt="깨진 콩" width="163" height="163" loading="lazy"><b>깨진 콩</b></li><li><img src="../assets/img/web/bean-roast-husk.webp" alt="껍질이 있는 콩" width="163" height="163" loading="lazy"><b>껍질이 있는 콩</b></li></ul><div class="hm-scroll"><table class="hm-tbl wide"><thead><tr><th scope="col">모델</th><th scope="col">시간당 처리량</th><th scope="col">선별 정확도</th><th scope="col">불량 : 정상</th><th scope="col">전력</th><th scope="col">전원</th><th scope="col">크기 (mm)</th><th scope="col">무게</th></tr></thead><tbody><tr><th scope="row">SMART 1</th><td>0.2톤</td><td>99.99% 이상</td><td>1 : 1 이상</td><td>0.7kW</td><td>220V, 50Hz</td><td>530 × 880 × 1,210</td><td>172kg</td></tr><tr><th scope="row">SMART 2</th><td>0.4톤</td><td>99.99% 이상</td><td>1 : 1 이상</td><td>0.9kW</td><td>220V, 50Hz</td><td>720 × 880 × 1,210</td><td>240kg</td></tr><tr><th scope="row">SMART 3</th><td>0.6톤</td><td>99.99% 이상</td><td>1 : 1 이상</td><td>1.1kW</td><td>220V, 50Hz</td><td>930 × 880 × 1,210</td><td>300kg</td></tr></tbody></table></div><p style="margin-top:20px;color:var(--soft)">‘불량 : 정상’은 골라낸 쪽에 정상 제품이 얼마나 섞이는지를 뜻합니다. 30 : 1이면 불량 30개를 골라낼 때 정상은 1개 이하로 섞입니다.</p></div></section><section class="hm-sec"><div class="w"><div class="hm-two"><video src="../assets/video/web-sort-smart.mp4" poster="../assets/img/web/web-sort-smart-poster.webp" muted loop playsinline preload="none" data-play aria-label="SMART 로스팅 원두 선별 영상" class="wide"></video><div><h2>탄 콩과 깨진 콩이 따로 나옵니다</h2><p>볶은 원두를 위에서 부으면 통로를 따라 떨어지는 동안 카메라가 확인합니다. 정상 원두와 골라낸 콩이 서로 다른 통에 담깁니다.</p></div></div></div></section><section class="hm-sec pale" id="h-series"><div class="w"><div class="hm-two"><img src="../assets/img/web/anysort-h-coffee.webp" alt="H 시리즈 생두 선별기" width="1200" height="621" class="hm-mulp" loading="lazy"><div><h2>생두를 고르는 H 시리즈</h2><p>돌, 금속, 나뭇조각, 플라스틱 같은 이물질과 결점두를 한 번에 골라냅니다. 시간당 0.5톤부터 30톤까지 9개 모델이 있어 생두 수입사와 로스팅 공장의 처리량에 맞출 수 있습니다.</p><p>먼지를 스스로 청소하는 기능이 있어 오래 가동해도 안정적입니다.</p></div></div></div></section><section class="hm-sec"><div class="w"><h2>H 시리즈가 구분하는 생두</h2><ul class="hm-pick hm-beans"><li><img src="../assets/img/web/bean-raw-good.webp" alt="정상 생두" width="158" height="158" loading="lazy"><b>정상 생두</b></li><li><img src="../assets/img/web/bean-raw-moldy.webp" alt="곰팡이 핀 콩" width="158" height="158" loading="lazy"><b>곰팡이 핀 콩</b></li><li><img src="../assets/img/web/bean-raw-unhulled.webp" alt="껍질을 벗기지 않은 콩" width="157" height="158" loading="lazy"><b>껍질을 벗기지 않은 콩</b></li><li><img src="../assets/img/web/bean-raw-sour.webp" alt="산패한 콩" width="157" height="158" loading="lazy"><b>산패한 콩</b></li><li><img src="../assets/img/web/bean-raw-waxy.webp" alt="짙은 밀랍색 콩" width="158" height="158" loading="lazy"><b>짙은 밀랍색 콩</b></li><li><img src="../assets/img/web/bean-raw-skin.webp" alt="껍질이 남은 콩" width="158" height="158" loading="lazy"><b>껍질이 남은 콩</b></li><li><img src="../assets/img/web/bean-raw-wormhole.webp" alt="벌레 먹은 콩" width="157" height="158" loading="lazy"><b>벌레 먹은 콩</b></li></ul><div class="hm-scroll"><table class="hm-tbl wide"><thead><tr><th scope="col">모델</th><th scope="col">시간당 처리량</th><th scope="col">선별 정확도</th><th scope="col">불량 : 정상</th><th scope="col">전력</th><th scope="col">전원</th><th scope="col">크기 (mm)</th><th scope="col">무게</th></tr></thead><tbody><tr><th scope="row">H-1</th><td>0.5~2톤</td><td>99.99% 이상</td><td>30 : 1 이상</td><td>1.0kW</td><td>220V, 50Hz</td><td>1,589 × 1,816 × 2,177</td><td>792kg</td></tr><tr><th scope="row">H-2</th><td>0.5~3톤</td><td>99.99% 이상</td><td>30 : 1 이상</td><td>1.6kW</td><td>220V, 50Hz</td><td>1,589 × 1,816 × 2,177</td><td>885kg</td></tr><tr><th scope="row">H-3</th><td>1.0~6톤</td><td>99.99% 이상</td><td>30 : 1 이상</td><td>2.1kW</td><td>220V, 50Hz</td><td>2,269 × 1,816 × 2,177</td><td>1,180kg</td></tr><tr><th scope="row">H-4</th><td>1.0~6톤</td><td>99.99% 이상</td><td>30 : 1 이상</td><td>2.7kW</td><td>220V, 50Hz</td><td>2,269 × 1,816 × 2,177</td><td>1,270kg</td></tr><tr><th scope="row">H-5</th><td>5.0~15톤</td><td>99.99% 이상</td><td>30 : 1 이상</td><td>3.2kW</td><td>220V, 50Hz</td><td>2,609 × 1,816 × 2,177</td><td>1,470kg</td></tr><tr><th scope="row">H-7</th><td>5.5~20톤</td><td>99.99% 이상</td><td>30 : 1 이상</td><td>4.6kW</td><td>220V, 50Hz</td><td>3,289 × 1,816 × 2,177</td><td>1,850kg</td></tr><tr><th scope="row">H-8</th><td>5.5~20톤</td><td>99.99% 이상</td><td>30 : 1 이상</td><td>5.2kW</td><td>220V, 50Hz</td><td>3,629 × 1,816 × 2,177</td><td>2,050kg</td></tr><tr><th scope="row">H-10</th><td>7~28톤</td><td>99.99% 이상</td><td>30 : 1 이상</td><td>6.4kW</td><td>220V, 50Hz</td><td>4,309 × 1,816 × 2,177</td><td>2,410kg</td></tr><tr><th scope="row">H-12</th><td>7~30톤</td><td>99.99% 이상</td><td>30 : 1 이상</td><td>7.6kW</td><td>220V, 50Hz</td><td>4,989 × 1,816 × 2,177</td><td>2,800kg</td></tr></tbody></table></div></div></section><section class="hm-sec pale"><div class="w"><h2>생두 선별 영상</h2><div class="hm-vids"><figure><video src="../assets/video/web-sort-foreign.mp4" poster="../assets/img/web/web-sort-foreign-poster.webp" muted loop playsinline preload="none" data-play aria-label="이물질 골라내기 영상"></video><figcaption><b>이물질 골라내기</b>생두에 섞인 돌과 나뭇조각, 플라스틱을 분리합니다.</figcaption></figure><figure><video src="../assets/video/web-sort-defect.mp4" poster="../assets/img/web/web-sort-defect-poster.webp" muted loop playsinline preload="none" data-play aria-label="검은 콩과 깨진 콩 골라내기 영상"></video><figcaption><b>검은 콩과 깨진 콩 골라내기</b>색이 변한 콩과 운송 중에 깨진 콩을 분리합니다.</figcaption></figure></div></div></section><section class="hm-sec"><div class="w"><h2>어떻게 골라내나요?</h2><ol class="hm-steps"><li><b>고르게 떨어뜨립니다</b>콩이 쌓이거나 겹치지 않게 얇게 펴서 흘려보냅니다.</li><li><b>카메라로 확인합니다</b>빠르게 떨어지는 콩을 고속 카메라로 찍고, AI가 색과 모양, 크기, 재질의 차이를 판별합니다.</li><li><b>공기로 밀어냅니다</b>불량으로 판별된 콩만 공기를 쏘아 다른 통로로 보냅니다.</li></ol></div></section><section class="hm-sec pale" id="others"><div class="w"><h2>커피가 아닌 재료도 선별합니다</h2><p class="lead">Anysort의 산업용 선별기 전 모델을 상담해 드립니다.</p><h3 class="hm-gh">곡물</h3><p style="color:var(--soft)">쌀과 잡곡, 콩, 옥수수의 이물질과 변색된 알갱이를 골라냅니다.</p><ul class="hm-mg hm-mul"><li><a href="../sorting-machines/pro-series.html"><img src="../assets/img/web/anysort-pro-rice.webp" alt="PRO 시리즈 쌀 선별기" width="800" height="600" loading="lazy"><h3>PRO 시리즈</h3><p>쌀 선별기</p></a></li><li><a href="../sorting-machines/plus-series.html"><img src="../assets/img/web/anysort-plus-rice.webp" alt="PLUS 시리즈 쌀·좁쌀 선별기" width="800" height="600" loading="lazy"><h3>PLUS 시리즈</h3><p>쌀·좁쌀 선별기</p></a></li><li><a href="../sorting-machines/h-highspeed.html"><img src="../assets/img/web/anysort-h-coffee.webp" alt="H 시리즈 고속형 곡물·견과 고속 선별기" width="1200" height="621" loading="lazy"><h3>H 시리즈 고속형</h3><p>곡물·견과 고속 선별기</p></a></li><li><a href="../sorting-machines/sh-plus.html"><img src="../assets/img/web/anysort-h-highspeed.webp" alt="SH PLUS 시리즈 잡곡 선별기" width="800" height="600" loading="lazy"><h3>SH PLUS 시리즈</h3><p>잡곡 선별기</p></a></li><li><a href="../sorting-machines/mk-grains.html"><img src="../assets/img/web/anysort-mk-grain.webp" alt="MK 시리즈 습기·기름기 많은 재료 선별기" width="800" height="600" loading="lazy"><h3>MK 시리즈</h3><p>습기·기름기 많은 재료 선별기</p></a></li></ul><h3 class="hm-gh">차</h3><p style="color:var(--soft)">찻잎의 줄기와 잎, 싹을 나누고 이물질을 골라냅니다.</p><ul class="hm-mg hm-mul"><li><a href="../sorting-machines/df-tea.html"><img src="../assets/img/web/anysort-sh-plus-grain.webp" alt="DF 시리즈 찻잎 선별기" width="800" height="600" loading="lazy"><h3>DF 시리즈</h3><p>찻잎 선별기</p></a></li><li><a href="../sorting-machines/df-r-infrared.html"><img src="../assets/img/web/anysort-df-tea.webp" alt="DF-R 시리즈 적외선 찻잎 선별기" width="800" height="600" loading="lazy"><h3>DF-R 시리즈</h3><p>적외선 찻잎 선별기</p></a></li></ul><h3 class="hm-gh">견과 · 한약재 · 식품</h3><p style="color:var(--soft)">벨트로 옮기며 선별해 모양이 고르지 않거나 부서지기 쉬운 재료에 맞습니다.</p><ul class="hm-mg hm-mul"><li><a href="../sorting-machines/tk-peanut.html"><img src="../assets/img/web/anysort-tk-peanut.webp" alt="TK 시리즈 땅콩 선별기" width="800" height="600" loading="lazy"><h3>TK 시리즈</h3><p>땅콩 선별기</p></a></li><li><a href="../sorting-machines/tk-l.html"><img src="../assets/img/web/anysort-tk-l.webp" alt="TK-L 시리즈 경량 벨트 선별기" width="800" height="600" loading="lazy"><h3>TK-L 시리즈</h3><p>경량 벨트 선별기</p></a></li><li><a href="../sorting-machines/tk-pro.html"><img src="../assets/img/web/anysort-tk-pro.webp" alt="TK PRO 시리즈 식품용 스테인리스 선별기" width="800" height="600" loading="lazy"><h3>TK PRO 시리즈</h3><p>식품용 스테인리스 선별기</p></a></li><li><a href="../sorting-machines/tkd-tcm.html"><img src="../assets/img/web/anysort-tkd-tcm.webp" alt="TKD 시리즈 한약재 선별기" width="800" height="600" loading="lazy"><h3>TKD 시리즈</h3><p>한약재 선별기</p></a></li></ul><h3 class="hm-gh">소금 · 광물</h3><p style="color:var(--soft)">습기가 있거나 크기가 큰 재료까지 선별합니다.</p><ul class="hm-mg hm-mul"><li><a href="../sorting-machines/ky-salt.html"><img src="../assets/img/web/anysort-ky-salt.webp" alt="KY 시리즈 천일염·원염 선별기" width="800" height="600" loading="lazy"><h3>KY 시리즈</h3><p>천일염·원염 선별기</p></a></li><li><a href="../sorting-machines/ssy7t.html"><img src="../assets/img/web/anysort-ss-mineral.webp" alt="SSY7T 정제염 선별기" width="800" height="600" loading="lazy"><h3>SSY7T</h3><p>정제염 선별기</p></a></li><li><a href="../sorting-machines/ss-minerals.html"><img src="../assets/img/web/anysort-df-r-infrared.webp" alt="SS 시리즈 광물 선별기" width="800" height="600" loading="lazy"><h3>SS 시리즈</h3><p>광물 선별기</p></a></li><li><a href="../sorting-machines/lk-minerals.html"><img src="../assets/img/web/anysort-lk-mineral.webp" alt="LK 시리즈 대형 습식 광물 선별기" width="800" height="600" loading="lazy"><h3>LK 시리즈</h3><p>대형 습식 광물 선별기</p></a></li></ul><h3 class="hm-gh">내부 검사 · 원격 관리</h3><p style="color:var(--soft)">겉에서 보이지 않는 결함을 찾거나 여러 대를 한 곳에서 관리합니다.</p><ul class="hm-mg hm-mul"><li><a href="../sorting-machines/ai-xray.html"><img src="../assets/img/web/anysort-xray.webp" alt="AI X-ray RX64 엑스레이 선별기" width="800" height="600" loading="lazy"><h3>AI X-ray RX64</h3><p>엑스레이 선별기</p></a></li><li><a href="../sorting-machines/cloud-control.html"><img src="../assets/img/anysort/cloud-control.jpg" alt="Jiexun 클라우드 관리 선별기 원격 관리 시스템" width="600" height="600" loading="lazy"><h3>Jiexun 클라우드 관리</h3><p>선별기 원격 관리 시스템</p></a></li></ul></div></section><section class="hm-sec"><div class="w"><div class="hm-two"><div><h2>Anysort 국내 공식 파트너사</h2><p>Anysort는 중국 안후이성의 선별기 전문 제조사 Jiexun Optoelectronic의 브랜드입니다. PNS 팔롬비니가 국내에서 모델 선택과 사양 협의, 설치와 교육, 한국어 기술 지원을 맡습니다.</p></div><img src="../assets/img/partners/anysort.png" alt="Anysort 로고" width="90" height="59" class="logo" loading="lazy"></div></div></section><section class="hm-faq" id="faq"><div class="w"><h2>자주 묻는 질문</h2><div><details><summary>생두용과 원두용 선별기는 무엇이 다른가요?</summary><div>생두용 H 시리즈는 이물질과 결점두를 대량으로 골라내는 장비이고, 원두용 SMART 시리즈는 볶은 정도의 차이와 깨진 콩을 골라내는 작은 장비입니다. 볶은 콩은 부서지기 쉬워 부드럽게 떨어지는 구조를 씁니다.</div></details><details><summary>작은 로스터리에도 놓을 수 있나요?</summary><div>SMART 1은 크기가 530 × 880 × 1,210mm, 무게가 172kg입니다. 220V 전원을 쓰고 시간당 0.2톤을 선별합니다.</div></details><details><summary>어떤 모델을 골라야 하나요?</summary><div>시간당 처리할 양이 가장 중요한 기준입니다. 재료의 종류와 이물질 비율, 설치 공간까지 알려주시면 맞는 모델을 골라 드립니다.</div></details><details><summary>가격은 얼마인가요?</summary><div>모델과 구성, 운송과 설치 조건에 따라 달라 문의 주시면 견적으로 안내해 드립니다.</div></details></div></div></section><section class="hm-ct" id="contact"><div class="w"><h2>시간당 얼마나 선별하시나요?</h2><p style="margin-top:14px">재료와 처리량, 설치 공간을 알려주시면 알맞은 모델을 골라 견적과 일정을 안내해 드립니다.</p><a class="hm-btn" href="../contact.html" style="background:#fff;color:#2B1D14;margin-top:28px">도입 상담</a> <a class="hm-link" href="tel:010-2604-5567" style="margin-left:20px">010-2604-5567</a></div></section>
+</main>
+<footer class="site-footer">
       <div class="container">
-        <div class="sort-hero-inner">
-          <div class="sort-hero-copy">
-            <p class="sort-hero-eyebrow">AI Color Sorter · Anysort</p>
-            <h1>AI 색채 선별기<br/>전체 라인업</h1>
-            <p class="sort-hero-desc">생두부터 로스팅 원두까지 — AI 학습 모델과 Hawkeye 3.0 고속 카메라, MPF(Multi Pixel Fusion) 기술로 색상·형태·크기·이물질을 정밀 선별합니다. 시간당 0.2톤 부티크 라인부터 30톤 대량 가공 공장까지, 12종의 모델로 모든 규모를 커버합니다.</p>
-            <div class="sort-hero-stats">
-              <div class="sort-hero-stat">
-                <strong>12종</strong>
-                <span>선별기 라인업</span>
-              </div>
-              <div class="sort-hero-stat">
-                <strong>≥99.99%</strong>
-                <span>선별 정확도</span>
-              </div>
-              <div class="sort-hero-stat">
-                <strong>30 t/h</strong>
-                <span>최대 처리량</span>
-              </div>
-            </div>
-            <a class="btn btn-primary" href="../contact.html">선별기 문의하기 →</a>
+        <div class="footer-sitemap">
+          <div class="footer-col">
+            <h4>브랜드</h4>
+            <a href="../index.html#about">회사 소개</a>
+            <a href="../index.html#tech">기술력</a>
+            <a href="../index.html#heritage">소스</a>
+            <a href="../index.html#faq">FAQ</a>
           </div>
-          <div class="sort-hero-visual">
-            <div class="sort-hero-slideshow" aria-label="선별기 제품 슬라이드쇼">
-              <img class="sh-slide active" src="../assets/img/web/anysort-h-highspeed.webp" data-name="H 시리즈 고속형 · AI 채널형" alt="H 시리즈"/>
-              <img class="sh-slide" src="../assets/img/web/anysort-pro-rice.webp" data-name="PRO 시리즈 · 쌀 가공 선별기" alt="PRO 시리즈" loading="lazy"/>
-              <img class="sh-slide" src="../assets/img/web/anysort-plus-rice.webp" data-name="PLUS 시리즈 · 쌀 선별 재진화" alt="PLUS 시리즈" loading="lazy"/>
-              <img class="sh-slide" src="../assets/img/web/anysort-sh-plus-grain.webp" data-name="SH PLUS · 다기능 잡곡 선별기" alt="SH PLUS" loading="lazy"/>
-              <img class="sh-slide" src="../assets/img/web/anysort-df-tea.webp" data-name="DF 시리즈 · 차 선별기" alt="DF 시리즈" loading="lazy"/>
-              <img class="sh-slide" src="../assets/img/web/anysort-df-r-infrared.webp" data-name="DF-R 시리즈 · 적외선 선별기" alt="DF-R" loading="lazy"/>
-              <img class="sh-slide" src="../assets/img/web/anysort-ss-mineral.webp" data-name="SS 시리즈 · 광물 선별기" alt="SS 시리즈" loading="lazy"/>
-              <img class="sh-slide" src="../assets/img/web/anysort-tk-peanut.webp" data-name="TK 시리즈 · 땅콩 선별기" alt="TK 시리즈" loading="lazy"/>
-              <img class="sh-slide" src="../assets/img/web/anysort-tk-l.webp" data-name="TK-L · 경량 맞춤형" alt="TK-L" loading="lazy"/>
-              <img class="sh-slide" src="../assets/img/web/anysort-tk-pro.webp" data-name="TK PRO · 식품위생 스테인리스" alt="TK PRO" loading="lazy"/>
-              <img class="sh-slide" src="../assets/img/web/anysort-tkd-tcm.webp" data-name="TKD · 한방재료 선별기" alt="TKD" loading="lazy"/>
-              <img class="sh-slide" src="../assets/img/web/anysort-mk-grain.webp" data-name="MK · 수분·기름 곡물 선별기" alt="MK" loading="lazy"/>
-              <img class="sh-slide" src="../assets/img/web/anysort-ky-salt.webp" data-name="KY · 광물 소금 선별기" alt="KY" loading="lazy"/>
-              <img class="sh-slide" src="../assets/img/web/anysort-lk-mineral.webp" data-name="LK · 대형 습윤 광물 선별기" alt="LK" loading="lazy"/>
-              <img class="sh-slide" src="../assets/img/web/anysort-xray.webp" data-name="AI X-ray · 심층 다차원 검출" alt="AI X-ray" loading="lazy"/>
-              <img class="sh-slide" src="../assets/img/sorting-smart-machine.jpg" data-name="SMART 시리즈 · 로스팅 원두 선별기" alt="SMART" loading="lazy"/>
-              <img class="sh-slide" src="../assets/img/sorting-h-machine.jpg" data-name="H 시리즈 · 생두 품질 선별기" alt="H 생두" loading="lazy"/>
-              <img class="sh-slide" src="../assets/img/anysort/cloud-control.jpg" data-name="Jiexun Cloud Control · 원격 관리 플랫폼" alt="Cloud Control" loading="lazy"/>
-              <div class="sh-caption">H 시리즈 고속형 · AI 채널형</div>
-              <div class="sh-dots" aria-hidden="true"></div>
-            </div>
+          <div class="footer-col">
+            <h4>제품</h4>
+            <a href="../products/">팔롬비니 상품 라인업</a>
+            <a href="../lineup.html">협력사 상품 라인업</a>
+            <a href="../products/volcano-ruby.html">볼케이노 루비</a>
+            <a href="../machines/">패키징 머신 라인업</a>
           </div>
+          <div class="footer-col">
+            <h4>B2B</h4>
+            <a href="../b2b-lineup.html">B2B 상품 라인업</a>
+            <a href="../custom-edition.html">드립백 제조·주문제작 OEM</a>
+            <a href="../guide/">드립백 제작 가이드</a>
+            <a href="../b2b.html">드립백 생산 현장</a>
+            <a href="../b2b-bean.html">생두·원두 대량 주문</a>
+            <a href="../film-custom.html">봉투 필름지 맞춤 주문</a>
+          </div>
+          <div class="footer-col">
+            <h4>고객지원</h4>
+            <a href="../contact.html">문의하기</a>
+            <a href="../privacy.html">개인정보처리방침</a>
+            <a href="https://smartstore.naver.com/palombini" target="_blank" rel="noopener">네이버 스마트스토어</a>
+            <a href="https://www.instagram.com/palombini_eunhaeng" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+        <div class="footer-biz">
+          <p><strong>상호명</strong> 팔롬비니 &nbsp;·&nbsp; <strong>대표자명</strong> 성기용 &nbsp;·&nbsp; <strong>사업장 주소</strong> 대전 중구 중앙로164번길 21-6 &nbsp;·&nbsp; <strong>대표 전화</strong> 010-2604-5567</p>
+          <p><strong>사업자 등록번호</strong> 785-15-02383 &nbsp;·&nbsp; <strong>개인정보보호책임자</strong> 남우현 &nbsp;·&nbsp; <strong>이메일</strong> skdngus77@naver.com</p>
+        </div>
+        <div class="footer-bottom">
+          <p>© <span id="year"></span> PNS 팔롬비니. All rights reserved.</p>
+          <p class="footer-sub" data-i18n="footer-sub">원두에서 패키지까지 · Caffè Palombini Heritage · Volcano Ruby · Custom Drip Bag · Packaging Machines</p>
         </div>
       </div>
-    </section>
-
-    <!-- ═══ ANYSORT 파트너십 배너 ═══ -->
-    <div class="partner-banner">
-      <div class="container">
-        <div class="partner-inner">
-          <div class="partner-logos">
-            <img src="../assets/img/web/pns-logo-upscaled.webp" alt="PNS 팔롬비니" class="partner-logo-pns">
-            <span class="partner-times">×</span>
-            <img src="../assets/img/partners/anysort.png" alt="Anysort" class="partner-logo-brand-img"/>
-          </div>
-          <div class="partner-divider"></div>
-          <div class="partner-info">
-            <div class="partner-badge">국내 공식 파트너 · Official Partner</div>
-            <p class="partner-title">PNS 팔롬비니는 Anysort의 국내 공식 파트너사입니다</p>
-            <p class="partner-desc">Anhui Jiexun Optoelectronic Technology(Anysort)는 AI 기반 클라우드 색채 선별기 전문 제조사로, 전 세계 고급 커피 브랜드와 스페셜티 로스터리에 선별 솔루션을 공급합니다. 공식 파트너를 통해 정품 머신과 한국어 기술 지원·설치 교육을 받으세요.</p>
-            <div class="partner-pills">
-              <span class="partner-pill">✓ 정품 인증 머신</span>
-              <span class="partner-pill">✓ 한국어 기술 지원</span>
-              <span class="partner-pill">✓ 맞춤 사양 협의</span>
-              <span class="partner-pill">✓ 설치·교육 지원</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- ═══ VIDEO DEMOS (TOP) ═══ -->
-    <section class="sort-section">
-      <div class="container">
-        <div class="sort-intro">
-          <h2>실제 작동 영상 먼저 확인하세요 <span>Sorting Machine Demos — See It in Action</span></h2>
-          <p>카탈로그 수치만으로는 알기 어려운 실제 선별 퍼포먼스를 영상으로 확인하실 수 있습니다. SMART 시리즈가 로스팅 원두의 미세한 색상 차이를 포착하는 모습, H 시리즈가 생두에 섞인 이물질과 결점두를 실시간으로 분리해내는 장면을 직접 보여드립니다.</p>
-        </div>
-
-        <div class="sort-videos">
-          <div class="sort-video-card">
-            <video muted loop playsinline preload="none" data-src="../assets/video/sorting-smart.mp4"></video>
-            <div class="sort-video-body">
-              <p class="sort-video-num">01 · SMART SERIES</p>
-              <h4>로스팅 원두 파손·탄화 선별</h4>
-              <p>SMART 시리즈가 볶은 원두 컨베이어 위로 지나가는 수만 개의 알갱이에서 <strong>탄화된 원두(Burnt)</strong>와 <strong>파손된 알갱이(Incomplete Grains)</strong>를 실시간으로 구분해 공기압으로 정확하게 배출합니다. 정상 원두는 전혀 영향받지 않습니다.</p>
-            </div>
-          </div>
-
-          <div class="sort-video-card">
-            <video muted loop playsinline preload="none" data-src="../assets/video/sorting-h-impurity.mp4"></video>
-            <div class="sort-video-body">
-              <p class="sort-video-num">02 · H SERIES</p>
-              <h4>생두 이물질 제거</h4>
-              <p>H 시리즈가 생두 투입 흐름 속에서 <strong>돌·금속·나무 조각·플라스틱</strong> 등 수확·가공 과정에서 혼입된 이물질을 정밀하게 찾아내어 자동 배출합니다. 대형 로스터리의 필수 공정입니다.</p>
-            </div>
-          </div>
-
-          <div class="sort-video-card">
-            <video muted loop playsinline preload="none" data-src="../assets/video/sorting-h-defect.mp4"></video>
-            <div class="sort-video-body">
-              <p class="sort-video-num">03 · H SERIES</p>
-              <h4>생두 결점두 선별 (흑두·파손)</h4>
-              <p>이물질뿐 아니라 <strong>곰팡이 원두(Moldy)</strong>, 로스팅 시 까맣게 타버리는 <strong>흑두</strong>, 그리고 운송 중 깨진 <strong>파손 원두</strong>까지 — 커피 풍미를 망치는 모든 불량을 컵 퀄리티에 도달하기 전에 걸러냅니다.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ H SERIES (생두 선별) ═══ -->
-    <section class="sort-section alt">
-      <div class="container">
-        <div class="sort-intro">
-          <h2>H 시리즈 <span>Unroasted Coffee Bean Quality Sorter — 생두용 선별기</span></h2>
-          <p>커피 원두 원료는 수확 및 가공 과정에서 이물질·결점·불량품 등 커피 풍미에 영향을 미치는 요소들이 존재합니다. Anysort는 이러한 문제를 해결하기 위해 생두 전용 품질 선별기 <strong>H 시리즈</strong>를 출시했습니다. 전통적인 돌·금속·나무 조각·플라스틱 등의 이물질을 효율적으로 제거할 뿐만 아니라, 결점·병반 및 파손된 알갱이 등의 불량품까지 정밀하게 선별하여 생두의 품질을 근본적으로 향상시킵니다.</p>
-        </div>
-
-        <!-- 제품 소개: 머신 이미지 + 핵심 혜택 4가지 -->
-        <div class="sort-showcase">
-          <div class="sort-showcase-img">
-            <img src="../assets/img/web/anysort-h-highspeed.webp" alt="H 시리즈 생두 선별기"/>
-          </div>
-          <div class="sort-showcase-content">
-            <p class="eyebrow">H-1 · H-2 · H-3 · H-4 · H-5 · H-7 · H-8 · H-10 · H-12</p>
-            <h3>생두에 숨은 결점을 처음부터 걸러냅니다</h3>
-            <p>H 시리즈는 스페셜티 생두 수입상부터 대형 가공 공장까지, 품질 관리의 첫 단계에 투입되는 핵심 장비입니다. 9개 모델이 시간당 0.5톤부터 30톤까지 생산 규모를 완벽히 커버합니다.</p>
-            <ul class="sort-showcase-points">
-              <li><span><strong>이물질 완전 제거</strong> — 돌·금속·나무 조각·플라스틱 등 수확 단계에서 혼입된 이물질을 한 번의 공정으로 제거</span></li>
-              <li><span><strong>7종 결점두 동시 선별</strong> — 곰팡이·산패·미탈각·짙은 밀랍색·껍질 잔존·충공·파손 원두를 AI가 동시에 판별</span></li>
-              <li><span><strong>정확도 ≥99.99%</strong> — 이월률 30:1 이상의 고효율 재선별, 불량 재유입 최소화</span></li>
-              <li><span><strong>규모별 9개 모델</strong> — 0.5 t/h 부티크 수입상부터 30 t/h 대량 가공 공장까지</span></li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- 선별 기술 -->
-        <h3 class="sort-tech-title">Quality Sorting Technology</h3>
-        <p class="sort-tech-subtitle">5가지 핵심 기술로 업계 최고 수준의 선별 성능을 구현합니다</p>
-        <div class="sort-tech-grid">
-          <div class="sort-tech-card">
-
-            <p class="tc-title">AI 대형 품질 선별 모델</p>
-            <p class="tc-desc">다양한 선별 요구에 자동으로 대응하며, 색상·형태·크기·재질의 미세한 차이를 정밀하게 판별합니다. 형태 선별 능력과 이물 선별 능력을 전반적으로 향상시킵니다.</p>
-          </div>
-          <div class="sort-tech-card">
-
-            <p class="tc-title">Hawkeye Camera 3.0</p>
-            <p class="tc-desc">3세대 호크아이 카메라 기술로, 고속으로 이동하는 물체를 초고속·고정밀로 인식합니다. 분당 수천 회의 프레임 분석으로 놓치는 결점이 없습니다.</p>
-          </div>
-          <div class="sort-tech-card">
-
-            <p class="tc-title">PLOV 물리 구조 플랫폼</p>
-            <p class="tc-desc">생두의 물리적 특성을 고려한 유연한 낙하 구조 기술. 선별 과정에서 발생할 수 있는 파손을 원천 차단합니다.</p>
-          </div>
-          <div class="sort-tech-card">
-
-            <p class="tc-title">MPF (다중 픽셀 융합)</p>
-            <p class="tc-desc">Multi Pixel Fusion 기술로 색상 결함·형태 결함·크기 결함 및 이물질 제거를 더욱 정밀하게 수행합니다. 유사 색상의 결점두도 구분합니다.</p>
-          </div>
-          <div class="sort-tech-card">
-
-            <p class="tc-title">자가 청소 · 환경 정화</p>
-            <p class="tc-desc">독립형 환경 정화 기술과 지능형 자가 청소 시스템이 결합되어, 먼지·잔여물이 많은 복잡한 작업 환경에서도 지속적이고 안정적으로 작동합니다.</p>
-          </div>
-        </div>
-
-        <!-- 선별 대상 -->
-        <div class="sort-defects">
-          <p class="sort-defects-title">H 시리즈가 선별해내는 생두 결점 7종</p>
-          <p class="sort-defects-desc">카페 브루잉에 도달하기 전, 풍미를 해치는 모든 결점 원두를 자동으로 분리합니다. AI가 각 원두를 300fps 이상으로 스캔해 미세한 색상·형태 차이를 감지합니다.</p>
-          <div class="sort-defects-grid">
-            <div class="sort-defect"><span class="df-ko">정상 원두</span><span class="df-en">Good Bean</span></div>
-            <div class="sort-defect"><span class="df-ko">곰팡이</span><span class="df-en">Moldy</span></div>
-            <div class="sort-defect"><span class="df-ko">미탈각</span><span class="df-en">Unhulled</span></div>
-            <div class="sort-defect"><span class="df-ko">산패된 원두</span><span class="df-en">Sour Bean</span></div>
-            <div class="sort-defect"><span class="df-ko">짙은 밀랍색</span><span class="df-en">Dark Waxy Yellow</span></div>
-            <div class="sort-defect"><span class="df-ko">껍질 잔존</span><span class="df-en">With Skin</span></div>
-            <div class="sort-defect"><span class="df-ko">충공</span><span class="df-en">Wormhole</span></div>
-          </div>
-        </div>
-
-        <!-- 스펙 테이블 -->
-        <h4 class="sort-specs-title">H 시리즈 전체 모델 사양 (9종)</h4>
-        <div class="sort-specs-wrap">
-          <table class="sort-specs">
-            <thead>
-              <tr>
-                <th>모델</th>
-                <th>처리량 (t/h)</th>
-                <th>정확도</th>
-                <th>이월률</th>
-                <th>전력 (kW)</th>
-                <th>전원</th>
-                <th>크기 (L×W×H mm)</th>
-                <th>무게 (kg)</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><td class="model-cell">H-1</td><td>0.5 – 2</td><td>≥99.99%</td><td>&gt;30:1</td><td>1.0</td><td>220V/50Hz</td><td>1,589 × 1,816 × 2,177</td><td>792</td></tr>
-              <tr><td class="model-cell">H-2</td><td>0.5 – 3</td><td>≥99.99%</td><td>&gt;30:1</td><td>1.6</td><td>220V/50Hz</td><td>1,589 × 1,816 × 2,177</td><td>885</td></tr>
-              <tr><td class="model-cell">H-3</td><td>1.0 – 6</td><td>≥99.99%</td><td>&gt;30:1</td><td>2.1</td><td>220V/50Hz</td><td>2,269 × 1,816 × 2,177</td><td>1,180</td></tr>
-              <tr><td class="model-cell">H-4</td><td>1.0 – 6</td><td>≥99.99%</td><td>&gt;30:1</td><td>2.7</td><td>220V/50Hz</td><td>2,269 × 1,816 × 2,177</td><td>1,270</td></tr>
-              <tr><td class="model-cell">H-5</td><td>5.0 – 15</td><td>≥99.99%</td><td>&gt;30:1</td><td>3.2</td><td>220V/50Hz</td><td>2,609 × 1,816 × 2,177</td><td>1,470</td></tr>
-              <tr><td class="model-cell">H-7</td><td>5.5 – 20</td><td>≥99.99%</td><td>&gt;30:1</td><td>4.6</td><td>220V/50Hz</td><td>3,289 × 1,816 × 2,177</td><td>1,850</td></tr>
-              <tr><td class="model-cell">H-8</td><td>5.5 – 20</td><td>≥99.99%</td><td>&gt;30:1</td><td>5.2</td><td>220V/50Hz</td><td>3,629 × 1,816 × 2,177</td><td>2,050</td></tr>
-              <tr><td class="model-cell">H-10</td><td>7 – 28</td><td>≥99.99%</td><td>&gt;30:1</td><td>6.4</td><td>220V/50Hz</td><td>4,309 × 1,816 × 2,177</td><td>2,410</td></tr>
-              <tr><td class="model-cell">H-12</td><td>7 – 30</td><td>≥99.99%</td><td>&gt;30:1</td><td>7.6</td><td>220V/50Hz</td><td>4,989 × 1,816 × 2,177</td><td>2,800</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ SMART SERIES (로스팅 원두 선별) ═══ -->
-    <section class="sort-section">
-      <div class="container">
-        <div class="sort-intro">
-          <h2>SMART 시리즈 <span>Roasted Coffee Bean Quality Sorter — 로스팅 원두용 선별기</span></h2>
-          <p>널리 알려진 바와 같이 커피의 풍미는 로스팅 정도와 밀접한 관련이 있으며, 로스팅 강도에 따라 원두의 색상이 다양하게 나타납니다. 커피 로스팅 원두의 정밀 선별 수요에 대응하기 위해 Anysort가 개발한 <strong>SMART 시리즈</strong>는 볶은 원두의 미세한 색상 차이를 기준으로 정밀하게 등급을 나누고 선별합니다. 이를 통해 컵마다 동일한 풍미 일관성을 보장하며, 현재 전 세계의 고급 커피 브랜드와 '매장+로스팅 공장(store in front, factory in back)' 형태의 스페셜티 커피 매장에서 사용되고 있습니다.</p>
-        </div>
-
-        <!-- 제품 소개 (reverse 레이아웃) -->
-        <div class="sort-showcase reverse">
-          <div class="sort-showcase-content">
-            <p class="eyebrow">SMART 1 · SMART 2 · SMART 3</p>
-            <h3>부티크 로스터리의 품질 관리자</h3>
-            <p>SMART 시리즈는 경량 소형 설계로 작은 매장에도 배치 가능하면서, 시간당 0.2 ~ 0.6톤의 생산량을 실현합니다. 로스터 옆에 놓고 바로 선별 라인을 구성할 수 있습니다.</p>
-            <ul class="sort-showcase-points">
-              <li><span><strong>색상 차이 정밀 판별</strong> — 로스팅 강도에 따른 미세한 색상 차이까지 구분하여 컵 퀄리티 편차를 제거</span></li>
-              <li><span><strong>파손 Zero 낙하</strong> — PLOV 유연 낙하 구조로 깨지기 쉬운 로스팅 원두를 완벽히 보호</span></li>
-              <li><span><strong>컴팩트 설계</strong> — SMART 1 기준 530×880×1,210mm, 172kg으로 소규모 카페·로스터리에 적합</span></li>
-              <li><span><strong>글로벌 레퍼런스</strong> — 전 세계 고급 커피 브랜드 및 부티크 로스터리에서 사용 중</span></li>
-            </ul>
-          </div>
-          <div class="sort-showcase-img">
-            <img src="../assets/img/sorting-smart-machine.jpg" alt="SMART 시리즈 로스팅 원두 선별기"/>
-          </div>
-        </div>
-
-        <!-- SMART 기술 -->
-        <h3 class="sort-tech-title">Quality Sorting Technology</h3>
-        <p class="sort-tech-subtitle">경량 소형 설계에도 높은 생산량을 실현하는 4가지 핵심 기술</p>
-        <div class="sort-tech-grid">
-          <div class="sort-tech-card">
-
-            <p class="tc-title">PLOV 낙하 구조</p>
-            <p class="tc-desc">로스팅 원두의 부서지기 쉬운 특성을 고려해, 유연한 낙하 구조로 설계되어 선별 과정에서 파손이 전혀 발생하지 않습니다. 볶은 원두의 섬세한 상태를 그대로 유지합니다.</p>
-          </div>
-          <div class="sort-tech-card">
-
-            <p class="tc-title">Hawkeye Camera 3.0</p>
-            <p class="tc-desc">고속으로 이동하는 원두를 정확하게 인식하는 3세대 호크아이 카메라. 로스팅에 따른 미묘한 색상 변화까지 포착합니다.</p>
-          </div>
-          <div class="sort-tech-card">
-
-            <p class="tc-title">AI 대형 품질 선별 모델</p>
-            <p class="tc-desc">AI 기반 대형 품질 선별 모델을 적용해, 색상·형태·크기·재질의 미세한 차이를 정밀하게 판별합니다. 같은 로스팅 프로필 안에서도 편차를 걸러냅니다.</p>
-          </div>
-          <div class="sort-tech-card">
-
-            <p class="tc-title">MPF (다중 픽셀 융합)</p>
-            <p class="tc-desc">Multi Pixel Fusion 기술로 색상 결함·형태 결함·크기 결함 및 이물질 제거를 더욱 정밀하게 수행합니다.</p>
-          </div>
-        </div>
-
-        <!-- 선별 대상 -->
-        <div class="sort-defects">
-          <p class="sort-defects-title">SMART 시리즈가 선별해내는 로스팅 원두 결점 6종</p>
-          <p class="sort-defects-desc">정상 원두만 컵에 도달하도록 — 로스팅 단계에서 발생하는 모든 품질 편차를 자동 분류합니다.</p>
-          <div class="sort-defects-grid">
-            <div class="sort-defect"><span class="df-ko">정상 원두</span><span class="df-en">Good Bean</span></div>
-            <div class="sort-defect"><span class="df-ko">과도한 로스팅</span><span class="df-en">Burnt</span></div>
-            <div class="sort-defect"><span class="df-ko">연한색</span><span class="df-en">Light Color</span></div>
-            <div class="sort-defect"><span class="df-ko">충공</span><span class="df-en">Wormhole</span></div>
-            <div class="sort-defect"><span class="df-ko">파손된 원두</span><span class="df-en">Incomplete Grains</span></div>
-            <div class="sort-defect"><span class="df-ko">껍질</span><span class="df-en">Husk</span></div>
-          </div>
-        </div>
-
-        <!-- 스펙 -->
-        <h4 class="sort-specs-title">SMART 시리즈 전체 모델 사양 (3종)</h4>
-        <div class="sort-specs-wrap">
-          <table class="sort-specs">
-            <thead>
-              <tr>
-                <th>모델</th>
-                <th>처리량 (t/h)</th>
-                <th>정확도</th>
-                <th>이월률</th>
-                <th>전력 (kW)</th>
-                <th>전원</th>
-                <th>크기 (L×W×H mm)</th>
-                <th>무게 (kg)</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><td class="model-cell">SMART 1</td><td>0.2</td><td>≥99.99%</td><td>&gt;1:1</td><td>0.7</td><td>220V/50Hz</td><td>530 × 880 × 1,210</td><td>172</td></tr>
-              <tr><td class="model-cell">SMART 2</td><td>0.4</td><td>≥99.99%</td><td>&gt;1:1</td><td>0.9</td><td>220V/50Hz</td><td>720 × 880 × 1,210</td><td>240</td></tr>
-              <tr><td class="model-cell">SMART 3</td><td>0.6</td><td>≥99.99%</td><td>&gt;1:1</td><td>1.1</td><td>220V/50Hz</td><td>930 × 880 × 1,210</td><td>300</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ 전체 Anysort 라인업 ═══ -->
-    <section class="sort-section alt">
-      <div class="container">
-        <div class="sort-intro">
-          <h2>Anysort 전체 라인업 <span>Complete Anysort Product Range — 커피 외 전 품목 대응</span></h2>
-          <p>Anysort는 커피 원두 외에도 쌀·곡물·차·견과류·한방재료·광물·소금 등 다양한 산업 영역의 품질 선별기를 설계·생산합니다. 국내 공식 파트너인 PNS 팔롬비니를 통해 아래 전 모델의 도입·컨설팅·설치가 가능합니다.</p>
-        </div>
-
-        <!-- ── AI Channel Type (곡물·쌀·차) ── -->
-        <div class="lineup-group">
-          <div class="lineup-group-header">
-            <h3 class="lineup-group-title">AI Channel Type 선별기</h3>
-            <p class="lineup-group-desc">곡물·쌀·차·광물용 채널형 AI 색채 선별기</p>
-          </div>
-          <div class="lineup-grid">
-            <a class="lineup-card" href="pro-series.html">
-              <div class="lineup-card-img"><img src="../assets/img/web/anysort-pro-rice.webp" alt="PRO Series Rice" loading="lazy"/></div>
-              <div class="lineup-card-body">
-                <p class="lineup-tag">쌀 · Rice</p>
-                <h4 class="lineup-name">PRO Series</h4>
-                <p class="lineup-sub">Rice Cloud Quality Sorter</p>
-                <p class="lineup-desc">쌀 전 공정에 특화된 혁신 품질 선별 제품. 쌀 가공 효율과 완제품 품질을 한 단계 끌어올립니다.</p>
-              </div>
-            </a>
-
-            <a class="lineup-card" href="plus-series.html">
-              <div class="lineup-card-img"><img src="../assets/img/web/anysort-plus-rice.webp" alt="PLUS Series Rice" loading="lazy"/></div>
-              <div class="lineup-card-body">
-                <p class="lineup-tag">쌀 · Rice</p>
-                <h4 class="lineup-name">PLUS Series</h4>
-                <p class="lineup-sub">Rice Cloud Quality Sorter</p>
-                <p class="lineup-desc">쌀 품질 선별의 재진화. 기존 PRO 시리즈를 기반으로 성능·정확도를 더욱 향상시킨 업그레이드 모델.</p>
-              </div>
-            </a>
-
-            <a class="lineup-card" href="h-highspeed.html">
-              <div class="lineup-card-img"><img src="../assets/img/web/anysort-h-highspeed.webp" alt="H Series High-speed" loading="lazy"/></div>
-              <div class="lineup-card-body">
-                <p class="lineup-tag">곡물 · Grains</p>
-                <h4 class="lineup-name">H Series High-speed</h4>
-                <p class="lineup-sub">AI Channel Type Sorter</p>
-                <p class="lineup-desc">고속 처리가 필요한 곡물 가공 공장용 대용량 AI 채널형 선별기. 일반 곡물·생두·잡곡 대응.</p>
-              </div>
-            </a>
-
-            <a class="lineup-card" href="sh-plus.html">
-              <div class="lineup-card-img"><img src="../assets/img/web/anysort-sh-plus-grain.webp" alt="SH PLUS" loading="lazy"/></div>
-              <div class="lineup-card-body">
-                <p class="lineup-tag">잡곡 · Multi-grain</p>
-                <h4 class="lineup-name">SH PLUS Series</h4>
-                <p class="lineup-sub">AI Multifunction Grains Sorter</p>
-                <p class="lineup-desc">한 대로 다양한 곡물 선별 — 더 깊은 인식, 완전한 이물질 제거 시스템을 갖춘 다기능 모델.</p>
-              </div>
-            </a>
-
-            <a class="lineup-card" href="df-tea.html">
-              <div class="lineup-card-img"><img src="../assets/img/web/anysort-df-tea.webp" alt="DF Series Tea" loading="lazy"/></div>
-              <div class="lineup-card-body">
-                <p class="lineup-tag">차 · Tea</p>
-                <h4 class="lineup-name">DF Series</h4>
-                <p class="lineup-sub">Tea Cloud Quality Sorter</p>
-                <p class="lineup-desc">녹차·홍차·보이차 등 차 가공 전용 클라우드 품질 선별기. 전 시리즈 성능 업데이트 적용.</p>
-              </div>
-            </a>
-
-            <a class="lineup-card" href="df-r-infrared.html">
-              <div class="lineup-card-img"><img src="../assets/img/web/anysort-df-r-infrared.webp" alt="DF-R Infrared" loading="lazy"/></div>
-              <div class="lineup-card-body">
-                <p class="lineup-tag">차·이물질 · Tea/Foreign</p>
-                <h4 class="lineup-name">DF-R Series</h4>
-                <p class="lineup-sub">Infrared Quality Sorter</p>
-                <p class="lineup-desc">적외선 기반 이물질 제거 특화 모델. 가시광에서 보이지 않는 결함까지 적외선으로 정밀 검출.</p>
-              </div>
-            </a>
-
-            <a class="lineup-card" href="ss-minerals.html">
-              <div class="lineup-card-img"><img src="../assets/img/web/anysort-ss-mineral.webp" alt="SS Minerals" loading="lazy"/></div>
-              <div class="lineup-card-body">
-                <p class="lineup-tag">광물 · Minerals</p>
-                <h4 class="lineup-name">SS Series</h4>
-                <p class="lineup-sub">Minerals Quality Sorter</p>
-                <p class="lineup-desc">자유 조합 가능한 광물 품질 선별기. 한 대 내에서 한 번의 패스로 완전 청소가 가능합니다.</p>
-              </div>
-            </a>
-          </div>
-        </div>
-
-        <!-- ── AI Belt Type (견과·한방·광물) ── -->
-        <div class="lineup-group">
-          <div class="lineup-group-header">
-            <h3 class="lineup-group-title">AI Belt Type 선별기</h3>
-            <p class="lineup-group-desc">견과·한방재료·대형 곡물·광물·소금용 벨트형 AI 선별기</p>
-          </div>
-          <div class="lineup-grid">
-            <a class="lineup-card" href="tk-peanut.html">
-              <div class="lineup-card-img"><img src="../assets/img/web/anysort-tk-peanut.webp" alt="TK Peanut" loading="lazy"/></div>
-              <div class="lineup-card-body">
-                <p class="lineup-tag">땅콩 · Peanut</p>
-                <h4 class="lineup-name">TK Series</h4>
-                <p class="lineup-sub">Peanut Cloud Sorter</p>
-                <p class="lineup-desc">발아 땅콩·이물질·곰팡이 알갱이를 한 번에 제거. 등급 분류·무손상·고생산량의 클라우드 선별.</p>
-              </div>
-            </a>
-
-            <a class="lineup-card" href="tk-l.html">
-              <div class="lineup-card-img"><img src="../assets/img/web/anysort-tk-l.webp" alt="TK-L Series" loading="lazy"/></div>
-              <div class="lineup-card-body">
-                <p class="lineup-tag">견과 · Seeds/Nuts</p>
-                <h4 class="lineup-name">TK-L Series</h4>
-                <p class="lineup-sub">Cloud Quality Sorter</p>
-                <p class="lineup-desc">맞춤형·경량화 설계. 초기 투자 비용을 낮추고 유연하게 생산 라인을 구성할 수 있는 스마트 옵션.</p>
-              </div>
-            </a>
-
-            <a class="lineup-card" href="tk-pro.html">
-              <div class="lineup-card-img"><img src="../assets/img/web/anysort-tk-pro.webp" alt="TK PRO" loading="lazy"/></div>
-              <div class="lineup-card-body">
-                <p class="lineup-tag">견과·식품 · Food-grade</p>
-                <h4 class="lineup-name">TK PRO Series</h4>
-                <p class="lineup-sub">Food-grade Cloud Sorter</p>
-                <p class="lineup-desc">스테인리스 스틸 오픈 디자인으로 식품 위생 기준 최상위 레벨 확보. HACCP 대응 가능.</p>
-              </div>
-            </a>
-
-            <a class="lineup-card" href="tkd-tcm.html">
-              <div class="lineup-card-img"><img src="../assets/img/web/anysort-tkd-tcm.webp" alt="TKD TCM" loading="lazy"/></div>
-              <div class="lineup-card-body">
-                <p class="lineup-tag">한방재료 · Herbs/TCM</p>
-                <h4 class="lineup-name">TKD Series</h4>
-                <p class="lineup-sub">TCM Materials Sorter</p>
-                <p class="lineup-desc">한약재·전통 한방재료 전용 품질 선별기. 전반적 장비 업그레이드로 선별 정밀도 향상.</p>
-              </div>
-            </a>
-
-            <a class="lineup-card" href="mk-grains.html">
-              <div class="lineup-card-img"><img src="../assets/img/web/anysort-mk-grain.webp" alt="MK Grains" loading="lazy"/></div>
-              <div class="lineup-card-body">
-                <p class="lineup-tag">곡물 · Grains</p>
-                <h4 class="lineup-name">MK Series</h4>
-                <p class="lineup-sub">Grains Quality Sorter</p>
-                <p class="lineup-desc">잘 부서지는 곡물, 기름기 많은 곡물, 수분 함량 높은 곡물 등 까다로운 소재를 손쉽게 처리.</p>
-              </div>
-            </a>
-
-            <a class="lineup-card" href="ky-salt.html">
-              <div class="lineup-card-img"><img src="../assets/img/web/anysort-ky-salt.webp" alt="KY Salt" loading="lazy"/></div>
-              <div class="lineup-card-body">
-                <p class="lineup-tag">소금 · Salt</p>
-                <h4 class="lineup-name">KY Series</h4>
-                <p class="lineup-sub">Mineral Salt Sorter</p>
-                <p class="lineup-desc">건조 소금·습윤 소금 모두 대응. 대용량·고성능으로 염전·정제 소금 공장에서 사용.</p>
-              </div>
-            </a>
-
-            <a class="lineup-card" href="lk-minerals.html">
-              <div class="lineup-card-img"><img src="../assets/img/web/anysort-lk-mineral.webp" alt="LK Minerals" loading="lazy"/></div>
-              <div class="lineup-card-body">
-                <p class="lineup-tag">광물 · Minerals</p>
-                <h4 class="lineup-name">LK Series</h4>
-                <p class="lineup-sub">Minerals Quality Sorter</p>
-                <p class="lineup-desc">크기별 선별이 가능한 협업 제거형 시스템. 다른 크기의 광물을 동시에 분류할 수 있습니다.</p>
-              </div>
-            </a>
-
-            <a class="lineup-card" href="ssy7t.html">
-              <div class="lineup-card-img"><img src="../assets/img/web/anysort-df-tea.webp" alt="SSY7T Salt" loading="lazy"/></div>
-              <div class="lineup-card-body">
-                <p class="lineup-tag">정제염 · Refined Salt</p>
-                <h4 class="lineup-name">SSY7T</h4>
-                <p class="lineup-sub">Refined Salt Sorter</p>
-                <p class="lineup-desc">정제염 전용 고품질·고효율 선별기. 한 번의 패스만으로 완전 청소가 가능한 압축 설계.</p>
-              </div>
-            </a>
-          </div>
-        </div>
-
-        <!-- ── AI 기반 확장 기술 ── -->
-        <div class="lineup-group">
-          <div class="lineup-group-header">
-            <h3 class="lineup-group-title">AI 확장 기술</h3>
-            <p class="lineup-group-desc">엑스레이 기반 심층 검출 + 클라우드 기반 원격 관리 플랫폼</p>
-          </div>
-          <div class="lineup-grid">
-            <a class="lineup-card" href="ai-xray.html">
-              <div class="lineup-card-img"><img src="../assets/img/web/anysort-xray.webp" alt="AI X-ray" loading="lazy"/></div>
-              <div class="lineup-card-body">
-                <p class="lineup-tag">AI X-ray · 심층 검출</p>
-                <h4 class="lineup-name">AI X-ray Cloud Sorting</h4>
-                <p class="lineup-sub">Multi-dimensional Detection</p>
-                <p class="lineup-desc">AI 품질 선별의 방대한 데이터 모델을 기반으로 엑스레이 기술과 결합. 표면 색상으로는 판별 불가능한 내부 결함·이물질까지 다차원 검출.</p>
-              </div>
-            </a>
-
-            <a class="lineup-card" href="cloud-control.html">
-              <div class="lineup-card-img"><img src="../assets/img/anysort/cloud-control.jpg" alt="Cloud Control" loading="lazy"/></div>
-              <div class="lineup-card-body">
-                <p class="lineup-tag">플랫폼 · Software</p>
-                <h4 class="lineup-name">Jiexun Cloud Control</h4>
-                <p class="lineup-sub">Data-driven Management</p>
-                <p class="lineup-desc">정확한 데이터 소스 기반의 디지털 관리 플랫폼. 선별기 가동 현황·생산성·품질 지표를 실시간 모니터링하고 원격으로 운영 결정을 내립니다.</p>
-              </div>
-            </a>
-          </div>
-        </div>
-
-        <!-- ── 문의 유도 박스 ── -->
-        <div class="lineup-inquiry-box">
-
-          <div class="lineup-inquiry-text">
-            <h4>관심 있는 모델이 있으신가요?</h4>
-            <p>위 모든 모델의 상세 스펙·가격·납기·설치 조건은 PNS 팔롬비니가 Anysort 본사와 직접 조율해 드립니다. 카탈로그 공유·국내 도입 상담은 아래로 문의하세요.</p>
-          </div>
-          <a class="btn btn-primary" href="../contact.html">상담 문의하기 →</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ CTA ═══ -->
-    <section class="sort-cta">
-      <div class="container">
-        <h3>귀사의 생산 규모에 맞는 선별기를 찾아드립니다</h3>
-        <p>처리량·설치 공간·예산을 알려주시면 SMART 또는 H 시리즈 중 최적의 모델을 제안하고 정확한 견적과 설치·교육 일정을 안내드립니다. 스페셜티 로스터리부터 대량 가공 공장까지.</p>
-        <div class="sort-cta-btns">
-          <a class="btn btn-primary" href="../contact.html">선별기 문의하기 →</a>
-          <a class="btn btn-ghost" href="mailto:skdngus77@naver.com" style="color:#fff;border-color:rgba(255,255,255,.3);">이메일 보내기</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-sitemap">
-        <div class="footer-col">
-          <h4>브랜드</h4>
-          <a href="../index.html#about">회사 소개</a>
-          <a href="../index.html#tech">기술력</a>
-          <a href="../index.html#heritage">헤리티지</a>
-          <a href="../index.html#faq">FAQ</a>
-        </div>
-        <div class="footer-col">
-          <h4>제품</h4>
-          <a href="../products/">팔롬비니 상품 라인업</a>
-          <a href="../lineup.html">협력사 상품 라인업</a>
-          <a href="../products/volcano-ruby.html">볼케이노 루비</a>
-          <a href="../machines/">패키징 머신 라인업</a>
-          <a href="./">선별기 머신 라인업</a>
-          <a href="../roasting-machines/">로스팅 머신 라인업</a>
-        </div>
-        <div class="footer-col">
-          <h4>B2B</h4>
-          <a href="../b2b-lineup.html">B2B 상품 라인업</a>
-          <a href="../custom-edition.html">드립백 제조·주문제작 OEM</a>
-          <a href="../guide/">드립백 제작 가이드</a>
-          <a href="../b2b.html">드립백 생산 현장</a>
-          <a href="../b2b-bean.html">생두·원두 대량 주문</a>
-          <a href="../film-custom.html">봉투 필름지 맞춤 주문</a>
-        </div>
-        <div class="footer-col">
-          <h4>고객지원</h4>
-          <a href="../contact.html">문의하기</a>
-          <a href="../privacy.html">개인정보처리방침</a>
-          <a href="../partners.html">고객·협력사</a>
-          <a href="https://smartstore.naver.com/palombini" target="_blank" rel="noopener">네이버 스마트스토어</a>
-          <a href="https://www.instagram.com/palombini_eunhaeng" target="_blank" rel="noopener">Instagram</a>
-        </div>
-      </div>
-      <div class="footer-biz">
-        <p><strong>상호명</strong> 팔롬비니 &nbsp;·&nbsp; <strong>대표자명</strong> 성기용 &nbsp;·&nbsp; <strong>사업장 주소</strong> 대전 중구 중앙로164번길 21-6 &nbsp;·&nbsp; <strong>대표 전화</strong> 010-2604-5567</p>
-        <p><strong>사업자 등록번호</strong> 785-15-02383 &nbsp;·&nbsp; <strong>개인정보보호책임자</strong> 남우현 &nbsp;·&nbsp; <strong>이메일</strong> skdngus77@naver.com</p>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; <span id="year"></span> PNS 팔롬비니. All rights reserved.</p>
-        <p class="footer-sub">AI 색채 선별기 · Anysort Cloud Quality Sorter · 생두·로스팅 원두 선별 솔루션</p>
-      </div>
-    </div>
-  </footer>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-    var header = document.querySelector('.site-header');
-    window.addEventListener('scroll', function() { header.classList.toggle('scrolled', window.scrollY > 20); }, {passive:true});
-  </script>
-  <script src="../assets/js/main.js"></script>
-
-  <!-- JSON-LD: BreadcrumbList -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.pnscoffee.com/" },
-      { "@type": "ListItem", "position": 2, "name": "자동화 장비", "item": "https://www.pnscoffee.com/machines/" },
-      { "@type": "ListItem", "position": 3, "name": "선별기 머신 라인업", "item": "https://www.pnscoffee.com/sorting-machines/" }
-    ]
-  }
-  </script>
-
-  <button class="scroll-top" id="scrollTopBtn" aria-label="맨 위로 이동" title="맨 위로">
-    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
-         fill="none" stroke="currentColor" stroke-width="2.5"
-         stroke-linecap="round" stroke-linejoin="round">
-      <polyline points="18 15 12 9 6 15"/>
-    </svg>
-  </button>
-
-  <!-- Google Translate -->
-  <script>
-  function googleTranslateElementInit() {
-    new google.translate.TranslateElement({
-      pageLanguage: 'ko',
-      includedLanguages: 'en,zh-CN,zh-TW,ja,vi',
-      autoDisplay: false
-    }, 'google_translate_element');
-  }
-  </script>
+    </footer>
+<script src="../assets/js/main.js"></script>
+<script>
+(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('[data-play]').forEach(v=>v.controls=true);return}
+const o=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting?x.target.play().catch(()=>{}):x.target.pause()),{rootMargin:'100px'});document.querySelectorAll('[data-play]').forEach(v=>o.observe(v))})();
+</script>
+<script>
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+      pageLanguage: 'ko',
+      includedLanguages: 'en,zh-CN,zh-TW,ja,vi',
+      autoDisplay: false
+    }, 'google_translate_element');
+  }
+  </script>
   <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-
-  <!-- 히어로 슬라이드쇼 -->
-  <script>
-  (function(){
-    var slides = document.querySelectorAll('.sort-hero-slideshow .sh-slide');
-    var caption = document.querySelector('.sort-hero-slideshow .sh-caption');
-    var dotsWrap = document.querySelector('.sort-hero-slideshow .sh-dots');
-    if (slides.length < 2) return;
-
-    // Build dots
-    if (dotsWrap) {
-      for (var i = 0; i < slides.length; i++) {
-        var d = document.createElement('span');
-        d.className = 'sh-dot' + (i === 0 ? ' active' : '');
-        dotsWrap.appendChild(d);
-      }
-    }
-    var dots = dotsWrap ? dotsWrap.querySelectorAll('.sh-dot') : [];
-
-    var idx = 0;
-    setInterval(function(){
-      slides[idx].classList.remove('active');
-      if (dots[idx]) dots[idx].classList.remove('active');
-      idx = (idx + 1) % slides.length;
-      slides[idx].classList.add('active');
-      if (dots[idx]) dots[idx].classList.add('active');
-      if (caption) caption.textContent = slides[idx].getAttribute('data-name') || '';
-    }, 3500);
-  })();
-  </script>
-
-  <!-- 비디오 lazy load/unload -->
-  <script>
-  (function(){
-    var videos = document.querySelectorAll('.sort-video-card video[data-src]');
-    if (!videos.length) return;
-    var io = new IntersectionObserver(function(entries) {
-      entries.forEach(function(e) {
-        var v = e.target;
-        if (e.isIntersecting) {
-          if (!v.getAttribute('src') && v.dataset.src) { v.src = v.dataset.src; }
-          v.play().catch(function(){});
-        } else {
-          v.pause();
-          if (v.getAttribute('src')) { v.removeAttribute('src'); v.load(); }
-        }
-      });
-    }, { threshold: 0.15 });
-    videos.forEach(function(v) { io.observe(v); });
-  })();
-  </script>
 </body>
 </html>
