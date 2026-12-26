@@ -24,11 +24,120 @@
   <meta property="og:image" content="https://www.pnscoffee.com/assets/img/pns-logo-upscaled.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css"/>
   <link rel="stylesheet" href="assets/css/style.css">
-</head>
+  <style>
+  .hm{--accent-d:#A4622B;--chest:#4B2C1C;--ink:#2B1D14;--soft:#6B5E55;--rule:#E3DAD0;--pale:#F4EEE6;
+    font-family:"IBM Plex Sans KR","Noto Sans KR",sans-serif;color:var(--ink);background:#fff;letter-spacing:-.01em;word-break:keep-all;line-height:1.7}
+  body{background:#fff}
+  .nav .nav-dropdown-icon{display:none}
+  .site-header .container,.hero-inner,.partner-strip .container{width:min(1200px,calc(100% - 48px))}
+  .hm .w{width:min(1200px,calc(100% - 48px));margin-inline:auto}
+  .hm h1,.hm h2,.hm h3,.hm p{margin:0}
+  .hm h1,.hm h2,.hm h3{font-weight:700;letter-spacing:-.035em;line-height:1.22}
+  .hm h2{font-size:clamp(28px,3.6vw,46px)}
+  .hm h3{font-size:clamp(20px,1.9vw,25px)}
+  .hm a:focus-visible,.hm summary:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+  .hm section:not(.hero):not(.partner-strip) :is(img,video){display:block;max-width:100%}
+  .hm .hero h1{font-weight:700;line-height:1.16;margin:0 0 40px}
+  .hm .hero .eyebrow{margin-bottom:18px}
+  .hero-title,.partner-strip-label-main{font-family:inherit!important}
+  .hm-btn{display:inline-block;padding:15px 26px;font-weight:600;font-size:16px;border-radius:999px;background:var(--accent-d);color:#fff}
+  .hm-btn:hover{background:#8A5022}
+  .hm-link{font-weight:600;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+  .hm-link:hover{text-decoration-thickness:2px}
 
+  .hm-facts{border-bottom:1px solid var(--rule)}
+  .hm-facts ul{list-style:none;margin:0;padding:24px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px 32px}
+  .hm-facts b{display:block;font-size:19px;letter-spacing:-.03em}
+  .hm-facts li{color:var(--soft);font-size:15px}
+  .hm-facts b{color:var(--ink)}
+
+  .hm-work{padding:clamp(72px,9vw,128px) 0}
+  .hm-work>.w>p{color:var(--soft);font-size:18px;margin-top:14px;max-width:36em}
+  .hm-grid{display:grid;grid-template-columns:7fr 5fr;gap:56px 40px;margin-top:52px}
+  .hm-grid h3{margin:20px 0 8px}
+  .hm-grid p{color:var(--soft);margin-bottom:10px}
+  .hm-oem{grid-row:span 2;display:flex;flex-direction:column}
+  .hm-oem .pic{flex:1;min-height:420px;background:var(--chest);display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .hm-oem .pic img{width:42%;filter:drop-shadow(0 14px 18px rgba(0,25,15,.4))}
+  .hm-oem .pic img:first-child{transform:rotate(-5deg) translateX(7%)}
+  .hm-oem .pic img:last-child{transform:rotate(4deg) translateY(5%)}
+  .hm-grid .ph{width:100%;aspect-ratio:16/9;object-fit:cover}
+
+  .hm-mach{background:var(--pale);padding:clamp(64px,8vw,112px) 0}
+  .hm-mach .top{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap}
+  .hm-mach .top p{color:var(--soft);max-width:30em}
+  .hm-mlist{display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px;margin-top:40px}
+  .hm-mlist a{display:block}
+  .hm-mlist .m{height:clamp(240px,30vw,400px);background:#fff;overflow:hidden}
+  .hm-mlist .m>*{width:100%;height:100%;object-fit:cover}
+  .hm-mlist .m .fit{object-fit:contain;padding:18px}
+  .hm-mlist h3{margin:16px 0 4px;font-size:21px}
+  .hm-mlist a:hover h3{text-decoration:underline;text-underline-offset:5px}
+  .hm-mlist p{color:var(--soft);font-size:15px}
+
+  .hm-pal{display:grid;grid-template-columns:1fr 1fr;background:var(--chest);color:#fff}
+  .hm-pal>img{width:100%;height:100%;max-height:760px;object-fit:cover;object-position:50% 60%}
+  .hm-pal .tx{padding:clamp(48px,7vw,112px) clamp(24px,6vw,96px);align-self:center;max-width:680px}
+  .hm-pal p{margin-top:20px;color:#E4DCD9;font-size:17px}
+  .hm-pal .hm-link{display:inline-block;margin-top:28px}
+
+  .hm-clean{padding:clamp(72px,9vw,128px) 0}
+  .hm-clean .w{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,6vw,88px);align-items:center}
+  .hm-clean svg{width:100%;max-width:440px;height:auto}
+  .hm-clean p{margin-top:18px;font-size:17px;max-width:38em}
+  .hm-clean .src{font-size:14px;color:var(--soft);border-top:1px solid var(--rule);padding-top:16px;margin-top:28px}
+
+  .hm-prod .w{border-top:1px solid var(--rule);padding:clamp(64px,8vw,112px) 0}
+  .hm-prod .top{display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap}
+  .hm-plist{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
+  .hm-plist img{width:100%;aspect-ratio:4/5;object-fit:cover}
+  .hm-plist h3{margin:16px 0 4px;font-size:21px}
+  .hm-plist p{color:var(--soft);font-size:15px}
+  .hm-plist a:hover h3{text-decoration:underline;text-underline-offset:5px}
+
+  .hm-faq{background:var(--pale);padding:clamp(64px,8vw,112px) 0}
+  .hm-faq .w{display:grid;grid-template-columns:4fr 8fr;gap:40px}
+  .hm-faq details{border-top:1px solid #D9CDBF}
+  .hm-faq details:last-child{border-bottom:1px solid #D9CDBF}
+  .hm-faq summary{cursor:pointer;padding:20px 0;font-weight:600;font-size:18px}
+  .hm-faq details div{padding:0 0 24px;max-width:44em;color:var(--soft)}
+
+  .hm-map{padding:clamp(64px,8vw,112px) 0}
+  .hm-map .w{display:grid;grid-template-columns:4fr 8fr;gap:40px}
+  .hm-map p{margin:20px 0 24px;color:var(--soft)}
+  .hm-map strong{color:var(--ink)}
+  .hm-map .b{display:flex;gap:10px;flex-wrap:wrap}
+  .hm-map iframe{display:block;width:100%;height:420px;border:0;background:var(--pale)}
+
+  .hm-ct{background:var(--chest);color:#fff;padding:clamp(64px,8vw,112px) 0}
+  .hm-ct .g{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:40px}
+  .hm-ct .g>div{border-top:1px solid rgba(255,255,255,.45);padding-top:18px}
+  .hm-ct .tel{display:block;font-size:clamp(24px,2.3vw,31px);font-weight:700;letter-spacing:-.03em;margin:8px 0 4px}
+  .hm-ct .hm-btn{margin-top:40px}
+
+  @media(max-width:860px){
+    .partner-strip-marquee-wrap{width:100%;min-width:0;flex:none}
+    .hm-grid,.hm-pal,.hm-clean .w,.hm-plist,.hm-faq .w,.hm-map .w,.hm-ct .g{grid-template-columns:minmax(0,1fr)}
+    .mobile-sticky-cta{display:grid!important;grid-template-columns:1fr 1fr;gap:8px;padding:8px!important;border-radius:8px!important}
+    .mobile-sticky-cta a{border-radius:4px!important;margin:0!important}
+    .hm-facts ul{grid-template-columns:1fr 1fr;gap:18px 20px}
+    .hm-oem .pic{min-height:320px}
+    .hm-grid{gap:44px}
+    .hm-mlist{grid-template-columns:1fr 1fr;gap:28px 12px}
+    .hm-mlist a:first-child{grid-column:1/-1}
+    .hm-mlist .m{height:200px}
+    .hm-pal>img{max-height:380px}
+    .hm-map iframe{height:300px}
+    .hm-clean svg{max-width:280px}
+    .hm-plist{grid-template-columns:1fr 1fr;gap:28px 12px}
+    .hm-plist a:first-child{grid-column:1/-1}
+    .hm-plist a:first-child img{aspect-ratio:1}
+  }
+</style>
+</head>
 <body>
   <header class="site-header notranslate" translate="no" id="top">
     <div class="container header-inner">
@@ -63,7 +172,7 @@
           </div>
         </div>
         <a href="custom-edition.html">드립백 OEM 주문</a>
-        <a href="products/volcano-ruby.html" class="nav-volcano">🌋 볼케이노 루비</a>
+        <a href="products/volcano-ruby.html" class="nav-volcano">볼케이노 루비</a>
                 <div class="nav-item">
           <a href="machines/">자동화 장비</a>
           <div class="nav-dropdown">
@@ -109,18 +218,16 @@
         <a class="insta-link" href="https://www.instagram.com/palombini_eunhaeng" target="_blank" rel="noopener" aria-label="Instagram">
           <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
         </a>
-        <a class="btn btn-primary" href="https://smartstore.naver.com/palombini" target="_blank" rel="noopener" data-i18n="nav-buy-btn">
-          네이버 스마트스토어 구매
-        </a>
+        <a class="btn btn-primary" href="contact-drip.html">제작 문의</a>
       </div>
     </div>
   </header>
 
-  <main>
+  <main class="hm">
     <!-- HERO -->
     <section class="hero">
-      <video class="hero-video" autoplay muted loop playsinline>
-        <source src="assets/video/auto_2.mp4" type="video/mp4"/>
+      <video class="hero-video" poster="assets/img/home/hero-poster.webp" autoplay muted loop playsinline>
+        <source src="assets/video/home-hero.mp4" type="video/mp4"/>
       </video>
       <div class="hero-overlay"></div>
       <div class="container hero-inner">
@@ -315,592 +422,140 @@
       </style>
     </section>
 
-    <!-- ABOUT -->
-    <section class="section" id="about">
-      <div class="container">
-        <h2 class="section-title" data-i18n="about-title">About Us</h2>
-        <div class="about-grid">
-          <div class="about-text">
-            <div class="section-lead about-lines" data-i18n="about-lead">
-              <p>PNS 팔롬비니는 단순한 커피 브랜드가 아닙니다.</p>
-              <p>1940년대 로마에서 시작하여 <strong>교황청의 공식 커피로 지정</strong>된 <strong>Palombini</strong> 사의 원두와 베트남 화산토에서 자란 <strong>볼케이노 원두</strong>,</p>
-              <p>그리고 해외·국내 인프라를 결합하여 <strong>생두 수입부터 드립백 OEM, 필름지, 패키징 장비</strong>까지 —</p>
-              <p>커피 브랜드가 필요로 하는 모든 것을 <strong>한번에</strong> 제공합니다.</p>
-            </div>
-          </div>
-          <div class="about-media">
-            <div class="hero-image" role="img" aria-label="PNS 팔롬비니 브랜드 이미지">
-              <img src="assets/img/hero-1.jpg" alt="PNS 팔롬비니" class="hero-slide active" onerror="this.style.display='none'"/>
-              <img src="assets/img/hero-2.jpg" alt="PNS 팔롬비니" class="hero-slide" onerror="this.style.display='none'"/>
-              <img src="assets/img/hero-3.jpg" alt="PNS 팔롬비니" class="hero-slide" onerror="this.style.display='none'"/>
-              <img src="assets/img/hero-4.jpg" alt="PNS 팔롬비니" class="hero-slide" onerror="this.style.display='none'"/>
-              <img src="assets/img/hero-5.jpg" alt="PNS 팔롬비니" class="hero-slide" onerror="this.style.display='none'"/>
-              <div class="hero-dots" id="heroDots"></div>
-            </div>
-          </div>
-        </div>
+    <section class="hm-facts" aria-label="제작 조건">
+      <ul class="w">
+        <li><b>100개부터</b>무지 포장지 흑백 인쇄 드립백</li>
+        <li><b>분당 70개</b>FG-70 자동 포장기로 생산</li>
+        <li><b>질소 충전</b>제조일로부터 2년 보관</li>
+        <li><b>7~21일</b>봉투·필름지, 시안 확정 후 납품</li>
+      </ul>
+    </section>
 
-        <!-- MISSION / VISION / CORE VALUES -->
-        <div class="mission-vision mv-section">
-          <div class="mv-grid">
-            <div class="card mv-card">
-              <p class="mv-label">Mission</p>
-              <h3 class="mv-heading">커피의 가치를 완성하는 모든 과정을,<br>단 하나의 회사로.</h3>
-              <p class="mv-desc">생두부터 드립백 생산, 필름지, 패키징 장비까지 — 흩어진 공정을 하나로 연결하여 협력사의 시간과 비용을 줄이고, 최종 제품의 품질을 높입니다.</p>
-            </div>
-            <div class="card mv-card">
-              <p class="mv-label">Vision</p>
-              <h3 class="mv-heading">모든 커피 브랜드의<br>첫 번째 생산 파트너.</h3>
-              <p class="mv-desc">"커피 브랜드를 시작하려면 PNS 팔롬비니부터" — 소규모 카페 창업자부터 대량 유통사까지, 가장 먼저 떠오르는 원스톱 생산 파트너가 되겠습니다.</p>
-            </div>
-          </div>
-
-          <h3 class="cv-label">Core Values</h3>
-          <div class="cv-grid">
-            <div class="card cv-card">
-              <div class="cv-icon">🔗</div>
-              <h4 class="cv-title">원스톱</h4>
-              <p class="cv-desc">원두부터 최종 패키지까지 한곳에서. 복잡한 공급망을 단순화합니다.</p>
-            </div>
-            <div class="card cv-card">
-              <div class="cv-icon">🎯</div>
-              <h4 class="cv-title">유연함</h4>
-              <p class="cv-desc">소량 주문부터 대량 OEM까지. 규모에 맞는 맞춤 솔루션.</p>
-            </div>
-            <div class="card cv-card">
-              <div class="cv-icon">✦</div>
-              <h4 class="cv-title">품질</h4>
-              <p class="cv-desc">실버스킨 99% 제거 기술. 이탈리아와 베트남의 프리미엄 원두.</p>
-            </div>
-            <div class="card cv-card">
-              <div class="cv-icon">🤝</div>
-              <h4 class="cv-title">파트너십</h4>
-              <p class="cv-desc">단순 납품이 아닌 함께 성장. 브랜드 기획부터 생산까지 동반합니다.</p>
-            </div>
-          </div>
+    <section class="hm-work" id="about">
+      <div class="w">
+        <h2>필요한 단계만 맡기셔도 됩니다</h2>
+        <p>원두가 이미 있다면 포장만, 디자인이 없다면 로고만 보내주세요.</p>
+        <div class="hm-grid">
+          <article class="hm-oem">
+            <div class="pic"><img src="assets/img/home/pouch-26.webp" alt="흑백 인쇄 맞춤 드립백"/><img src="assets/img/home/pouch-05.webp" alt="컬러 인쇄 맞춤 드립백"/></div>
+            <h3>드립백 제조·주문제작</h3>
+            <p>카페 자체 상품, 기업 판촉물, 결혼식 답례품까지 우리 로고와 그림을 넣어 만듭니다. 일본 야마나카 필터를 쓰고 질소를 채워 포장합니다.</p>
+            <a class="hm-link" href="custom-edition.html">제작 사례와 방법 보기</a>
+          </article>
+          <article>
+            <img class="ph" src="assets/img/home/green-bean.webp" alt="손에 올린 생두" loading="lazy"/>
+            <h3>생두·원두 대량 공급</h3>
+            <p>생두는 60kg 자루부터 컨테이너까지, 원두는 250g 소포장부터 벌크까지 납품합니다.</p>
+            <a class="hm-link" href="b2b-bean.html">생두·원두 주문 안내</a>
+          </article>
+          <article>
+            <img class="ph" src="assets/img/home/film-factory.webp" alt="필름지 생산 공장" loading="lazy"/>
+            <h3>봉투·필름지 맞춤 제작</h3>
+            <p>크라프트 봉투는 100매부터, 그라비어 인쇄 파우치는 1,000매부터 주문하실 수 있습니다.</p>
+            <a class="hm-link" href="film-custom.html">재질과 규격 보기</a>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- TECHNOLOGY -->
-    <section class="section alt" id="tech">
-      <div class="container">
-        <!-- Tech hero header -->
-        <div class="tech-header">
-          <span class="tech-header-badge">Inside-Out Process</span>
-          <h2 class="tech-header-title" data-i18n="tech-title">실버스킨을 99% 제거하는 기술</h2>
-          <p class="tech-header-sub">커피 원두 안(센터 컷)에 들어있는 얇은 막, <strong>실버스킨(은피)</strong>.<br>대부분의 로스팅 공정에서 놓치는 이 잔여물이 <strong>커피 품질을 좌우</strong>합니다.</p>
+    <section class="hm-mach" id="machines">
+      <div class="w">
+        <div class="top">
+          <h2>직접 생산하고 싶다면,<br/>장비를 공급해 드립니다</h2>
+          <p>볶고, 고르고, 포장하는 장비를 한곳에서 비교하고 상담하실 수 있습니다.</p>
         </div>
-
-        <!-- ① 실버스킨이란 — 원두 단면 다이어그램 -->
-        <div class="tech-anatomy">
-          <div class="tech-anatomy-diagram">
-            <div class="bean-cross">
-              <div class="bean-layer bean-outer" title="원두 (Endosperm)">
-                <div class="bean-layer bean-silverskin" title="실버스킨 (Silverskin)">
-                  <div class="bean-center-cut"></div>
-                </div>
-              </div>
-              <div class="bean-labels">
-                <span class="bean-label" style="top:10%; left:50%;">파치먼트 (Parchment)</span>
-                <span class="bean-label" style="top:32%; left:15%;">원두 (Endosperm)</span>
-                <span class="bean-label bean-label--accent" style="top:55%; left:50%;">실버스킨 (Silver Skin)</span>
-                <span class="bean-label" style="top:78%; left:50%;">센터 컷 (Center Cut)</span>
-              </div>
-            </div>
-          </div>
-          <div class="tech-anatomy-text">
-            <h3 style="font-family:var(--serif); color:var(--accent2); margin:0 0 16px;">실버스킨, 원두 안쪽에 숨은 막</h3>
-            <p>실버스킨은 커피 체리의 가장 안쪽에서 원두를 직접 감싸는 <strong>얇은 보호막(종피)</strong>입니다. 생두 건조 중량의 약 <strong>4~5%</strong>를 차지하며, 주성분은 <strong>셀룰로스·헤미셀룰로스(60%+)</strong>와 클로로겐산, 멜라노이딘 등입니다.</p>
-            <p>로스팅 중 표면의 실버스킨은 열과 팽창으로 '채프(chaff)'로 분리되지만, <strong>센터 컷(중심 홈) 안쪽에 접혀 들어간 실버스킨</strong>은 일반 로스팅으로 제거되지 않습니다.</p>
-          </div>
-        </div>
-
-        <!-- ② 실버스킨이 맛에 미치는 영향 — 성분 카드 -->
-        <h3 class="tech-sub-title">실버스킨 잔류가 맛에 미치는 영향</h3>
-        <div class="grid-4 tech-compound-grid" style="margin-bottom:48px;">
-          <div class="card tech-compound-card">
-            <div class="tech-compound-icon" style="color:#c0392b;">CGA</div>
-            <h4>클로로겐산</h4>
-            <p>떫은맛(astringency)과 쓴맛의 주요 원인. 로스팅 중 락톤으로 변환되어 쓴맛에 직접 기여합니다.</p>
-          </div>
-          <div class="card tech-compound-card">
-            <div class="tech-compound-icon" style="color:#8e6e3a;">M</div>
-            <h4>멜라노이딘</h4>
-            <p>마이야르 반응 생성물. 실버스킨에 불균일하게 분포하며 거친 뒷맛과 탄 인상을 만듭니다.</p>
-          </div>
-          <div class="card tech-compound-card">
-            <div class="tech-compound-icon" style="color:#7f8c8d;">F</div>
-            <h4>식이섬유 60%+</h4>
-            <p>셀룰로스·리그닌으로 구성된 종이 같은 질감. 커피 음료에 기여하는 것 없이 탁함만 더합니다.</p>
-          </div>
-          <div class="card tech-compound-card">
-            <div class="tech-compound-icon" style="color:#d4a017;">H</div>
-            <h4>Hexanal</h4>
-            <p>지방향 계열의 불쾌한 향기 물질이 섬세한 원두 향을 가립니다.</p>
-          </div>
-        </div>
-
-        <!-- ③ 문제 → 해결 비교 -->
-        <div class="tech-flow">
-          <div class="tech-step problem">
-            <div class="tech-step-icon">⚠️</div>
-            <h3 data-i18n="tech-prob-title">일반 로스팅의 한계</h3>
-            <p>표면의 실버스킨은 열풍·팽창으로 '채프'로 분리되지만, <strong>센터 컷(중심 홈) 안쪽에 접혀 들어간 실버스킨</strong>은 제거되지 않습니다.</p>
-            <p>분쇄 시 비로소 노출되는 이 잔여물이 컵에서 <strong>거친 뒷맛, 떫은 질감, 탁한 향</strong>으로 나타납니다.</p>
-          </div>
-          <div class="tech-arrow">→</div>
-          <div class="tech-step solution">
-            <div class="tech-step-icon">✦</div>
-            <h3 data-i18n="tech-sol-title">Inside-Out: 센터 컷까지</h3>
-            <p>우리는 겉에서 떨어지는 채프가 아니라, <strong>원두 안쪽 홈에 남는 미세 실버스킨</strong>까지 다룹니다.</p>
-            <p><strong>원두의 안쪽 잔여물까지 포함해 99% 수준으로 실버스킨을 제거</strong>(자체 공정 기준)하는 "Inside-Out" 프로세스를 구축했습니다.</p>
-          </div>
-        </div>
-
-        <!-- ④ 결과: 컵에서 느껴지는 차이 -->
-        <h3 class="results-title" data-i18n="tech-result-title">결과: 컵에서 느껴지는 차이</h3>
-        <div class="grid-3">
-          <div class="result-card"><div class="result-icon">☕</div><h4>더 깨끗한 첫 향</h4><p>탁함 없이 또렷하게 올라오는 아로마. 원두 본연의 캐릭터가 선명해집니다.</p></div>
-          <div class="result-card"><div class="result-icon">✨</div><h4>더 매끈한 질감</h4><p>떫은 뒷맛과 종이 같은 거친 질감 대신, 실크처럼 부드러운 피니시.</p></div>
-          <div class="result-card"><div class="result-icon">🍯</div><h4>더 선명한 단맛</h4><p>쓴맛의 그림자가 걷히면 숨어 있던 단맛과 여운이 비로소 드러납니다.</p></div>
-        </div>
-
-        <!-- ⑤ 학술 근거 -->
-        <div class="tech-evidence" style="margin-top:40px; text-align:center; padding:24px; background:rgba(192,122,61,0.06); border-radius:12px; border:1px solid rgba(192,122,61,0.15);">
-          <p style="font-size:13px; color:var(--muted); margin:0; line-height:1.7;">
-            <strong style="color:var(--accent2);">학술 근거</strong> — 정유현(2022), <em>"볶은 커피 원두 실버스킨 제거에 따른 성분·향기 분석"</em>, 한국커피문화연구.<br>
-            GC-MS 및 전자코 분석 결과, 실버스킨 제거 커피가 일반 커피 대비 <strong>맛과 향이 현격히 향상</strong>됨을 확인.
-          </p>
+        <div class="hm-mlist">
+          <a href="machines/">
+            <div class="m"><video autoplay muted loop playsinline preload="metadata" poster="assets/img/home/packaging-poster.webp"><source src="assets/video/home-packaging.mp4" type="video/mp4"/></video></div>
+            <h3>드립백·패키징 머신</h3><p>드립백, 티백, 파우더, 액체, 파우치, 캡슐까지 26종</p>
+          </a>
+          <a href="sorting-machines/">
+            <div class="m"><img class="fit" src="assets/img/home/sorter.webp" alt="Anysort 원두 선별기" loading="lazy"/></div>
+            <h3>선별기</h3><p>결점두와 이물을 골라내는 Anysort 광학 선별기</p>
+          </a>
+          <a href="roasting-machines/">
+            <div class="m"><img src="assets/img/home/roaster.webp" alt="YOSHAN 산업용 로스터" loading="lazy"/></div>
+            <h3>로스팅 머신</h3><p>배치 15kg부터 360kg까지, YOSHAN SD Pro</p>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- HERITAGE -->
-    <section class="section" id="heritage">
-      <div class="container">
-        <h2 class="section-title" data-i18n="heritage-title">Our Sources</h2>
-        <div class="grid-2">
-          <div class="card heritage-card">
-            <div class="heritage-flag"><span class="fi fi-it"></span> Italy</div>
-            <h3>The Italian Connection — Caffè Palombini</h3>
-            <p>우리가 협업하는 <strong>Caffè Palombini</strong>는 로마에서 <strong>1940년대에 시작</strong>된 로스터리로, 창립자 Giovanni Palombini의 비전에서 출발했습니다.</p>
-            <p>Palombini는 <strong>교황 바오로 6세가 즐겨 마신 커피로 언급</strong>되어 왔고, 로마의 '프로페셔널' 에스프레소를 지향해온 브랜드 스토리를 갖고 있습니다.</p>
-            <p>Palombini는 Ho.Re.Ca.(호텔·레스토랑·카페) 채널을 중심으로 로마의 프로페셔널 에스프레소 문화와 함께 성장한 브랜드입니다.</p>
-            <div style="margin-top:20px;">
-              <a class="btn btn-outline btn-sm" href="products/">팔롬비니 제품 보기 →</a>
-            </div>
-          </div>
-          <div class="card heritage-card">
-            <div class="heritage-flag"><span class="fi fi-vn"></span> Vietnam</div>
-            <h3>The Vietnamese Origin — Volcanic Terroir</h3>
-            <p>베트남 중부고원은 <strong>화산 분출로 형성된 비옥한 현무암 토양</strong>이 넓게 분포하며, 영양분이 풍부하고 다공성(배수·통기)이 좋아 커피 같은 다년생 작물 재배에 적합합니다.</p>
-            <p>이 지역의 <strong>'레드 바잘트(붉은 현무암) 토양'과 고지대 환경</strong>이 체리의 느리고 균일한 성숙에 기여하고, 결과적으로 <strong>더 나은 컵 품질</strong>로 이어질 수 있습니다.</p>
-            <p>현지(닥락) 공식 자료 역시 <strong>붉은 현무암 토양 지대의 로부스타</strong>가 <strong>향과 풍미가 뚜렷한 품질</strong>을 만든다고 언급합니다.</p>
-            <div style="margin-top:20px;">
-              <a class="btn btn-outline btn-sm" href="products/volcano-ruby.html">볼케이노 루비 보기 →</a>
-            </div>
-          </div>
+    <section class="hm-pal" id="heritage">
+      <img src="assets/img/home/store.webp" alt="대전 은행동 카페 팔롬비니 홍보관" loading="lazy"/>
+      <div class="tx">
+        <h2>로마에서 온 ‘교황의 커피’, 대전 은행동에서 만나세요</h2>
+        <p>Caffè Palombini는 1940년대 로마에서 시작해 교황청의 공식 커피로 지정된 로스터리입니다. 교황청에 커피를 납품하며 ‘교황의 커피(il caffè del Papa)’라는 이름을 얻었습니다.</p>
+        <p>PNS 팔롬비니는 이 원두를 국내에 소개하고, 은행동 홍보관에서 직접 판매하고 있습니다.</p>
+        <a class="hm-link" href="https://map.naver.com/v5/search/팔롬비니+은행점" target="_blank" rel="noopener">네이버 지도로 홍보관 찾기</a>
+      </div>
+    </section>
+
+    <section class="hm-clean" id="tech">
+      <div class="w">
+        <svg viewBox="0 0 440 400" role="img" aria-label="원두 단면. 센터 컷 안쪽에 실버스킨이 접혀 들어가 있다">
+          <ellipse cx="200" cy="200" rx="160" ry="188" fill="#6B3A22"/>
+          <path d="M206 14c-46 62 44 118-4 186s38 122-8 186" fill="none" stroke="#3A1D10" stroke-width="30" stroke-linecap="round"/>
+          <path d="M206 24c-46 60 44 112-4 176s38 118-8 176" fill="none" stroke="#EBD9B4" stroke-width="7" stroke-linecap="round"/>
+          <path d="M216 160H440" stroke="#EBD9B4" stroke-width="2"/><path d="M356 160H440" stroke="#231815" stroke-width="2"/><circle cx="216" cy="160" r="5" fill="#EBD9B4"/>
+          <text x="440" y="148" text-anchor="end" font-size="17" font-weight="600" fill="#231815">실버스킨</text>
+        </svg>
+        <div>
+          <h2>원두 홈 안쪽의 껍질까지 99% 제거합니다</h2>
+          <p>실버스킨은 원두를 감싼 얇은 막입니다. 겉면의 막은 볶을 때 떨어지지만, 가운데 홈에 접혀 들어간 막은 그대로 남아 떫은맛과 거친 뒷맛을 냅니다.</p>
+          <p>PNS 팔롬비니의 인사이드아웃 공정은 이 안쪽 막까지 걷어냅니다. 그래서 향이 또렷하고 뒷맛이 깨끗합니다.</p>
+          <p class="src">99%는 자체 공정 기준입니다. 참고 연구: 정유현(2022), 「볶은 커피 원두 실버스킨 제거에 따른 성분·향기 분석」, 한국커피문화연구.</p>
         </div>
       </div>
     </section>
 
-    <!-- PRODUCTS 미리보기 — 드립백 + 머신 나란히 -->
-    <section class="section alt" id="products">
-      <div class="container">
-        <h2 class="section-title">Products</h2>
-        <p class="section-lead">프리미엄 드립백 커피부터 드립백 패키징 머신까지 — PNS 팔롬비니의 전체 라인업.</p>
-
-        <div class="products-preview-grid">
-
-          <!-- ① 프리미엄 드립백 커피 -->
-          <div class="products-preview-card">
-            <div class="products-preview-images">
-              <img src="assets/img/product-drip-30-gift.jpg" alt="팔롬비니 드립백 선물용" class="preview-img-main"/>
-              <img src="assets/img/product-drip-10.png" alt="팔롬비니 드립백 10개입" class="preview-img-sub"/>
-            </div>
-            <div class="products-preview-body">
-              <p class="products-preview-tag">☕ Premium Drip Bag Coffee</p>
-              <h3 class="products-preview-title">프리미엄 드립백 커피</h3>
-              <p class="products-preview-desc">전통 이탈리아 브랜드 Palombini 와 베트남 화산 토양 볼케이노 루비의 원두를 드립백으로 만나보세요.</p>
-              <div class="products-preview-badges">
-                <span class="product-card-badge">10개입</span>
-                <span class="product-card-badge">30개입 선물용</span>
-                <span class="product-card-badge">질소 충전</span>
-              </div>
-              <div class="products-preview-actions">
-                <a class="btn btn-primary" href="https://smartstore.naver.com/palombini" target="_blank" rel="noopener">스마트스토어 구매 →</a>
-                <a class="btn btn-ghost" href="products/">전체 제품 보기</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- 구분선 -->
-          <div class="products-preview-divider"></div>
-
-          <!-- ② 드립백 머신 -->
-          <div class="products-preview-card">
-            <div class="products-preview-images products-preview-machines">
-              <img src="assets/img/machine-fg70.jpg" alt="FG-70 드립백 패키징 머신" class="preview-img-main"/>
-              <img src="assets/img/machine-md181.jpg" alt="MD-181 드립백 패키징 머신" class="preview-img-sub"/>
-            </div>
-            <div class="products-preview-body">
-              <p class="products-preview-tag">⚙️ Drip Bag Machines</p>
-              <h3 class="products-preview-title">드립백 패키징 머신</h3>
-              <p class="products-preview-desc">소규모부터 대량 생산까지. MDP 인텔리전트 MD-181 · FG-60 · FG-70 라인업으로 최적의 드립백 생산 시스템을 구축하세요.</p>
-              <div class="products-preview-badges">
-                <span class="product-card-badge">MD-181 · 45bg/min</span>
-                <span class="product-card-badge">FG-60 · 60bg/min</span>
-                <span class="product-card-badge">FG-70 · 70bg/min</span>
-              </div>
-              <div class="products-preview-actions">
-                <a class="btn btn-primary" href="contact.html">머신 문의하기</a>
-                <a class="btn btn-ghost" href="machines/">전체 머신 보기</a>
-              </div>
-            </div>
-          </div>
-
-        </div>
-
-        <div class="signature-feature">
-          <div class="signature-feature-card">
-            <div class="signature-feature-media">
-              <img src="products/volcano-ruby/img_02_원두.jpg" alt="볼케이노 루비 원두 이미지" loading="lazy"/>
-            </div>
-            <div class="signature-feature-copy">
-              <p class="signature-feature-kicker">Signature Coffee</p>
-              <h3 class="signature-feature-title">볼케이노 루비</h3>
-              <p class="signature-feature-desc">베트남 화산토에서 자란 프리미엄 로부스타를 내추럴 프로세스로 완성한 시그니처 원두입니다. 진한 바디감 위에 체리 계열의 인상과 자연 단맛이 이어지고, 마지막에는 스모키한 여운이 길게 남습니다.</p>
-              <div class="signature-feature-badges">
-                <span class="badge">화산토</span>
-                <span class="badge">내추럴 프로세스</span>
-                <span class="badge">진한 바디감</span>
-                <span class="badge">체리 계열</span>
-                <span class="badge">스모키 피니시</span>
-              </div>
-              <div class="signature-feature-actions">
-                <a class="btn btn-primary" href="products/volcano-ruby.html">볼케이노 루비 상세페이지 보기</a>
-                <a class="btn btn-ghost" href="products/">전체 커피 제품 보기</a>
-              </div>
-            </div>
-          </div>
+    <section class="hm-prod" id="products">
+      <div class="w">
+        <div class="top"><h2>집에서 마시는 팔롬비니</h2><a class="hm-link" href="products/">커피 전체 보기</a></div>
+        <div class="hm-plist">
+          <a href="products/volcano-ruby.html"><img src="assets/img/home/volcano.webp" alt="볼케이노 루비 원두" loading="lazy"/><h3>볼케이노 루비</h3><p>베트남 화산토에서 자란 로부스타. 묵직한 바디에 체리 향과 스모키한 여운</p></a>
+          <a href="products/drip-30-gift.html"><img src="assets/img/home/gift.webp" alt="팔롬비니 드립백 30개입 선물세트" loading="lazy"/><h3>드립백 30개입 선물용</h3><p>로마, 그란 바, 돌체 이탈리아 3종을 담은 선물세트</p></a>
+          <a href="products/drip-10-gift.html"><img src="assets/img/home/gift-box.webp" alt="팔롬비니 드립백 10개입 선물상자" loading="lazy"/><h3>드립백 10개입 선물용</h3><p>로마와 그란 바를 담은 리본 포장 선물상자</p></a>
         </div>
       </div>
     </section>
 
-    <!-- CUSTOM EDITION -->
-    <section class="section alt" id="custom-edition" style="background:#111; color:#fff;">
-      <div class="container">
-        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:48px;">
-          <div style="flex:1; min-width:260px;">
-            <p class="section-eyebrow" style="color:#c9a96e;">나만의 시그니처 패키지</p>
-            <h2 class="section-title is-visible" style="color:#fff;">커스텀 에디션</h2>
-            <p class="section-lead is-visible" style="color:rgba(255,255,255,0.75); max-width:480px;">
-              내 로고, 캐릭터, 일러스트, 텍스트—<br>
-              어떤 디자인이든 드립백 위에 담아드립니다.<br>
-              결혼식 답례품부터 카페 PB 상품까지, 소량 맞춤 제작 가능합니다.
-            </p>
-            <div style="display:flex; flex-wrap:wrap; gap:10px; margin:20px 0 32px;">
-              <span class="badge" style="background:rgba(201,169,110,0.18); color:#c9a96e; border:1px solid rgba(201,169,110,0.35);">소량 맞춤 제작</span>
-              <span class="badge" style="background:rgba(201,169,110,0.18); color:#c9a96e; border:1px solid rgba(201,169,110,0.35);">문의 후 견적</span>
-              <span class="badge" style="background:rgba(201,169,110,0.18); color:#c9a96e; border:1px solid rgba(201,169,110,0.35);">일러스트·로고·사진·텍스트</span>
-            </div>
-            <div style="display:flex; flex-wrap:wrap; gap:12px;">
-              <a class="btn btn-primary" href="custom-edition.html">커스텀 에디션 자세히 보기</a>
-              <a class="btn btn-outline" href="contact.html" style="border-color:rgba(255,255,255,0.4); color:#fff;">디자인 문의하기</a>
-            </div>
+    <section class="hm-faq" id="faq">
+      <div class="w"><h2>자주 묻는 질문</h2><div>
+        <details><summary>드립백은 몇 개부터 만들 수 있나요?</summary><div>무지 포장지에 흑백으로 인쇄하는 방식은 100개부터 가능합니다. 컬러 인쇄 포장지는 사양에 따라 수량이 달라 문의 주시면 안내해 드립니다.</div></details>
+        <details><summary>디자인 파일이 없어도 되나요?</summary><div>로고만 보내주셔도 시안을 만들어 드립니다. 파일이 있다면 AI, PSD, PDF를 권장하고 300dpi 이상의 JPG, PNG도 가능합니다.</div></details>
+        <details><summary>유통기한은 얼마나 되나요?</summary><div>제조일로부터 2년입니다. 질소를 채운 알루미늄 포장으로 산소 노출을 줄입니다. 정확한 날짜는 제품 포장 하단에서 확인해 주세요.</div></details>
+        <details><summary>드립백은 어떻게 내리나요?</summary><div>드립백을 벌려 컵에 걸고 뜨거운 물 15ml로 15초 뜸을 들인 뒤, 35ml씩 3~4번 나누어 부어주세요. 부드러운 맛은 85°C, 진한 맛은 92°C가 좋습니다.</div></details>
+        <details><summary>Caffè Palombini는 어떤 브랜드인가요?</summary><div>1940년대 로마에서 Giovanni Palombini가 시작한 로스터리입니다. 교황 바오로 6세가 즐겨 마신 커피로 알려져 있으며, 호텔·레스토랑·카페와 함께 성장했습니다.</div></details>
+      </div></div>
+    </section>
+
+    <section class="hm-map" id="map">
+      <div class="w">
+        <div>
+          <h2>오시는 길</h2>
+          <p><strong>팔롬비니 홍보관</strong><br/>대전 중구 중앙로164번길 21-6, 1층(은행동)</p>
+          <div class="b">
+            <a class="btn btn-outline" href="https://map.naver.com/v5/search/팔롬비니+은행점" target="_blank" rel="noopener">네이버 지도</a>
+            <a class="btn btn-outline" href="https://www.google.com/maps/search/팔롬비니+은행점" target="_blank" rel="noopener">Google Maps</a>
           </div>
-          <!-- mini hero slideshow -->
-          <div style="flex:0 0 320px; max-width:100%; display:flex; gap:10px; height:360px; overflow:hidden; border-radius:16px;
-                      mask-image:linear-gradient(to bottom,transparent 0%,black 12%,black 88%,transparent 100%);
-                      -webkit-mask-image:linear-gradient(to bottom,transparent 0%,black 12%,black 88%,transparent 100%);">
-            <div style="flex:1;display:flex;flex-direction:column;gap:10px;animation:ce-up 50s linear infinite;">
-              <img src="assets/img/custom/samples2/smpl_img_01.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <img src="assets/img/custom/samples2/smpl_img_03.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <img src="assets/img/custom/samples2/smpl_img_05.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <img src="assets/img/custom/samples2/smpl_img_07.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <img src="assets/img/custom/samples2/smpl_img_09.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <img src="assets/img/custom/samples2/smpl_img_11.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <img src="assets/img/custom/samples2/smpl_img_13.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <!-- duplicate for loop -->
-              <img src="assets/img/custom/samples2/smpl_img_01.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <img src="assets/img/custom/samples2/smpl_img_03.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <img src="assets/img/custom/samples2/smpl_img_05.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <img src="assets/img/custom/samples2/smpl_img_07.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <img src="assets/img/custom/samples2/smpl_img_09.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <img src="assets/img/custom/samples2/smpl_img_11.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <img src="assets/img/custom/samples2/smpl_img_13.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-            </div>
-            <div style="flex:1;display:flex;flex-direction:column;gap:10px;animation:ce-down 40s linear infinite;">
-              <img src="assets/img/custom/samples2/smpl_img_02.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <img src="assets/img/custom/samples2/smpl_img_04.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <img src="assets/img/custom/samples2/smpl_img_06.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <img src="assets/img/custom/samples2/smpl_img_08.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <img src="assets/img/custom/samples2/smpl_img_10.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <img src="assets/img/custom/samples2/smpl_img_12.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <img src="assets/img/custom/samples2/smpl_img_14.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <!-- duplicate for loop -->
-              <img src="assets/img/custom/samples2/smpl_img_02.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <img src="assets/img/custom/samples2/smpl_img_04.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <img src="assets/img/custom/samples2/smpl_img_06.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <img src="assets/img/custom/samples2/smpl_img_08.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <img src="assets/img/custom/samples2/smpl_img_10.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <img src="assets/img/custom/samples2/smpl_img_12.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-              <img src="assets/img/custom/samples2/smpl_img_14.jpg" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;" alt="">
-            </div>
-          </div>
-          <style>
-            @keyframes ce-up   { 0%{transform:translateY(0)}   100%{transform:translateY(-50%)} }
-            @keyframes ce-down { 0%{transform:translateY(-50%)} 100%{transform:translateY(0)}   }
-          </style>
         </div>
+        <iframe src="https://maps.google.com/maps?q=팔롬비니+은행점&amp;t=m&amp;z=17&amp;output=embed&amp;iwloc=near" title="팔롬비니 홍보관 지도" loading="lazy" allowfullscreen></iframe>
       </div>
     </section>
 
-    <!-- CUSTOM PACKAGING (봉투·필름지 맞춤 주문) -->
-    <section class="section cp-section" id="custom-packaging">
-      <div class="container">
-        <div class="cp-grid">
-          <div class="cp-content">
-            <p class="cp-eyebrow" data-i18n="cp-eyebrow">CUSTOM PACKAGING · PNS PALOMBINI</p>
-            <h2 class="section-title cp-title" data-i18n="cp-title" style="color:#fff;">나만의 브랜드<br>패키지를 완성하다</h2>
-            <p class="cp-subtitle" data-i18n="cp-subtitle">봉투·필름지 맞춤 주문</p>
-            <p class="cp-desc" data-i18n="cp-desc">원두 봉투, 드립백 외포장, 커피 필름지—<br>브랜드 아이덴티티를 담은 맞춤 포장재를 제작해 드립니다.<br>재질, 사이즈, 디자인까지 자유롭게 선택하세요.</p>
-            <div class="cp-chips">
-              <span class="cp-chip" data-i18n="cp-chip-1">🎨 자유로운 디자인</span>
-              <span class="cp-chip" data-i18n="cp-chip-2">📐 맞춤 사이즈</span>
-              <span class="cp-chip" data-i18n="cp-chip-3">🧵 다양한 재질</span>
-              <span class="cp-chip" data-i18n="cp-chip-4">💬 견적 문의</span>
-            </div>
-            <div class="cp-actions">
-              <a class="btn btn-primary cp-btn-primary" href="film-custom.html" data-i18n="cp-btn-1">맞춤 주문 문의하기 →</a>
-              <a class="btn btn-outline cp-btn-ghost" href="b2b-lineup.html" data-i18n="cp-btn-2">B2B 라인업 보기</a>
-            </div>
-          </div>
-          <div class="cp-gallery" aria-hidden="true">
-            <div class="cp-gallery-col up">
-              <img src="assets/img/custom/film-transparent/film_01.png" alt=""/>
-              <img src="assets/img/custom/beans-transparent/bean_07.png" alt=""/>
-              <img src="assets/img/custom/film-transparent/film_03.png" alt=""/>
-              <img src="assets/img/custom/beans-transparent/bean_11.png" alt=""/>
-              <img src="assets/img/custom/film-transparent/film_05.png" alt=""/>
-              <!-- duplicate for loop -->
-              <img src="assets/img/custom/film-transparent/film_01.png" alt=""/>
-              <img src="assets/img/custom/beans-transparent/bean_07.png" alt=""/>
-              <img src="assets/img/custom/film-transparent/film_03.png" alt=""/>
-              <img src="assets/img/custom/beans-transparent/bean_11.png" alt=""/>
-              <img src="assets/img/custom/film-transparent/film_05.png" alt=""/>
-            </div>
-            <div class="cp-gallery-col down">
-              <img src="assets/img/custom/beans-transparent/bean_02.png" alt=""/>
-              <img src="assets/img/custom/film-transparent/film_04.png" alt=""/>
-              <img src="assets/img/custom/beans-transparent/bean_14.png" alt=""/>
-              <img src="assets/img/custom/film-transparent/film_06.png" alt=""/>
-              <img src="assets/img/custom/beans-transparent/bean_18.png" alt=""/>
-              <!-- duplicate for loop -->
-              <img src="assets/img/custom/beans-transparent/bean_02.png" alt=""/>
-              <img src="assets/img/custom/film-transparent/film_04.png" alt=""/>
-              <img src="assets/img/custom/beans-transparent/bean_14.png" alt=""/>
-              <img src="assets/img/custom/film-transparent/film_06.png" alt=""/>
-              <img src="assets/img/custom/beans-transparent/bean_18.png" alt=""/>
-            </div>
-          </div>
+    <section class="hm-ct" id="contact">
+      <div class="w">
+        <h2>만들고 싶은 제품을 알려주세요</h2>
+        <div class="g">
+          <div>드립백·봉투·필름지<a class="tel" href="tel:01077545837">010-7754-5837</a>담당 남우현<br/><a href="mailto:skdngus77@naver.com">skdngus77@naver.com</a></div>
+          <div>기계 장비·B2B<a class="tel" href="tel:01026045567">010-2604-5567</a>담당 성기용<br/><a href="mailto:sungpavla@daum.net">sungpavla@daum.net</a></div>
+          <div>팔롬비니 홍보관<span class="tel">대전 은행동</span>중구 중앙로164번길 21-6, 1층</div>
         </div>
-      </div>
-      <style>
-        .cp-section { background:linear-gradient(160deg,#1a1208 0%,#2a1d10 60%,#3a2612 100%); color:#fff; padding:72px 0; }
-        .cp-grid { display:grid; grid-template-columns:1.1fr 0.9fr; gap:48px; align-items:center; }
-        .cp-eyebrow { font-size:11px; letter-spacing:2.5px; color:var(--accent); margin:0 0 18px; font-weight:700; text-transform:uppercase; }
-        .cp-title { color:#fff!important; margin:0 0 14px; line-height:1.22; }
-        .cp-subtitle { font-family:var(--serif); font-size:clamp(16px,2vw,20px); color:#c9a96e; margin:0 0 18px; letter-spacing:.3px; }
-        .cp-desc { color:rgba(255,255,255,.78); font-size:14px; line-height:1.85; margin:0 0 22px; }
-        .cp-chips { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 28px; }
-        .cp-chip { background:rgba(201,169,110,.14); border:1px solid rgba(201,169,110,.32); color:#c9a96e; font-size:12px; padding:7px 14px; border-radius:999px; font-weight:600; }
-        .cp-actions { display:flex; flex-wrap:wrap; gap:12px; }
-        .cp-btn-primary { background:linear-gradient(135deg,#c8823f,#ddb56b); color:#21160f; border-color:transparent; }
-        .cp-btn-ghost { color:#fff; border-color:rgba(255,255,255,.4); }
-        .cp-btn-ghost:hover { background:rgba(255,255,255,.1); }
-        .cp-gallery {
-          display:flex; gap:10px; height:420px; overflow:hidden; border-radius:20px;
-          mask-image:linear-gradient(to bottom,transparent 0%,black 10%,black 90%,transparent 100%);
-          -webkit-mask-image:linear-gradient(to bottom,transparent 0%,black 10%,black 90%,transparent 100%);
-        }
-        .cp-gallery-col { flex:1; display:flex; flex-direction:column; gap:10px; }
-        .cp-gallery-col.up   { animation:cp-up   32s linear infinite; }
-        .cp-gallery-col.down { animation:cp-down 28s linear infinite; }
-        .cp-gallery-col img {
-          width:100%; aspect-ratio:3/4; object-fit:contain;
-          background:rgba(255,255,255,.04); border-radius:12px; padding:12px;
-        }
-        @keyframes cp-up   { 0%{transform:translateY(0)}   100%{transform:translateY(-50%)} }
-        @keyframes cp-down { 0%{transform:translateY(-50%)} 100%{transform:translateY(0)}   }
-        @media (max-width:860px) {
-          .cp-grid { grid-template-columns:1fr; gap:32px; }
-          .cp-gallery { height:300px; order:2; }
-          .cp-content { order:1; }
-          .cp-section { padding:56px 0; }
-        }
-      </style>
-    </section>
-
-    <!-- B2B -->
-    <section class="section" id="b2b">
-      <div class="container">
-        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:8px;">
-          <h2 class="section-title" data-i18n="b2b-title" style="margin:0;">For Partners — Business Solutions (B2B)</h2>
-          <a class="btn btn-outline btn-sm" href="b2b-lineup.html" id="b2b-facility-link">B2B 상품 라인업 →</a>
-        </div>
-        <p class="section-lead" data-i18n="b2b-lead">
-          <span class="desktop-line-break">커피 브랜드를 "제품"이 아니라 시스템으로 제공할 수 있어야 한다고 믿습니다.</span>
-          <span class="desktop-line-break">원두 선별부터 패키징, OEM 설계까지—전체 생태계를 함께 구축합니다.</span>
-        </p>
-        <div class="grid-2">
-          <div class="card b2b-card"><div class="b2b-icon">🔬</div><h3>Optical Bean Selectors</h3><p>결점두·이물 선별을 통한 품질 표준화. 균일한 원두 품질을 유지하는 핵심 공정입니다.</p></div>
-          <div class="card b2b-card"><div class="b2b-icon">⚙️</div><h3>Drip Bag Machines</h3><p>드립백 생산 자동화·안정화. 소규모 스타트업부터 대량 생산까지 맞춤 설계합니다.</p></div>
-          <div class="card b2b-card"><div class="b2b-icon">📦</div><h3>Aluminum Packaging</h3><p>차광·차습 중심의 알루미늄 패키징 옵션. 질소 충전으로 신선도를 극대화합니다.</p></div>
-          <div class="card b2b-card"><div class="b2b-icon">🎨</div><h3>OEM / ODM &amp; Custom Design</h3><p>제품 설계부터 패키지 디자인까지 맞춤 제작. 귀사의 브랜드로 완성해 드립니다.</p></div>
-        </div>
-        <div class="b2b-cta">
-          <p data-i18n="b2b-cta-text">B2B 파트너십, 대량구매, OEM 문의는 아래 연락처로 편하게 연락주세요.</p>
-          <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;">
-            <a class="btn btn-primary" href="contact.html" data-i18n="b2b-cta-btn">파트너십 문의하기</a>
-            <a class="btn btn-outline" href="b2b-lineup.html">B2B 상품 라인업 →</a>
-          </div>
-        </div>
+        <a class="hm-btn" href="contact.html">문의 남기기</a>
       </div>
     </section>
-
-    <!-- FAQ -->
-    <section class="section" id="faq">
-      <div class="container">
-        <h2 class="section-title" data-i18n="faq-title">자주 묻는 질문</h2>
-        <p class="section-lead" data-i18n="faq-lead">구매 전 궁금하신 점을 미리 답해드립니다.</p>
-        <div class="faq-list">
-
-          <div class="faq-item">
-            <button class="faq-question" aria-expanded="false">
-              <span data-i18n="faq-q1">드립백은 어떻게 사용하나요?</span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <div class="faq-steps">
-                <div class="faq-step"><span class="faq-step-num">1</span><p>봉투를 개봉하여 드립백을 꺼내주세요.</p></div>
-                <div class="faq-step"><span class="faq-step-num">2</span><p>드립백을 양쪽으로 벌려 클립을 컵에 고정해주세요.</p></div>
-                <div class="faq-step"><span class="faq-step-num">3</span><p>뜨거운 물 15ml를 부어 전체를 촉촉하게 적신 후 15초 뜸 들이기. 이후 35ml 물을 약 3~4차례 나누어 부어주세요.</p></div>
-              </div>
-              <p class="faq-tip">💡 <strong>온도 팁:</strong> 부드러운 맛은 <strong>85°C</strong>, 진한 맛은 <strong>92°C</strong> 온수를 사용하시면 더 맛있어요!</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-question" aria-expanded="false">
-              <span data-i18n="faq-q2">99% 실버스킨 제거가 맛에 어떤 차이를 주나요?</span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>실버스킨(차프)에는 클로로겐산, 트리고넬린, 카페인 등 쓴맛과 떫은맛에 기여하는 성분이 포함되어 있습니다. 연구에 따르면 실버스킨이 잔존할 경우 커피에 강한 쓴맛, 거친 뒷맛, 건조한 질감이 나타날 수 있다고 알려져 있습니다.</p>
-              <p>PNS 팔롬비니의 Inside-Out 공정으로 실버스킨을 99% 수준으로 제거하면, <strong>향이 더 또렷하게 올라오고</strong>, <strong>뒷맛이 매끄러워지며</strong>, <strong>원두 본연의 단맛과 바디감</strong>이 더 선명하게 느껴집니다.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-question" aria-expanded="false">
-              <span data-i18n="faq-q3">Caffè Palombini는 어떤 브랜드인가요?</span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>Caffè Palombini는 1940년대 이탈리아 로마에서 시작된 전통 로스터리입니다. 창립자 Giovanni Palombini의 철학에서 출발하여, 교황 바오로 6세가 즐겨 마신 커피로 언급되며 로마 프리미엄 에스프레소 문화의 상징적인 브랜드로 자리 잡았습니다.</p>
-              <p>Palombini는 Ho.Re.Ca.(호텔·레스토랑·카페) 채널을 중심으로 로마의 프로페셔널 에스프레소 문화와 함께 성장하며, 이탈리아 정통 에스프레소의 기준을 지켜온 브랜드입니다.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-question" aria-expanded="false">
-              <span data-i18n="faq-q4">유통기한은 얼마나 되나요?</span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>제조일로부터 <strong>2년</strong>입니다. 질소 충전 알루미늄 패키징으로 산소 노출을 최소화하여 신선도와 향을 오랫동안 보호합니다. 정확한 소비기한은 제품 패키지 하단 스티커에서 확인해 주세요. 개봉 후에는 직사광선을 피해 서늘하고 건조한 곳에 보관해 주세요.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-question" aria-expanded="false">
-              <span data-i18n="faq-q5">대량 구매 또는 B2B 문의는 어떻게 하나요?</span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>대량 구매, OEM/ODM, 기업 납품 등 B2B 관련 문의는 아래 연락처로 편하게 연락주시면 빠르게 안내해 드립니다.</p>
-              <p>📞 전화: <a href="tel:01026045567">010-2604-5567</a><br/>
-              📧 이메일: <a href="mailto:sungpavla@daum.net">sungpavla@daum.net</a></p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-question" aria-expanded="false">
-              <span data-i18n="faq-q6">화산 토양이 커피 맛에 어떤 영향을 주나요?</span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>베트남 중부고원의 현무암(바잘트) 화산 토양은 철, 마그네슘, 칼륨 등 미네랄이 풍부하고 배수·통기성이 뛰어나, 커피 체리가 <strong>천천히 균일하게 성숙</strong>할 수 있는 이상적인 환경을 만들어줍니다.</p>
-              <p>이 토양에서 자란 로부스타는 <strong>묵직한 바디감, 초콜릿·견과류 풍미, 낮은 산미</strong>가 특징으로 알려져 있습니다. 화산 토양의 미네랄 성분이 원두 내 풍미 전구체(flavor precursor) 형성에 기여하여 <strong>복합적이고 깊은 풍미</strong>를 만들어냅니다.</p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- PURCHASE -->
-    <section class="section alt" id="purchase">
-      <div class="container">
-        <h2 class="section-title" data-i18n="purchase-title">Purchase</h2>
-        <p class="section-lead" data-i18n="purchase-lead">결제는 네이버 스마트스토어에서 진행됩니다. 안전하고 빠른 구매가 가능합니다.</p>
-        <div class="cta-row">
-          <a class="btn btn-primary btn-large" href="https://smartstore.naver.com/palombini" target="_blank" rel="noopener" data-i18n="purchase-btn">네이버 스마트스토어로 이동 →</a>
-          <a class="btn btn-ghost" href="contact.html" data-i18n="purchase-btn2">대량구매 / OEM 문의</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="section" id="contact">
-      <div class="container">
-        <h2 class="section-title" data-i18n="contact-title">Contact</h2>
-        <div class="grid-2">
-          <div class="card">
-            <h3 data-i18n="contact-inquiry">문의</h3>
-
-            <p style="font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--accent);margin:0 0 4px;">드립백 · 봉투 · 필름지</p>
-            <p style="margin:0 0 2px;"><strong>담당자 남우현</strong> <span style="font-size:11px;color:var(--muted);">NAM, WOO HYUN</span></p>
-            <p style="margin:0 0 14px;"><a href="tel:01077545837">010-7754-5837</a> · <a href="mailto:skdngus77@naver.com">skdngus77@naver.com</a></p>
-
-            <p style="font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--accent);margin:0 0 4px;">기계 장비 · B2B</p>
-            <p style="margin:0 0 2px;"><strong>담당자 성기용</strong> <span style="font-size:11px;color:var(--muted);">SUNG, KI YONG</span></p>
-            <p style="margin:0 0 16px;"><a href="tel:01026045567">010-2604-5567</a> · <a href="mailto:sungpavla@daum.net">sungpavla@daum.net</a></p>
-
-            <p style="font-size:13px;color:var(--muted);margin:0 0 16px;"><strong style="color:var(--text);">스마트스토어</strong>: <a href="https://smartstore.naver.com/palombini" target="_blank" rel="noopener">smartstore.naver.com/palombini</a></p>
-            <a class="btn btn-outline" href="contact.html">문의하기 →</a>
-          </div>
-          <div class="card">
-            <h3>PNS 한국 본사 오시는 길</h3>
-            <p style="font-size:0.85rem;font-weight:600;color:var(--accent);margin:0 0 4px;">팔롬비니 홍보관</p>
-            <p style="font-size:0.85rem;color:var(--muted);margin:0 0 14px;">📍 대전 중구 중앙로164번길 21-6, 1층(은행동)</p>
-            <div style="border-radius:10px;overflow:hidden;border:1px solid var(--line);">
-              <iframe
-                src="https://maps.google.com/maps?q=팔롬비니+은행점&t=m&z=17&output=embed&iwloc=near"
-                width="100%" height="220" style="border:0;display:block;"
-                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
-              </iframe>
-            </div>
-            <div style="display:flex;gap:8px;margin-top:12px;">
-              <a href="https://map.naver.com/v5/search/팔롬비니+은행점" target="_blank" rel="noopener" class="btn btn-outline" style="flex:1;text-align:center;font-size:0.82rem;padding:8px 12px;">네이버 지도</a>
-              <a href="https://www.google.com/maps/search/팔롬비니+은행점" target="_blank" rel="noopener" class="btn btn-outline" style="flex:1;text-align:center;font-size:0.82rem;padding:8px 12px;">Google Maps</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+  </main>
 
     <footer class="site-footer">
       <div class="container">
@@ -945,216 +600,8 @@
         </div>
       </div>
     </footer>
-  </main>
-
-<!-- Scroll-to-top button -->
-<button class="scroll-top" id="scrollTopBtn" aria-label="맨 위로 이동" title="맨 위로">
-  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
-       fill="none" stroke="currentColor" stroke-width="2.5"
-       stroke-linecap="round" stroke-linejoin="round">
-    <polyline points="18 15 12 9 6 15"/>
-  </svg>
-</button>
-
-  <!-- Page-level English translations for elements without data-i18n -->
-  <script>
-  window.T = [
-
-    /* ── Hero cards ── */
-    ['.hero-card:nth-child(1) .hero-card-title', 'Volcano Ruby'],
-    ['.hero-card:nth-child(1) .hero-card-desc', 'Vietnamese Volcanic Premium'],
-    ['.hero-card:nth-child(2) .hero-card-title', 'Custom Drip Bag'],
-    ['.hero-card:nth-child(2) .hero-card-desc', 'Small-Batch Custom'],
-    ['.hero-card:nth-child(3) .hero-card-title', 'Green & Roasted Beans'],
-    ['.hero-card:nth-child(3) .hero-card-desc', 'B2B Bulk Order & Quote'],
-    ['.hero-card:nth-child(4) .hero-card-title', 'Coffee Film'],
-    ['.hero-card:nth-child(4) .hero-card-desc', 'Custom Material & Print'],
-    ['.hero-card:nth-child(5) .hero-card-title', 'Machines'],
-    ['.hero-card:nth-child(5) .hero-card-desc', '26+ Packaging Machines'],
-
-    /* ── Partner strip ── */
-    ['.partner-strip-label-main', 'Partners & Clients'],
-
-    /* ── About section lead (4 lines) ── */
-    ['#about .about-lines p', 'PNS Palombini is more than a coffee brand.', 0],
-    ['#about .about-lines p', 'Rooted in <strong>Palombini</strong> \u2014 a Rome roastery that began in the 1940s and was <strong>named the official coffee of the Vatican</strong> \u2014 combined with <strong>Volcano beans</strong> grown in Vietnamese volcanic soil,', 1],
-    ['#about .about-lines p', 'and both overseas and domestic infrastructure \u2014 from <strong>green bean import to drip bag OEM, film, and packaging machines</strong> \u2014', 2],
-    ['#about .about-lines p', 'we provide everything a coffee brand needs <strong>in one place</strong>.', 3],
-
-    /* ── Mission / Vision / Core Values ── */
-    ['.mv-card:nth-child(1) .mv-heading', 'Every step that completes<br>the value of coffee, in a single company.'],
-    ['.mv-card:nth-child(1) .mv-desc', 'From green bean to drip bag production, film, and packaging machines \u2014 we connect scattered processes into one, reducing our partners\u2019 time and costs while elevating final product quality.'],
-    ['.mv-card:nth-child(2) .mv-heading', 'The first production partner<br>for every coffee brand.'],
-    ['.mv-card:nth-child(2) .mv-desc', '\u201CTo start a coffee brand, start with PNS Palombini.\u201D \u2014 From small caf\u00E9 entrepreneurs to large-scale distributors, we aim to be the one-stop production partner that comes to mind first.'],
-    ['.cv-card:nth-child(1) .cv-title', 'One-Stop'],
-    ['.cv-card:nth-child(1) .cv-desc', 'From beans to final package, all in one place. We simplify complex supply chains.'],
-    ['.cv-card:nth-child(2) .cv-title', 'Flexibility'],
-    ['.cv-card:nth-child(2) .cv-desc', 'From small orders to large-scale OEM. Tailored solutions for every scale.'],
-    ['.cv-card:nth-child(3) .cv-title', 'Quality'],
-    ['.cv-card:nth-child(3) .cv-desc', '99% silverskin removal technology. Premium beans from Italy and Vietnam.'],
-    ['.cv-card:nth-child(4) .cv-title', 'Partnership'],
-    ['.cv-card:nth-child(4) .cv-desc', 'Not just supply, but growing together. From brand planning to production, side by side.'],
-
-    /* ── Nav dropdown items ── */
-    ['.nav-dropdown a[href="#tech"]',        '<span class="nav-dropdown-icon">\uD83D\uDD2C</span> Technology'],
-    ['.nav-dropdown a[href="#heritage"]',    '<span class="nav-dropdown-icon">\uD83C\uDFDB\uFE0F</span> Sources'],
-    ['.nav-dropdown a[href="#faq"]',         '<span class="nav-dropdown-icon">\u2753</span> FAQ'],
-    ['.nav-dropdown a[href="products/"]',    '<span class="nav-dropdown-icon">\u2615</span> PNS Palombini Product Lineup'],
-    ['.nav-dropdown a[href="custom-edition.html"]', '<span class="nav-dropdown-icon">\uD83C\uDFA8</span> Custom Drip Bag Creation'],
-    ['.nav-dropdown a[href="lineup.html"]',  '<span class="nav-dropdown-icon">\uD83C\uDFEA</span> Partner Product Lineup'],
-    ['.nav-dropdown a[href="machines/"]',    '<span class="nav-dropdown-icon">\u2699\uFE0F</span> Drip Bag Machines'],
-    ['.nav-dropdown a[href="film.html"]',    '<span class="nav-dropdown-icon">\uD83C\uDF9E\uFE0F</span> Coffee Film <span style="font-size:10px;background:var(--muted);color:#fff;padding:1px 6px;border-radius:4px;margin-left:4px;">Coming Soon</span>'],
-
-    /* ── Technology section: intro ── */
-    ['.tech-header-sub', 'The thin membrane inside the coffee bean (center cut) \u2014 <strong>silverskin</strong>.<br>This residue, missed by most roasting processes, <strong>determines coffee quality</strong>.'],
-    ['.tech-anatomy-text h3', 'Silverskin: The Hidden Membrane Inside the Bean'],
-    ['.tech-anatomy-text p', 'Silverskin is the <strong>thin protective membrane (testa)</strong> that directly wraps the bean inside the coffee cherry. It makes up about <strong>4\u20135%</strong> of green bean dry weight, composed mainly of <strong>cellulose/hemicellulose (60%+)</strong>, chlorogenic acid, and melanoidins.', 0],
-    ['.tech-anatomy-text p', 'During roasting, surface silverskin separates as \u201Cchaff\u201D through heat and expansion, but <strong>silverskin folded into the center cut (crease)</strong> cannot be removed by standard roasting.', 1],
-    ['.tech-sub-title', 'How Residual Silverskin Affects Taste'],
-
-    /* ── Technology: compound cards ── */
-    ['.tech-compound-card h4', 'Chlorogenic Acid', 0],
-    ['.tech-compound-card p', 'Primary cause of astringency and bitterness. Converts to lactones during roasting, directly contributing to bitter taste.', 0],
-    ['.tech-compound-card h4', 'Melanoidins', 1],
-    ['.tech-compound-card p', 'Maillard reaction products. Unevenly distributed in silverskin, creating harsh aftertaste and burnt impressions.', 1],
-    ['.tech-compound-card h4', 'Dietary Fiber 60%+', 2],
-    ['.tech-compound-card p', 'Paper-like texture from cellulose and lignin. Adds nothing to the brew except muddiness.', 2],
-    ['.tech-compound-card h4', 'Hexanal', 3],
-    ['.tech-compound-card p', 'Fatty off-flavors that mask the delicate aroma of the bean.', 3],
-
-    /* ── Technology: problem/solution paragraphs ── */
-    ['.tech-step.problem p', 'Surface silverskin separates as \u201Cchaff\u201D through heat, but <strong>silverskin folded into the center cut (crease)</strong> remains intact.', 0],
-    ['.tech-step.problem p', 'Exposed only after grinding, this residue produces <strong>harsh aftertaste, astringent texture, and muddied aroma</strong> in the cup.', 1],
-    ['.tech-step.solution p', 'We target not the chaff that falls from the surface, but <strong>the fine silverskin hidden inside the bean\u2019s crease</strong>.', 0],
-    ['.tech-step.solution p', '<strong>We remove silverskin to the 99% level, including residue inside the bean</strong> (in-house process standard), through our \u201CInside-Out\u201D process.', 1],
-
-    /* ── Technology: result cards ── */
-    ['.result-card h4', 'A Cleaner First Aroma', 0],
-    ['.result-card p',  'Aroma rises clearly with no muddiness. The bean\u2019s true character shines through.', 0],
-    ['.result-card h4', 'A Silkier Texture', 1],
-    ['.result-card p',  'Instead of astringent aftertaste and papery roughness, a silk-smooth finish.', 1],
-    ['.result-card h4', 'A Brighter Sweetness', 2],
-    ['.result-card p',  'As the shadow of bitterness lifts, hidden sweetness and lingering notes finally emerge.', 2],
-
-    /* ── Technology: evidence ── */
-    ['.tech-evidence p', '<strong>Academic Evidence</strong> \u2014 Jung Yu-hyun (2022), <em>\u201CComponent and Aroma Analysis of Roasted Coffee Beans After Silverskin Removal\u201D</em>, Korean Coffee Culture Research.<br>GC-MS and electronic nose analysis confirmed that silverskin-removed coffee showed <strong>significantly improved taste and aroma</strong> compared to standard coffee.'],
-
-    /* ── Heritage section: Italian connection ── */
-    ['.heritage-card h3', 'The Italian Connection \u2014 Caff\u00E8 Palombini', 0],
-    ['.heritage-card p', 'Our partner <strong>Caff\u00E8 Palombini</strong> is a roastery in Rome that <strong>began in the 1940s</strong>, born from founder Giovanni Palombini\u2019s vision.', 0],
-    ['.heritage-card p', 'Palombini has been <strong>cited as the coffee favored by Pope Paul VI</strong>, and carries a brand story rooted in Rome\u2019s \u201Cprofessional\u201D espresso tradition.', 1],
-    ['.heritage-card p', 'Palombini grew alongside Rome\u2019s professional espresso culture, centered on the Ho.Re.Ca. (hotel, restaurant, caf\u00E9) channel.', 2],
-
-    /* ── Heritage section: Vietnamese origin ── */
-    ['.heritage-card h3', 'The Vietnamese Origin \u2014 Volcanic Terroir', 1],
-    ['.heritage-card p', 'Vietnam\u2019s Central Highlands feature <strong>fertile basalt soils formed by volcanic eruptions</strong>, rich in nutrients with excellent porosity (drainage and aeration), ideal for perennial crops like coffee.', 3],
-    ['.heritage-card p', 'The region\u2019s <strong>red basalt soils and high-altitude environment</strong> contribute to slow, uniform cherry maturation, potentially leading to <strong>superior cup quality</strong>.', 4],
-    ['.heritage-card p', 'Official sources from Dak Lak confirm that <strong>robusta grown in red basalt soil zones</strong> produces <strong>distinctive aroma and flavor quality</strong>.', 5],
-
-    /* ── Heritage link buttons ── */
-    ['.heritage-card:nth-child(1) .btn-outline', 'View Palombini Products \u2192'],
-    ['.heritage-card:nth-child(2) .btn-outline', 'View Volcano Ruby \u2192'],
-
-    /* ── Products section title & lead ── */
-    ['#products .section-title', 'Products'],
-    ['#products > .container > .section-lead', 'From premium drip bag coffee to drip bag packaging machines \u2014 the full PNS Palombini lineup.'],
-
-    /* ── Products: Drip Bag coffee card ── */
-    ['.products-preview-title', 'Premium Drip Bag Coffee', 0],
-    ['.products-preview-desc',  'Meet beans from the traditional Italian brand Palombini and Vietnamese volcanic-soil Volcano Ruby \u2014 in a drip bag.', 0],
-    ['.products-preview-card .product-card-badge', '10-Pack', 0],
-    ['.products-preview-card .product-card-badge', '30-Pack Gift Set', 1],
-    ['.products-preview-card .product-card-badge', 'Nitrogen Flushed', 2],
-    ['.products-preview-actions .btn-primary', 'Buy on Smart Store \u2192', 0],
-    ['.products-preview-actions .btn-ghost',   'View All Products', 0],
-
-    /* ── Products: Drip Bag machine card ── */
-    ['.products-preview-title', 'Drip Bag Packaging Machines', 1],
-    ['.products-preview-desc',  'From small-batch to mass production. Build the optimal drip bag production system with the MDP Intelligent MD-181, FG-60, and FG-70 lineup.', 1],
-    ['.products-preview-actions .btn-primary', 'Inquire About Machines', 1],
-    ['.products-preview-actions .btn-ghost',   'View All Machines', 1],
-
-    /* ── Volcano Ruby signature feature ── */
-    ['.signature-feature-desc', 'A signature bean crafted from premium robusta grown in Vietnamese volcanic soil, finished with a natural process. A rich body carries cherry-toned impressions and natural sweetness, followed by a long, smoky finish.'],
-    ['.signature-feature-badges .badge', 'Volcanic Soil', 0],
-    ['.signature-feature-badges .badge', 'Natural Process', 1],
-    ['.signature-feature-badges .badge', 'Rich Body', 2],
-    ['.signature-feature-badges .badge', 'Cherry Notes', 3],
-    ['.signature-feature-badges .badge', 'Smoky Finish', 4],
-    ['.signature-feature-actions .btn-primary', 'Volcano Ruby Details'],
-    ['.signature-feature-actions .btn-ghost',   'View All Coffee Products'],
-
-    /* ── Custom Edition section ── */
-    ['#custom-edition .section-eyebrow', 'Your Signature Package'],
-    ['#custom-edition .section-title',   'Custom Edition'],
-    ['#custom-edition .section-lead',    'Your logo, character, illustration, or text \u2014<br>we print any design on a drip bag.<br>From wedding favors to caf\u00E9 private-label products, available as small-batch custom orders.'],
-    ['#custom-edition .badge', 'Small-Batch Custom', 0],
-    ['#custom-edition .badge', 'Quote on Request', 1],
-    ['#custom-edition .badge', 'Illustration \u00B7 Logo \u00B7 Photo \u00B7 Text', 2],
-    ['#custom-edition .btn-primary', 'Learn More About Custom Edition'],
-    ['#custom-edition .btn-outline',  'Inquire About Design'],
-
-    /* ── B2B heading link ── */
-    ['#b2b-facility-link', 'B2B Product Lineup \u2192'],
-
-    /* ── B2B section: card descriptions ── */
-    ['.b2b-card p', 'Quality standardization through defect bean and foreign object sorting. A core process for maintaining consistent bean quality.', 0],
-    ['.b2b-card p', 'Automated and stabilized drip bag production. Custom-designed from small startups to large-scale manufacturing.', 1],
-    ['.b2b-card p', 'Aluminum packaging options focused on light and moisture blocking. Nitrogen flushing maximizes freshness.', 2],
-    ['.b2b-card p', 'Custom manufacturing from product design to package design. We complete it under your brand.', 3],
-    /* ── B2B lineup button ── */
-    ['.b2b-cta .btn-outline', 'B2B Product Lineup \u2192'],
-
-    /* ── Custom Packaging section ── */
-    ['[data-i18n="cp-eyebrow"]', 'CUSTOM PACKAGING \u00B7 PNS PALOMBINI'],
-    ['[data-i18n="cp-title"]', 'Complete Your<br>Own Brand Package'],
-    ['[data-i18n="cp-subtitle"]', 'Custom Pouches \u00B7 Film'],
-    ['[data-i18n="cp-desc"]', 'Coffee bean pouches, drip bag overwrap, coffee film \u2014<br>we produce custom packaging that carries your brand identity.<br>Choose materials, sizes, and designs freely.'],
-    ['[data-i18n="cp-chip-1"]', '\uD83C\uDFA8 Free-Form Design'],
-    ['[data-i18n="cp-chip-2"]', '\uD83D\uDCD0 Custom Sizes'],
-    ['[data-i18n="cp-chip-3"]', '\uD83E\uDDF5 Various Materials'],
-    ['[data-i18n="cp-chip-4"]', '\uD83D\uDCAC Request a Quote'],
-    ['[data-i18n="cp-btn-1"]', 'Request Custom Order \u2192'],
-    ['[data-i18n="cp-btn-2"]', 'View B2B Lineup'],
-
-    /* ── FAQ answer bodies ── */
-    /* FAQ 1: How to brew */
-    ['.faq-item:nth-child(1) .faq-answer', '<div class="faq-steps"><div class="faq-step"><span class="faq-step-num">1</span><p>Open the packet and remove the drip bag.</p></div><div class="faq-step"><span class="faq-step-num">2</span><p>Spread the drip bag open on both sides and clip it onto your cup.</p></div><div class="faq-step"><span class="faq-step-num">3</span><p>Pour 15 ml of hot water to moisten the grounds evenly, then let it bloom for 15 seconds. After that, pour 35 ml of water in 3\u20134 stages.</p></div></div><p class="faq-tip">\uD83D\uDCA1 <strong>Temperature Tip:</strong> Use <strong>85\u00B0C</strong> water for a milder taste, or <strong>92\u00B0C</strong> for a bolder cup!</p>'],
-
-    /* FAQ 2: Silverskin removal and taste */
-    ['.faq-item:nth-child(2) .faq-answer', '<p>Silverskin (chaff) contains compounds such as chlorogenic acid, trigonelline, and caffeine that contribute to bitterness and astringency. Research suggests that residual silverskin can cause strong bitterness, harsh aftertaste, and a dry mouthfeel in the cup.</p><p>With PNS Palombini\u2019s Inside-Out process removing silverskin to the 99% level, <strong>the aroma rises more clearly</strong>, <strong>the finish becomes silky smooth</strong>, and <strong>the bean\u2019s natural sweetness and body</strong> are more pronounced.</p>'],
-
-    /* FAQ 3: About Caffè Palombini */
-    ['.faq-item:nth-child(3) .faq-answer', '<p>Caff\u00E8 Palombini is a traditional roastery that began in Rome, Italy in the 1940s. Starting from founder Giovanni Palombini\u2019s philosophy, it became an iconic brand in Rome\u2019s premium espresso culture, noted as the coffee favored by Pope Paul VI.</p><p>Palombini has grown alongside Rome\u2019s professional espresso culture, centered on the Ho.Re.Ca. (hotel, restaurant, caf\u00E9) channel, upholding the standards of authentic Italian espresso.</p>'],
-
-    /* FAQ 4: Shelf life */
-    ['.faq-item:nth-child(4) .faq-answer', '<p><strong>2 years</strong> from the date of manufacture. Our nitrogen-flushed aluminum packaging minimizes oxygen exposure, preserving freshness and aroma over time. Please check the exact best-by date on the sticker at the bottom of the package. After opening, store in a cool, dry place away from direct sunlight.</p>'],
-
-    /* FAQ 5: Bulk / B2B inquiries */
-    ['.faq-item:nth-child(5) .faq-answer', '<p>For bulk orders, OEM/ODM, or corporate supply inquiries, please reach out through the contacts below and we\u2019ll respond promptly.</p><p>\uD83D\uDCDE Phone: <a href="tel:01026045567">010-2604-5567</a><br/>\uD83D\uDCE7 Email: <a href="mailto:sungpavla@daum.net">sungpavla@daum.net</a></p>'],
-
-    /* FAQ 6: Volcanic soil and coffee flavor */
-    ['.faq-item:nth-child(6) .faq-answer', '<p>The basalt (volcanic) soils of Vietnam\u2019s Central Highlands are rich in minerals such as iron, magnesium, and potassium, with excellent drainage and aeration, creating an ideal environment for coffee cherries to <strong>mature slowly and uniformly</strong>.</p><p>Robusta grown in this soil is known for its <strong>full body, chocolate and nutty notes, and low acidity</strong>. The mineral content of volcanic soil contributes to the formation of flavor precursors in the bean, producing <strong>complex, deep flavor profiles</strong>.</p>'],
-
-    /* ── Contact section: person labels and details ── */
-    ['#contact .card:first-child p:nth-of-type(1)', '<span style="font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--accent);margin:0 0 4px;">Drip Bags \u00B7 Pouches \u00B7 Film</span>'],
-    ['#contact .card:first-child p:nth-of-type(2)', '<strong>Manager: Nam Woo Hyun</strong> <span style="font-size:11px;color:var(--muted);">NAM, WOO HYUN</span>'],
-    ['#contact .card:first-child p:nth-of-type(4)', '<span style="font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--accent);margin:0 0 4px;">Machinery \u00B7 Equipment \u00B7 B2B</span>'],
-    ['#contact .card:first-child p:nth-of-type(5)', '<strong>Manager: Sung Ki Yong</strong> <span style="font-size:11px;color:var(--muted);">SUNG, KI YONG</span>'],
-    ['#contact .card:first-child p:nth-of-type(7)', '<span style="font-size:13px;color:var(--muted);margin:0 0 16px;"><strong style="color:var(--text);">Smart Store</strong>: <a href="https://smartstore.naver.com/palombini" target="_blank" rel="noopener">smartstore.naver.com/palombini</a></span>'],
-    ['#contact .card:first-child .btn-outline', 'Contact Us \u2192'],
-
-    /* ── Reference links ── */
-    ['.sources li a', 'Palombini History / Pope Paul VI Reference', 0],
-    ['.sources li a', 'Palombini 1940s Origins (HoReCa)', 1],
-    ['.sources li a', 'Post-Roast Residual Silverskin Study (MDPI)', 2],
-    ['.sources li a', 'Dak Lak Basalt Soil / Coffee Quality', 3],
-    ['.sources li a', 'Vietnam Central Highlands Red Basalt Soil', 4]
-
-  ];
-  </script>
   <script src="assets/js/main.js"></script>
-
+  <script>if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('.hm video').forEach(v=>v.pause())</script>
   <!-- JSON-LD: Organization -->
   <script type="application/ld+json">
   {
@@ -1251,62 +698,53 @@
 
   <!-- JSON-LD: FAQPage -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "드립백은 어떻게 사용하나요?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "봉투를 개봉하여 드립백을 꺼낸 후, 드립백을 양쪽으로 벌려 클립을 컵에 고정하세요. 뜨거운 물 15ml를 부어 15초 뜸을 들인 후, 35ml 물을 3~4차례 나누어 부어주세요. 부드러운 맛은 85°C, 진한 맛은 92°C 온수를 사용하세요."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "99% 실버스킨 제거가 맛에 어떤 차이를 주나요?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "실버스킨(차프)에는 쓴맛과 떫은맛에 기여하는 성분이 포함되어 있습니다. PNS 팔롬비니의 Inside-Out 공정으로 실버스킨을 99% 제거하면 향이 더 또렷하게 올라오고, 뒷맛이 매끄러워지며, 원두 본연의 단맛과 바디감이 더 선명하게 느껴집니다."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Caffè Palombini는 어떤 브랜드인가요?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Caffè Palombini는 1940년대 이탈리아 로마에서 시작된 전통 로스터리입니다. 교황 바오로 6세가 즐겨 마신 커피로 알려지며 로마 프리미엄 에스프레소 문화의 상징적인 브랜드로 자리 잡았습니다."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "유통기한은 얼마나 되나요?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "제조일로부터 2년입니다. 질소 충전 알루미늄 패키징으로 산소 노출을 최소화하여 신선도와 향을 오랫동안 보호합니다. 개봉 후에는 직사광선을 피해 서늘하고 건조한 곳에 보관해 주세요."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "대량 구매 또는 B2B 문의는 어떻게 하나요?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "대량 구매, OEM/ODM, 기업 납품 등 B2B 관련 문의는 전화 010-2604-5567 또는 이메일 sungpavla@daum.net으로 연락주시면 빠르게 안내해 드립니다."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "화산 토양이 커피 맛에 어떤 영향을 주나요?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "베트남 중부고원의 현무암 화산 토양은 철, 마그네슘, 칼륨 등 미네랄이 풍부하여 커피 체리가 천천히 균일하게 성숙합니다. 이 토양에서 자란 로부스타는 묵직한 바디감, 초콜릿·견과류 풍미, 낮은 산미가 특징입니다."
-        }
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "드립백은 몇 개부터 만들 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "무지 포장지에 흑백으로 인쇄하는 방식은 100개부터 가능합니다. 컬러 인쇄 포장지는 사양에 따라 수량이 달라 문의 주시면 안내해 드립니다."
       }
-    ]
-  }
+    },
+    {
+      "@type": "Question",
+      "name": "디자인 파일이 없어도 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "로고만 보내주셔도 시안을 만들어 드립니다. 파일이 있다면 AI, PSD, PDF를 권장하고 300dpi 이상의 JPG, PNG도 가능합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "유통기한은 얼마나 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "제조일로부터 2년입니다. 질소를 채운 알루미늄 포장으로 산소 노출을 줄입니다. 정확한 날짜는 제품 포장 하단에서 확인해 주세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "드립백은 어떻게 내리나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "드립백을 벌려 컵에 걸고 뜨거운 물 15ml로 15초 뜸을 들인 뒤, 35ml씩 3~4번 나누어 부어주세요. 부드러운 맛은 85°C, 진한 맛은 92°C가 좋습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Caffè Palombini는 어떤 브랜드인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "1940년대 로마에서 Giovanni Palombini가 시작한 로스터리입니다. 교황 바오로 6세가 즐겨 마신 커피로 알려져 있으며, 호텔·레스토랑·카페와 함께 성장했습니다."
+      }
+    }
+  ]
+}
   </script>
-
   <!-- Google Translate -->
   <script>
   function googleTranslateElementInit() {
