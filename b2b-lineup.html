@@ -1,148 +1,35 @@
-<!--
-  ╔══════════════════════════════════════════════════════════════╗
-  ║  📄 FILE: b2b-lineup.html  |  📁 LOCATION: / (루트)         ║
-  ║  🌐 URL: /PNSpalombinicoffee/b2b-lineup.html               ║
-  ║  📝 B2B 상품 라인업                                          ║
-  ╚══════════════════════════════════════════════════════════════╝
--->
 <!doctype html>
 <html lang="ko">
 <head>
+  <meta charset="utf-8"/>
   <link rel="canonical" href="https://www.pnscoffee.com/b2b-lineup.html"/>
   <link rel="icon" href="/favicon.png" type="image/png">
-  <meta charset="utf-8"/>
-  <meta name="theme-color" content="#C07A3D"/>
+  <meta name="theme-color" content="#4B2C1C"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <title>B2B 상품 라인업 — PNS 팔롬비니</title>
-  <meta name="description" content="PNS 팔롬비니 B2B 상품 라인업. 드립백, 원두, 봉투 필름지, 패키징 장비 등 B2B 파트너를 위한 전체 상품을 확인하세요."/>
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.pnscoffee.com/b2b-lineup.html" />
-  <meta property="og:title" content="B2B 상품 라인업 — PNS 팔롬비니" />
-  <meta property="og:description" content="PNS 팔롬비니 B2B 상품 라인업. 드립백, 원두, 봉투 필름지, 패키징 장비 등 B2B 파트너를 위한 전체 상품을 확인하세요." />
-  <meta property="og:image" content="https://www.pnscoffee.com/assets/img/pns-logo-upscaled.png" />
+  <title>B2B 커피 상품 · 드립백·원두·봉투 대량 구매 — PNS 팔롬비니</title>
+  <meta name="description" content="맞춤 드립백, 원두와 생두, 커피 봉투와 필름지, 자동화 장비까지. 카페와 기업, 유통사를 위한 PNS 팔롬비니 B2B 상품과 제작 디자인을 확인하고 견적을 받으세요."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://www.pnscoffee.com/b2b-lineup.html"/>
+  <meta property="og:title" content="B2B 커피 상품 · 드립백·원두·봉투 대량 구매 — PNS 팔롬비니"/>
+  <meta property="og:description" content="맞춤 드립백, 원두와 생두, 커피 봉투와 필름지, 자동화 장비까지. 카페와 기업, 유통사를 위한 PNS 팔롬비니 B2B 상품과 제작 디자인을 확인하고 견적을 받으세요."/>
+  <meta property="og:image" content="https://www.pnscoffee.com/assets/img/web/scene-cafe.webp"/>
+  <meta property="og:locale" content="ko_KR"/>
+  <link rel="alternate" type="application/rss+xml" title="PNS 팔롬비니 제작 가이드" href="https://www.pnscoffee.com/rss.xml"/>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/lineup.css">
-  <style>
-    /* ── Category header (big & distinctive) ── */
-    .lineup-cat-header {
-      padding: 28px 0 20px;
-      position: relative;
-    }
-    .lineup-cat-header::after {
-      content: '';
-      display: block;
-      width: 56px; height: 3px;
-      background: var(--accent);
-      border-radius: 2px;
-      margin-top: 16px;
-    }
-    .lineup-cat-eyebrow {
-      font-size: 11px; font-weight: 800;
-      letter-spacing: .18em; text-transform: uppercase;
-      color: var(--accent); margin-bottom: 8px; display: block;
-    }
-    .lineup-cat-title {
-      font-family: var(--serif);
-      font-size: clamp(26px, 3.5vw, 38px);
-      font-weight: 600; margin: 0 0 6px;
-      line-height: 1.2; color: var(--accent2);
-    }
-    .lineup-cat-desc {
-      font-size: 14.5px; color: var(--muted);
-      margin: 0; line-height: 1.7;
-      max-width: 50ch; word-break: keep-all;
-    }
-    .lineup-cat-header { display: flex; flex-direction: column; align-items: flex-start; }
-    .lineup-cat-cta {
-      display: inline-flex; align-items: center; gap: 6px;
-      margin-top: 18px; padding: 10px 24px;
-      font-size: 13px; font-weight: 700; color: #fff;
-      background: linear-gradient(135deg, var(--accent), #d4a054);
-      border-radius: 999px; text-decoration: none;
-      letter-spacing: .02em;
-      box-shadow: 0 2px 8px rgba(192,122,61,.22);
-      transition: transform .2s, box-shadow .2s;
-    }
-    .lineup-cat-cta:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 4px 16px rgba(192,122,61,.35);
-    }
-
-    /* ── Info section (above products) ── */
-    .lineup-info-section {
-      background: var(--bg2, #f7f3ee);
-      border: 1px solid var(--line);
-      border-radius: 20px;
-      padding: 28px 28px 24px;
-      margin: 20px 0 28px;
-    }
-    .lineup-info-header {
-      display: flex; align-items: center; gap: 10px;
-      margin-bottom: 16px;
-    }
-    .lineup-info-dot {
-      width: 8px; height: 8px; border-radius: 50%;
-      background: var(--accent); flex-shrink: 0;
-    }
-    .lineup-info-title {
-      font-family: var(--serif);
-      font-size: 18px; font-weight: 600; margin: 0;
-    }
-    .lineup-info-grid {
-      display: grid; gap: 12px;
-    }
-    .lineup-info-grid-3 { grid-template-columns: repeat(3, 1fr); }
-    .lineup-info-grid-4 { grid-template-columns: repeat(4, 1fr); }
-    .lineup-info-card {
-      background: var(--card, #fff);
-      border: 1px solid var(--line);
-      border-radius: 14px; padding: 18px 16px;
-      text-align: center;
-      transition: transform .2s, box-shadow .2s;
-    }
-    .lineup-info-card:hover {
-      transform: translateY(-3px); box-shadow: var(--shadow);
-    }
-    .lineup-info-icon { font-size: 26px; margin-bottom: 8px; }
-    .lineup-info-name { font-size: 13.5px; font-weight: 700; color: var(--text); margin-bottom: 4px; }
-    .lineup-info-desc { font-size: 11.5px; color: var(--muted); line-height: 1.6; }
-    .lineup-info-cta { text-align: center; margin-top: 16px; }
-
-    /* ── Grid sub-label ── */
-    .lineup-grid-label {
-      display: flex; align-items: center; gap: 10px;
-      margin-bottom: 16px;
-      font-size: 13px; font-weight: 700;
-      color: var(--muted); letter-spacing: .04em;
-    }
-    .lineup-grid-label::after {
-      content: ''; flex: 1; height: 1px; background: var(--line);
-    }
-
-    @media (max-width: 900px) {
-      .lineup-info-grid-3 { grid-template-columns: repeat(2, 1fr); }
-      .lineup-info-grid-4 { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (max-width: 560px) {
-      .lineup-info-section { padding: 20px 18px 18px; border-radius: 14px; }
-      .lineup-info-grid-3 { grid-template-columns: 1fr 1fr; }
-      .lineup-info-grid-4 { grid-template-columns: 1fr 1fr; }
-    }
-  </style>
+  <link rel="stylesheet" href="assets/css/hm.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.pnscoffee.com/"}, {"@type": "ListItem", "position": 2, "name": "B2B 상품", "item": "https://www.pnscoffee.com/b2b-lineup.html"}]}</script>
 </head>
 <body>
-
-  <!-- ─────────── HEADER ─────────── -->
-  <header class="site-header notranslate" translate="no">
+<header class="site-header notranslate" translate="no" id="top">
     <div class="container header-inner">
-      <a class="brand" href="index.html">
+      <a class="brand" href="index.html#top" aria-label="홈으로">
         <span class="brand-mark"><img src="assets/img/web/pns-logo-upscaled.webp" alt="PNS 팔롬비니 로고"/></span>
         <span class="brand-name">PNS 팔롬비니</span>
       </a>
+
       <nav class="nav notranslate" translate="no" aria-label="주요 메뉴">
         <div class="nav-item">
           <a href="index.html#about">브랜드</a>
@@ -162,7 +49,7 @@
           </div>
         </div>
         <div class="nav-item">
-          <a href="#">제품</a>
+          <a href="index.html#products">제품</a>
           <div class="nav-dropdown">
             <a href="products/">PNS &#xD314;&#xB86C;&#xBE44;&#xB2C8; &#xC0C1;&#xD488; &#xB77C;&#xC778;&#xC5C5;</a>
             <a href="lineup.html">&#xD611;&#xB825;&#xC0AC; &#xC0C1;&#xD488; &#xB77C;&#xC778;&#xC5C5;</a>
@@ -170,7 +57,7 @@
         </div>
         <a href="custom-edition.html">드립백 OEM 주문</a>
         <a href="products/volcano-ruby.html" class="nav-volcano">볼케이노 루비</a>
-        <div class="nav-item">
+                <div class="nav-item">
           <a href="machines/">자동화 장비</a>
           <div class="nav-dropdown">
             <a href="machines/">드립백·패키징 머신 라인업</a>
@@ -178,7 +65,7 @@
             <a href="roasting-machines/">로스팅 머신 라인업</a>
           </div>
         </div>
-        <div class="nav-item">
+<div class="nav-item">
           <a href="b2b-lineup.html">B2B</a>
           <div class="nav-dropdown">
             <a href="b2b-lineup.html">B2B 상품 라인업</a>
@@ -202,268 +89,33 @@
           </div></div>
         <a href="partners.html">고객·협력사</a>
       </nav>
+
       <div class="header-actions">
+        <!-- 언어 토글 -->
         <div id="google_translate_element"></div>
         <div class="lang-toggle" role="group" aria-label="언어 선택">
           <button class="lang-btn active" data-gtlang="ko">KO</button>
           <button class="lang-btn" data-gtlang="en">EN</button>
           <button class="lang-btn" data-gtlang="zh-CN">中</button>
         </div>
-        <a class="btn btn-primary" href="https://smartstore.naver.com/palombini" target="_blank" rel="noopener">구매하기</a>
+        <!-- 인스타그램 -->
+        <a class="insta-link" href="https://www.instagram.com/palombini_eunhaeng" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a class="btn btn-primary" href="contact-drip.html">제작 문의</a>
       </div>
     </div>
   </header>
-
-  <main>
-
-    <!-- ─────────── HERO ─────────── -->
-    <section class="lineup-hero">
-      <div class="container">
-        <div class="breadcrumb">
-          <a href="index.html">홈</a><span class="breadcrumb-sep">›</span>
-          <span>B2B 상품 라인업</span>
-        </div>
-        <p class="lineup-hero-eyebrow">PNS Palombini · B2B Product Lineup</p>
-        <h1>B2B 상품 라인업</h1>
-        <p>PNS 팔롬비니의 B2B 파트너를 위한 상품을 한눈에 확인하세요.<br/>드립백, 원두, 봉투 필름지, 패키징 장비 등 전체 B2B 상품 라인업입니다.</p>
-      </div>
-    </section>
-
-    <!-- ─────────── POPUP MODAL ─────────── -->
-    <div class="lc-modal-overlay" id="lcOverlay" role="dialog" aria-modal="true" aria-label="상품 상세">
-      <div class="lc-modal" id="lcModal">
-        <button class="lc-modal-close" id="lcClose" aria-label="닫기">✕</button>
-        <div class="lc-modal-img-wrap">
-          <img id="lcModalImg" src="" alt=""/>
-        </div>
-        <div class="lc-modal-body">
-          <div class="lc-modal-company" id="lcModalCompany"></div>
-          <p class="lc-modal-name" id="lcModalName"></p>
-          <p class="lc-modal-sub"  id="lcModalSub"></p>
-          <div class="lc-modal-btns">
-            <button class="lc-modal-btn lc-modal-btn-store"   id="lcStoreBtn">스토어 바로가기 →</button>
-            <a      class="lc-modal-btn lc-modal-btn-contact" href="contact.html">대량 구매 문의 →</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- ─────────── PRODUCTS ─────────── -->
-    <section class="lineup-section">
-      <div class="container">
-
-        <!-- 필터 탭 -->
-        <div class="lineup-tabs">
-          <button class="tab-btn active" data-filter="all">전체</button>
-          <button class="tab-btn" data-filter="drip">드립백 커피</button>
-          <button class="tab-btn" data-filter="bean">원두·생두</button>
-          <button class="tab-btn" data-filter="film">봉투·필름지</button>
-          <span class="lineup-count" id="lineup-count"></span>
-        </div>
-
-        <!-- ══ 드립백 커피 ══ -->
-        <div class="lineup-group" data-group="drip">
-          <div class="lineup-cat-header">
-            <span class="lineup-cat-eyebrow">Drip Bag Coffee</span>
-            <h2 class="lineup-cat-title">드립백 커피</h2>
-            <p class="lineup-cat-desc">맞춤 디자인과 프리미엄 원두로 만드는 B2B 드립백 커피</p>
-            <a class="lineup-cat-cta" href="contact-drip.html">B2B 드립백 문의하기 →</a>
-          </div>
-
-          <div class="lineup-info-section">
-            <div class="lineup-info-header">
-              <span class="lineup-info-dot"></span>
-              <h3 class="lineup-info-title">이런 분들이 주문하세요</h3>
-            </div>
-            <div class="lineup-info-grid lineup-info-grid-3">
-              <div class="lineup-info-card">
-
-                <div class="lineup-info-name">결혼 답례품</div>
-                <div class="lineup-info-desc">웨딩 사진, 이름, 날짜를 담은 세상에 하나뿐인 커피 선물</div>
-              </div>
-              <div class="lineup-info-card">
-
-                <div class="lineup-info-name">기업 선물·판촉품</div>
-                <div class="lineup-info-desc">회사 로고가 인쇄된 프리미엄 커피 선물세트</div>
-              </div>
-              <div class="lineup-info-card">
-
-                <div class="lineup-info-name">카페 PB 상품</div>
-                <div class="lineup-info-desc">카페 브랜드 아이덴티티를 담은 자체 드립백 라인업</div>
-              </div>
-              <div class="lineup-info-card">
-
-                <div class="lineup-info-name">생일·기념일</div>
-                <div class="lineup-info-desc">특별한 날을 기억하는 커스텀 커피 선물</div>
-              </div>
-              <div class="lineup-info-card">
-
-                <div class="lineup-info-name">팝업 스토어 굿즈</div>
-                <div class="lineup-info-desc">브랜드 세계관을 담은 한정판 커피 굿즈</div>
-              </div>
-              <div class="lineup-info-card">
-
-                <div class="lineup-info-name">콜라보·IP 에디션</div>
-                <div class="lineup-info-desc">캐릭터, 아티스트 협업 한정판 패키지</div>
-              </div>
-            </div>
-            <div class="lineup-info-cta">
-              <a class="btn btn-primary" href="custom-edition.html" style="color:#fff !important">나만의 드립백 제작 →</a>
-            </div>
-          </div>
-
-          <div class="lineup-grid-label">샘플 디자인</div>
-          <div class="lineup-grid-wrap" id="drip-grid-wrap">
-            <div class="lineup-grid" id="drip-grid"><!-- JS 렌더링 --></div>
-          </div>
-          <button class="lineup-toggle-btn" data-wrap="drip-grid-wrap" data-mode="loadmore">더 보기 ∨</button>
-        </div>
-
-        <!-- ══ 원두·생두 ══ -->
-        <div class="lineup-group" data-group="bean">
-          <div class="lineup-cat-header">
-            <span class="lineup-cat-eyebrow">Beans &amp; Green Beans</span>
-            <h2 class="lineup-cat-title">원두·생두</h2>
-            <p class="lineup-cat-desc">산지 직송 생두부터 맞춤 로스팅 원두까지, B2B 대량 공급</p>
-            <a class="lineup-cat-cta" href="contact-bean.html">B2B 생두 원두 문의하기 →</a>
-          </div>
-
-          <div class="lineup-info-section">
-            <div class="lineup-info-header">
-              <span class="lineup-info-dot"></span>
-              <h3 class="lineup-info-title">다양한 B2B 납품 채널</h3>
-            </div>
-            <div class="lineup-info-grid lineup-info-grid-4">
-              <div class="lineup-info-card">
-
-                <div class="lineup-info-name">가공 공장</div>
-                <div class="lineup-info-desc">로스팅 공장, 음료 공장, 콜드브루 공장, 드립백 공장 등</div>
-              </div>
-              <div class="lineup-info-card">
-
-                <div class="lineup-info-name">백화점</div>
-                <div class="lineup-info-desc">캡슐, 파드, 콜드브루, 원두, 드립백, 커피 음료, 동결건조 등</div>
-              </div>
-              <div class="lineup-info-card">
-
-                <div class="lineup-info-name">편의점</div>
-                <div class="lineup-info-desc">커피 OEM, 아이스크림, 빵, 동결 건조, 드립백, 커피 자판기 등</div>
-              </div>
-              <div class="lineup-info-card">
-
-                <div class="lineup-info-name">유통 매장</div>
-                <div class="lineup-info-desc">커피 재료상, 11번가, 쿠팡, G마켓, 노브랜드 등</div>
-              </div>
-              <div class="lineup-info-card">
-
-                <div class="lineup-info-name">중규모 마트</div>
-                <div class="lineup-info-desc">홈플러스 익스프레스, e마트 익스프레스 등</div>
-              </div>
-              <div class="lineup-info-card">
-
-                <div class="lineup-info-name">프랜차이즈</div>
-                <div class="lineup-info-desc">스타벅스, 투썸플레이스, 더 벤티, 메가커피, 빽다방 등</div>
-              </div>
-              <div class="lineup-info-card">
-
-                <div class="lineup-info-name">개인 커피숍</div>
-                <div class="lineup-info-desc">지역 소형 카페, 소형 배달업체 등</div>
-              </div>
-              <div class="lineup-info-card">
-
-                <div class="lineup-info-name">인터넷 쇼핑몰</div>
-                <div class="lineup-info-desc">개인 쇼핑몰 및 소규모 쇼핑몰</div>
-              </div>
-            </div>
-            <div class="lineup-info-cta">
-              <a class="btn btn-primary" href="b2b-bean.html" style="color:#fff !important">생두 원두 대량 주문 →</a>
-            </div>
-          </div>
-
-          <div class="lineup-grid-label">상품 목록</div>
-          <div class="lineup-grid-wrap" id="bean-grid-wrap">
-            <div class="lineup-grid" id="bean-grid"><!-- JS 렌더링 --></div>
-          </div>
-          <button class="lineup-toggle-btn" data-wrap="bean-grid-wrap" data-mode="loadmore">더 보기 ∨</button>
-        </div>
-
-        <!-- ══ 봉투·필름지 ══ -->
-        <div class="lineup-group" data-group="film">
-          <div class="lineup-cat-header">
-            <span class="lineup-cat-eyebrow">Pouch &amp; Film</span>
-            <h2 class="lineup-cat-title">봉투·필름지</h2>
-            <p class="lineup-cat-desc">브랜드를 완성하는 맞춤형 포장재 솔루션</p>
-            <a class="lineup-cat-cta" href="contact.html">B2B 봉투 필름지 문의하기 →</a>
-          </div>
-
-          <div class="lineup-info-section">
-            <div class="lineup-info-header">
-              <span class="lineup-info-dot"></span>
-              <h3 class="lineup-info-title">이런 분들이 주문하세요</h3>
-            </div>
-            <div class="lineup-info-grid lineup-info-grid-3">
-              <div class="lineup-info-card">
-
-                <div class="lineup-info-name">커피 로스터리</div>
-                <div class="lineup-info-desc">자체 브랜드 원두 봉투로 프리미엄 이미지 구축</div>
-              </div>
-              <div class="lineup-info-card">
-
-                <div class="lineup-info-name">카페 · 프랜차이즈</div>
-                <div class="lineup-info-desc">매장 아이덴티티를 담은 통일된 패키지</div>
-              </div>
-              <div class="lineup-info-card">
-
-                <div class="lineup-info-name">식품 제조사</div>
-                <div class="lineup-info-desc">OEM/ODM 포장재 대량 생산</div>
-              </div>
-              <div class="lineup-info-card">
-
-                <div class="lineup-info-name">온라인 셀러</div>
-                <div class="lineup-info-desc">스마트스토어, 쿠팡 등 이커머스 출시용</div>
-              </div>
-              <div class="lineup-info-card">
-
-                <div class="lineup-info-name">팝업 · 마켓</div>
-                <div class="lineup-info-desc">한정판 굿즈용 소량 커스텀 패키지</div>
-              </div>
-              <div class="lineup-info-card">
-
-                <div class="lineup-info-name">유통 · 납품사</div>
-                <div class="lineup-info-desc">거래처 브랜드에 맞춘 패키지 제작</div>
-              </div>
-            </div>
-            <div class="lineup-info-cta">
-              <a class="btn btn-primary" href="film-custom.html" style="color:#fff !important">봉투 필름지 맞춤 주문 →</a>
-            </div>
-          </div>
-
-          <div class="lineup-grid-label">샘플 디자인</div>
-          <div class="lineup-grid-wrap" id="film-grid-wrap">
-            <div class="lineup-grid" id="film-grid"><!-- JS 렌더링 --></div>
-          </div>
-          <button class="lineup-toggle-btn" data-wrap="film-grid-wrap" data-mode="loadmore">더 보기 ∨</button>
-        </div>
-
-
-        <!-- B2B CTA -->
-        <div class="card" style="padding:28px 32px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:8px;">
-          <div>
-            <p style="font-family:var(--serif);font-size:17px;font-weight:600;margin:0 0 6px;">B2B 파트너십 · 대량 구매 문의</p>
-            <p style="font-size:14px;color:var(--muted);margin:0;word-break:keep-all;">OEM/ODM, 대량 구매, 장비 도입 등 B2B 관련 문의는 아래 채널로 연락해 주세요.</p>
-          </div>
-          <div style="display:flex;gap:10px;flex-shrink:0;flex-wrap:wrap;">
-            <a class="btn btn-primary" href="contact.html" style="color:#fff !important">문의하기 →</a>
-            <a class="btn btn-ghost" href="machines/">패키징 머신 보기</a>
-          </div>
-        </div>
-
-      </div>
-    </section>
-  </main>
-
-  <!-- ─────────── FOOTER ─────────── -->
-  <footer class="site-footer">
+<main class="hm">
+<section class="hm-top"><div class="w"><nav class="crumb" aria-label="현재 위치"><a href="index.html">홈</a> › <span>B2B 상품</span></nav><div class="g"><div><h1>B2B 상품<small>드립백 · 원두와 생두 · 봉투와 필름지</small></h1><p class="d">브랜드를 준비하는 카페부터 납품처를 찾는 유통사까지, 필요한 것만 골라 주문하실 수 있습니다.</p><div class="hm-acts"><a class="hm-btn" href="contact.html">대량 구매 문의</a></div></div><img src="assets/img/web/scene-cafe.webp" alt="카페 테이블에 놓인 맞춤 제작 드립백 (연출 이미지)" width="1536" height="1024" class="ph" fetchpriority="high"></div></div></section><nav class="hm-jump" aria-label="상품 종류"><div class="w"><a href="#drip">드립백 커피</a><a href="#bean">원두·생두</a><a href="#film">봉투·필름지</a><a href="#equip">자동화 장비</a></div></nav><section class="hm-sec" id="drip"><div class="w"><h2>드립백 커피</h2><p class="lead">로고, 사진, 이름을 인쇄한 드립백을 만들어 납품합니다. 사진을 누르면 크게 볼 수 있습니다.</p><div class="hm-gal" id="drip-grid"></div><button class="hm-more" data-more="drip-grid" type="button">디자인 더 보기</button><table class="hm-tbl"><tbody><tr><th scope="row">결혼 답례품</th><td><a class="hm-link" href="drip-bag-wedding.html">웨딩 사진과 이름, 날짜를 담은 커피 선물</a></td></tr><tr><th scope="row">기업 선물·판촉품</th><td><a class="hm-link" href="drip-bag-corporate.html">회사 로고를 인쇄한 커피 선물세트</a></td></tr><tr><th scope="row">카페 자체 상품</th><td><a class="hm-link" href="drip-bag-cafe-pb.html">카페 이름으로 판매하는 드립백</a></td></tr><tr><th scope="row">생일·기념일</th><td>특별한 날을 기억하는 맞춤 커피 선물</td></tr><tr><th scope="row">팝업스토어 굿즈</th><td>브랜드 이야기를 담은 한정판 커피</td></tr><tr><th scope="row">콜라보 한정판</th><td>캐릭터, 아티스트와 함께 만드는 한정판 포장</td></tr></tbody></table><p class="hm-acts" style="margin-top:32px"><a class="hm-btn" href="contact-drip.html">드립백 견적 문의</a><a class="hm-link" href="custom-edition.html">드립백 OEM 주문 안내</a></p></div></section><section class="hm-sec pale" id="bean"><div class="w"><h2>원두·생두</h2><p class="lead">베트남 화산지대에서 들여온 생두와 직접 볶은 원두를 공급합니다.</p><ul class="hm-mg" id="bean-grid"></ul><h3 style="margin-top:64px">다양한 B2B 납품 채널</h3><table class="hm-tbl"><tbody><tr><th scope="row">가공 공장</th><td>로스팅 공장, 음료 공장, 콜드브루 공장, 드립백 공장 등</td></tr><tr><th scope="row">백화점</th><td>캡슐, 파드, 콜드브루, 원두, 드립백, 커피 음료, 동결건조 등</td></tr><tr><th scope="row">편의점</th><td>커피 OEM, 아이스크림, 빵, 동결건조, 드립백, 커피 자판기 등</td></tr><tr><th scope="row">유통 매장</th><td>커피 재료상, 11번가, 쿠팡, G마켓, 노브랜드 등</td></tr><tr><th scope="row">중규모 마트</th><td>홈플러스 익스프레스, e마트 익스프레스 등</td></tr><tr><th scope="row">프랜차이즈</th><td>스타벅스, 투썸플레이스, 더 벤티, 메가커피, 빽다방 등</td></tr><tr><th scope="row">개인 커피숍</th><td>지역 소형 카페, 소형 배달업체 등</td></tr><tr><th scope="row">인터넷 쇼핑몰</th><td>개인 쇼핑몰 및 소규모 쇼핑몰</td></tr></tbody></table><p class="hm-acts" style="margin-top:32px"><a class="hm-btn" href="contact-bean.html">원두·생두 견적 문의</a><a class="hm-link" href="b2b-bean.html">생두·원두 대량 주문 안내</a></p></div></section><section class="hm-sec" id="film"><div class="w"><h2>봉투·필름지</h2><p class="lead">원두 봉투와 드립백 외포장 필름을 브랜드 디자인으로 제작합니다.</p><div class="hm-gal" id="film-grid"></div><button class="hm-more" data-more="film-grid" type="button">디자인 더 보기</button><table class="hm-tbl"><tbody><tr><th scope="row">커피 로스터리</th><td>자체 브랜드 원두 봉투</td></tr><tr><th scope="row">카페·프랜차이즈</th><td>매장 분위기에 맞춰 통일한 포장</td></tr><tr><th scope="row">식품 제조사</th><td>OEM/ODM 포장재 대량 생산</td></tr><tr><th scope="row">온라인 판매자</th><td>스마트스토어, 쿠팡 판매용 포장</td></tr><tr><th scope="row">팝업·마켓</th><td>한정판 굿즈용 소량 포장</td></tr><tr><th scope="row">유통·납품사</th><td>거래처 브랜드에 맞춘 포장</td></tr></tbody></table><p class="hm-acts" style="margin-top:32px"><a class="hm-btn" href="contact.html">봉투·필름지 견적 문의</a><a class="hm-link" href="film-custom.html">봉투·필름지 맞춤 주문 안내</a></p></div></section><section class="hm-mach" id="equip"><div class="w"><div class="top"><h2>자동화 장비</h2><p>직접 생산을 준비하신다면 포장기, 로스팅 머신, 선별기 도입도 상담해 드립니다.</p></div><div class="hm-mlist"><a href="machines/"><div class="m"><video src="assets/video/home-packaging.mp4" poster="assets/img/home/packaging-poster.webp" muted loop playsinline preload="none" data-play aria-label="드립백 포장기 작동 영상"></video></div><h3>패키징 머신</h3><p>드립백, 티백, 분말, 원두, 캡슐 27종</p></a><a href="sorting-machines/">
+            <div class="m"><img class="fit" src="assets/img/home/sorter.webp" alt="Anysort 원두 선별기" loading="lazy"/></div>
+            <h3>선별기</h3><p>결점두와 이물을 골라내는 Anysort 광학 선별기</p>
+          </a><a href="roasting-machines/">
+            <div class="m"><img src="assets/img/home/roaster.webp" alt="YOSHAN 산업용 로스터" loading="lazy"/></div>
+            <h3>로스팅 머신</h3><p>배치 15kg부터 360kg까지, YOSHAN SD Pro</p>
+          </a></div></div></section><section class="hm-ct" id="contact"><div class="w"><h2>여러 품목을 함께 문의하셔도 됩니다</h2><p style="margin-top:14px">드립백, 원두, 포장재를 한 번에 준비하면 일정과 견적을 묶어서 안내해 드립니다.</p><a class="hm-btn" href="contact.html" style="background:#fff;color:#2B1D14;margin-top:28px">대량 구매 문의</a> <a class="hm-link" href="tel:010-2604-5567" style="margin-left:20px">010-2604-5567</a></div></section><dialog class="hm-dlg" id="dlg" aria-label="디자인 크게 보기"><img alt=""><button type="button" class="p">이전</button><button type="button" class="n">다음</button><button type="button" class="x">닫기</button></dialog>
+</main>
+<footer class="site-footer">
       <div class="container">
         <div class="footer-sitemap">
           <div class="footer-col">
@@ -503,61 +155,38 @@
         </div>
         <div class="footer-bottom">
           <p>© <span id="year"></span> PNS 팔롬비니. All rights reserved.</p>
-          <p class="footer-sub">원두에서 패키지까지 · Caffè Palombini Heritage · Volcano Ruby · Custom Drip Bag · Packaging Machines</p>
+          <p class="footer-sub" data-i18n="footer-sub">원두에서 패키지까지 · Caffè Palombini Heritage · Volcano Ruby · Custom Drip Bag · Packaging Machines</p>
         </div>
       </div>
     </footer>
-
-  <script src="assets/data/b2b-products.js"></script>
-  <script src="assets/js/lineup.js"></script>
-  <script>
-  document.addEventListener('DOMContentLoaded', function() {
-    var co = 'PNS 팔롬비니';
-    var sets = [
-      { data: B2B_DRIP,  grid: 'drip-grid',  group: 'drip' },
-      { data: B2B_BEAN,  grid: 'bean-grid',  group: 'bean' },
-      { data: B2B_FILM,  grid: 'film-grid',  group: 'film' }
-    ];
-    sets.forEach(function(s) {
-      if (s.data.length) {
-        renderProducts(s.data, co, null, document.getElementById(s.grid));
-      } else {
-        var grp = document.querySelector('.lineup-group[data-group="' + s.group + '"]');
-        if (grp) grp.style.display = 'none';
-        var tab = document.querySelector('.tab-btn[data-filter="' + s.group + '"]');
-        if (tab) tab.style.display = 'none';
-      }
-    });
-    var countEl = document.getElementById('lineup-count');
-    if (countEl) countEl.textContent = '총 ' + document.querySelectorAll('.lineup-card').length + '개 상품';
-    /* 렌더링 후 2줄씩 더 보기 초기화 (레이아웃 완료 후 행 높이 측정) */
-    setTimeout(function() {
-      document.querySelectorAll('.lineup-grid-wrap').forEach(function(wrap) {
-        if (window.initLoadMoreWrap) window.initLoadMoreWrap(wrap);
-      });
-    }, 100);
-  });
-  </script>
-  <script src="assets/js/main.js"></script>
-
-  <button class="scroll-top" id="scrollTopBtn" aria-label="맨 위로 이동" title="맨 위로">
-  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
-       fill="none" stroke="currentColor" stroke-width="2.5"
-       stroke-linecap="round" stroke-linejoin="round">
-    <polyline points="18 15 12 9 6 15"/>
-  </svg>
-</button>
-
-  <!-- Google Translate -->
-  <script>
-  function googleTranslateElementInit() {
-    new google.translate.TranslateElement({
-      pageLanguage: 'ko',
-      includedLanguages: 'en,zh-CN,zh-TW,ja,vi',
-      autoDisplay: false
-    }, 'google_translate_element');
-  }
-  </script>
+<script src="assets/js/main.js"></script>
+<script src="assets/data/b2b-products.js"></script>
+<script>
+(function(){const E=(t,o)=>Object.assign(document.createElement(t),o),d=document.getElementById('dlg'),im=d.querySelector('img');let L=[],i=0;
+const pic=p=>E('img',{src:p.img,alt:p.name,loading:'lazy'});
+function show(k){i=(k+L.length)%L.length;im.src=L[i].img;im.alt=L[i].name;if(!d.open)d.showModal()}
+function gal(id,data){const g=document.getElementById(id),m=document.querySelector('[data-more='+id+']');
+ data.forEach((p,k)=>{let b;if(p.url!=='#'){b=E('a',{href:p.url,target:'_blank',rel:'noopener'})}else{b=E('button',{type:'button'});b.onclick=()=>{L=data;show(k)}}b.hidden=k>=10;b.append(pic(p));g.append(b)});
+ m.hidden=data.length<=10;m.onclick=()=>{[...g.children].forEach(x=>x.hidden=false);m.hidden=true}}
+gal('drip-grid',B2B_DRIP);gal('film-grid',B2B_FILM);
+B2B_BEAN.forEach(p=>{const l=E('li'),a=p.url!=='#'?E('a',{href:p.url,target:'_blank',rel:'noopener'}):E('a',{href:'contact-bean.html'});
+ a.append(pic(p),E('h3',{textContent:p.name}),E('p',{className:'s',textContent:typeof p.price==='number'?p.price.toLocaleString()+'원':(p.price||'')}));l.append(a);document.getElementById('bean-grid').append(l)});
+d.querySelector('.p').onclick=()=>show(i-1);d.querySelector('.n').onclick=()=>show(i+1);d.querySelector('.x').onclick=()=>d.close();
+d.onclick=e=>{if(e.target===d)d.close()};d.onkeydown=e=>{if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)}})();
+</script>
+<script>
+(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('[data-play]').forEach(v=>v.controls=true);return}
+const o=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting?x.target.play().catch(()=>{}):x.target.pause()),{rootMargin:'100px'});document.querySelectorAll('[data-play]').forEach(v=>o.observe(v))})();
+</script>
+<script>
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+      pageLanguage: 'ko',
+      includedLanguages: 'en,zh-CN,zh-TW,ja,vi',
+      autoDisplay: false
+    }, 'google_translate_element');
+  }
+  </script>
   <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>

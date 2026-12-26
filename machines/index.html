@@ -1,309 +1,42 @@
-﻿<!--
-  ╔══════════════════════════════════════════════════════════════╗
-  ║  📄 FILE: index.html  |  📁 LOCATION: /machines/            ║
-  ║  🌐 URL: /PNSpalombinicoffee/machines/  |  머신 목록         ║
-  ╚══════════════════════════════════════════════════════════════╝
--->
 <!doctype html>
 <html lang="ko">
 <head>
   <meta charset="utf-8"/>
   <link rel="canonical" href="https://www.pnscoffee.com/machines/"/>
   <link rel="icon" href="/favicon.png" type="image/png">
-  <meta name="theme-color" content="#C07A3D"/>
+  <meta name="theme-color" content="#4B2C1C"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="description" content="드립백·티백·파우더·캡슐·카톤 MDP 패키징 머신 27종. 소규모 스타트업부터 대량 양산까지."/>
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.pnscoffee.com/machines/" />
-  <meta property="og:title" content="패키징 머신 전체 라인업 — PNS 팔롬비니" />
-  <meta property="og:description" content="드립백·티백·파우더·캡슐·카톤 MDP 패키징 머신 27종. 소규모 스타트업부터 대량 양산까지." />
-  <meta property="og:image" content="https://www.pnscoffee.com/assets/img/pns-logo-upscaled.png" />
-  <title>패키징 머신 전체 라인업 — PNS 팔롬비니</title>
+  <title>드립백 포장기 · 티백 · 원두 · 캡슐 패키징 머신 27종 — PNS 팔롬비니</title>
+  <meta name="description" content="드립백 포장기, 피라미드 티백 포장기, 분말·액체 포장기, 원두 파우치 포장기, 커피 캡슐 충전기까지 MDP 패키징 머신 27종의 속도와 사양을 비교하고 도입 상담을 받으세요. MDP 국내 공식 파트너사 PNS 팔롬비니."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://www.pnscoffee.com/machines/"/>
+  <meta property="og:title" content="드립백 포장기 · 티백 · 원두 · 캡슐 패키징 머신 27종 — PNS 팔롬비니"/>
+  <meta property="og:description" content="드립백 포장기, 피라미드 티백 포장기, 분말·액체 포장기, 원두 파우치 포장기, 커피 캡슐 충전기까지 MDP 패키징 머신 27종의 속도와 사양을 비교하고 도입 상담을 받으세요. MDP 국내 공식 파트너사 PNS 팔롬비니."/>
+  <meta property="og:image" content="https://www.pnscoffee.com/assets/img/web/oem-fg70-poster.webp"/>
+  <meta property="og:locale" content="ko_KR"/>
+  <link rel="alternate" type="application/rss+xml" title="PNS 팔롬비니 제작 가이드" href="https://www.pnscoffee.com/rss.xml"/>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/style.css">
-  <style>
-    /* ── PARTNER BANNER ── */
-    .partner-banner {
-      background: linear-gradient(135deg, #faf8f5 0%, #f0ebe1 100%);
-      border-top: 3px solid var(--accent);
-      border-bottom: 1px solid var(--line);
-      padding: 28px 0;
-    }
-    .partner-inner {
-      display: flex;
-      align-items: center;
-      gap: 32px;
-      flex-wrap: wrap;
-    }
-    .partner-logos {
-      display: flex;
-      align-items: center;
-      gap: 18px;
-      flex-shrink: 0;
-    }
-    .partner-logo-pns {
-      height: 48px;
-      width: auto;
-      display: block;
-    }
-    .partner-times {
-      font-size: 1.4rem;
-      font-weight: 200;
-      color: var(--muted);
-      line-height: 1;
-    }
-    .partner-logo-mdp-img {
-      height: 42px;
-      width: auto;
-      display: block;
-      object-fit: contain;
-    }
-    .mdp-sub {
-      font-size: 0.55rem;
-      font-weight: 700;
-      letter-spacing: 3.5px;
-      color: #D94530;
-      opacity: 0.75;
-      text-transform: uppercase;
-    }
-    .partner-divider {
-      width: 1px;
-      height: 64px;
-      background: var(--line);
-      flex-shrink: 0;
-    }
-    .partner-info {
-      flex: 1;
-      min-width: 220px;
-    }
-    .partner-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: rgba(192,122,61,.1);
-      border: 1px solid rgba(192,122,61,.3);
-      color: var(--accent);
-      font-size: 0.7rem;
-      font-weight: 800;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      padding: 4px 10px;
-      border-radius: 4px;
-      margin-bottom: 10px;
-    }
-    .partner-title {
-      font-size: 1rem;
-      font-weight: 700;
-      color: var(--accent2);
-      margin: 0 0 7px;
-      line-height: 1.3;
-    }
-    .partner-desc {
-      font-size: 0.82rem;
-      color: var(--muted);
-      line-height: 1.75;
-      margin: 0 0 12px;
-      word-break: keep-all;
-    }
-    .partner-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-    .partner-pill {
-      font-size: 0.72rem;
-      font-weight: 600;
-      color: var(--accent2);
-      background: rgba(192,122,61,.08);
-      border: 1px solid rgba(192,122,61,.18);
-      padding: 4px 12px;
-      border-radius: 999px;
-    }
-    @media (max-width: 768px) {
-      .partner-divider { display: none; }
-      .partner-inner { gap: 18px; }
-      .partner-logo-pns { height: 38px; }
-      .mdp-wordmark { font-size: 1.3rem; }
-    }
-    /* ── ACCESSORIES GRID ── */
-    .acc-grid {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 16px;
-    }
-    @media (max-width: 900px) {
-      .acc-grid { grid-template-columns: repeat(2, 1fr); }
-      .acc-card--wide { grid-column: span 2; }
-    }
-    .acc-card {
-      background: var(--card);
-      border-radius: 12px;
-      overflow: hidden;
-      border: 1px solid var(--line);
-      box-shadow: var(--shadow2);
-    }
-    .acc-img-wrap {
-      aspect-ratio: 1 / 1;
-      overflow: hidden;
-      background: #f5f0eb;
-    }
-    .acc-img-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-    .acc-body {
-      padding: 12px 14px 14px;
-    }
-    .acc-name {
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: var(--accent2);
-      margin: 0 0 3px;
-    }
-    .acc-en {
-      font-size: 0.75rem;
-      color: var(--muted);
-      margin: 0;
-      line-height: 1.4;
-    }
-    .table-group-header td {
-      background: rgba(192,122,61,.12);
-      font-weight: 700;
-      font-size: 13px;
-      letter-spacing: .5px;
-      padding: 10px 16px !important;
-      border-top: 2px solid var(--accent);
-      color: var(--accent2);
-    }
-    /* ── VIDEO CARDS ── */
-    .videos-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 28px;
-      margin-top: 24px;
-    }
-    .video-card {
-      background: var(--card);
-      border-radius: 16px;
-      overflow: hidden;
-      border: 1px solid var(--line);
-      box-shadow: var(--shadow2);
-      transition: transform .25s, box-shadow .25s;
-    }
-    .video-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 12px 36px rgba(0,0,0,0.12);
-    }
-    .video-card video {
-      width: 100%;
-      display: block;
-      aspect-ratio: 16/9;
-      object-fit: cover;
-      background: #000;
-    }
-    .video-card-body {
-      padding: 22px 24px 26px;
-    }
-    .video-card-body .video-num {
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 2px;
-      color: var(--accent);
-      margin-bottom: 6px;
-    }
-    .video-card-body h3 {
-      font-family: var(--serif);
-      font-size: 1.1rem;
-      color: var(--accent2);
-      margin: 0 0 12px;
-    }
-    .video-card-body p {
-      font-size: 0.88rem;
-      color: var(--muted);
-      line-height: 1.75;
-      margin: 0 0 8px;
-    }
-    /* EN text hidden by default (Korean first) */
-    .video-card-body .en-title,
-    .video-card-body .en-desc { display: none; }
-    .video-card-body .en-title {
-      font-size: 0.8rem;
-      color: var(--muted);
-      margin: 0 0 12px;
-      letter-spacing: 0.5px;
-    }
-    .video-card-body .en-desc {
-      font-size: 0.8rem;
-      color: var(--muted);
-      line-height: 1.65;
-      margin: 0;
-      border-top: 1px solid var(--line);
-      padding-top: 10px;
-      margin-top: 8px;
-      opacity: .7;
-    }
-
-    /* Language toggle: EN mode shows English, hides Korean */
-    html[lang="en"] .video-card-body > h3,
-    html[lang="en"] .video-card-body > p:not(.video-num):not(.en-title):not(.en-desc) { display: none; }
-    html[lang="en"] .en-title,
-    html[lang="en"] .en-desc { display: block; }
-
-    /* ── INQUIRY BOX (matches /sorting-machines/ style) ── */
-    .lineup-inquiry-box {
-      margin-top: 36px;
-      background: #fff; border: 2px dashed var(--accent);
-      border-radius: 16px; padding: 26px 32px;
-      display: flex; gap: 22px; align-items: center; flex-wrap: wrap;
-    }
-    .lineup-inquiry-icon {
-      flex-shrink: 0; width: 56px; height: 56px;
-      background: rgba(192,122,61,.12); border-radius: 14px;
-      display: flex; align-items: center; justify-content: center;
-      font-size: 28px;
-    }
-    .lineup-inquiry-text { flex: 1; min-width: 220px; }
-    .lineup-inquiry-text h4 {
-      font-family: var(--serif); font-size: 1.1rem;
-      color: var(--accent2); margin: 0 0 4px;
-    }
-    .lineup-inquiry-text p {
-      font-size: 13px; color: var(--muted); margin: 0; line-height: 1.7;
-      word-break: keep-all;
-    }
-
-    /* ── DARK CTA (matches /sorting-machines/ style) ── */
-    .machines-cta {
-      background: linear-gradient(160deg, #1a1208 0%, #2e1f10 100%);
-      color: #fff; padding: 48px 0; text-align: center;
-    }
-    .machines-cta h3 {
-      font-family: var(--serif); font-size: clamp(20px, 2.6vw, 28px);
-      color: #fff; margin: 0 0 10px;
-    }
-    .machines-cta p {
-      font-size: 14px; color: rgba(255,255,255,.65);
-      max-width: 620px; margin: 0 auto 24px; line-height: 1.8;
-      word-break: keep-all;
-    }
-    .machines-cta-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
-  </style>
+  <link rel="stylesheet" href="../assets/css/hm.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "패키징 머신 27종", "numberOfItems": 27, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MD-181 드립백 포장기 (입문형)", "url": "https://www.pnscoffee.com/machines/md-181.html"}, {"@type": "ListItem", "position": 2, "name": "FG-60 드립백 자동 포장기 (중급형)", "url": "https://www.pnscoffee.com/machines/fg-60.html"}, {"@type": "ListItem", "position": 3, "name": "FG-70 드립백 자동 포장기 (최상위 모델)", "url": "https://www.pnscoffee.com/machines/fg-70.html"}, {"@type": "ListItem", "position": 4, "name": "MD-F11 드립백 내포장기", "url": "https://www.pnscoffee.com/machines/md-f11.html"}, {"@type": "ListItem", "position": 5, "name": "MD-160-06 피라미드 티백 포장기", "url": "https://www.pnscoffee.com/machines/md-160-06.html"}, {"@type": "ListItem", "position": 6, "name": "MD-160-06S 피라미드 티백 외포장 일체형 포장기", "url": "https://www.pnscoffee.com/machines/md-160-06s.html"}, {"@type": "ListItem", "position": 7, "name": "MD-160S-06 수동 투입 컨베이어형 피라미드 티백 포장기", "url": "https://www.pnscoffee.com/machines/md-160s-06.html"}, {"@type": "ListItem", "position": 8, "name": "MD-LX12 고속 피라미드 티백 포장기", "url": "https://www.pnscoffee.com/machines/md-lx12.html"}, {"@type": "ListItem", "position": 9, "name": "MD-FT100 티백 실·라벨 부착기", "url": "https://www.pnscoffee.com/machines/md-ft100.html"}, {"@type": "ListItem", "position": 10, "name": "MD-DC16-06 6헤드 저울 과립 포장기", "url": "https://www.pnscoffee.com/machines/md-dc16-06.html"}, {"@type": "ListItem", "position": 11, "name": "MD-50F 초음파 실링 분말 포장기", "url": "https://www.pnscoffee.com/machines/md-50f.html"}, {"@type": "ListItem", "position": 12, "name": "MD-300F 분말 포장기", "url": "https://www.pnscoffee.com/machines/md-300f.html"}, {"@type": "ListItem", "position": 13, "name": "MD-420K 과립 자동 포장기", "url": "https://www.pnscoffee.com/machines/md-420k.html"}, {"@type": "ListItem", "position": 14, "name": "MD-300K 과립 포장기", "url": "https://www.pnscoffee.com/machines/md-300k.html"}, {"@type": "ListItem", "position": 15, "name": "MD-420F 분말 자동 포장기", "url": "https://www.pnscoffee.com/machines/md-420f.html"}, {"@type": "ListItem", "position": 16, "name": "MD-60F 왕복식 라운드백 분말 포장기", "url": "https://www.pnscoffee.com/machines/md-60f.html"}, {"@type": "ListItem", "position": 17, "name": "MD-60Y 왕복식 액체 포장기", "url": "https://www.pnscoffee.com/machines/md-60y.html"}, {"@type": "ListItem", "position": 18, "name": "MD-300Y 액체 포장기", "url": "https://www.pnscoffee.com/machines/md-300y.html"}, {"@type": "ListItem", "position": 19, "name": "MD-420Y 액체 자동 포장기", "url": "https://www.pnscoffee.com/machines/md-420y.html"}, {"@type": "ListItem", "position": 20, "name": "MD-200J 소스·액체 파우치 충전 포장기", "url": "https://www.pnscoffee.com/machines/md-200j.html"}, {"@type": "ListItem", "position": 21, "name": "MD-200F 분말 파우치 충전 포장기", "url": "https://www.pnscoffee.com/machines/md-200f.html"}, {"@type": "ListItem", "position": 22, "name": "MD-200K 과립 파우치 충전 포장기", "url": "https://www.pnscoffee.com/machines/md-200k.html"}, {"@type": "ListItem", "position": 23, "name": "MD-FM200 원두 파우치 포장기", "url": "https://www.pnscoffee.com/machines/md-fm200.html"}, {"@type": "ListItem", "position": 24, "name": "MD-JL60-2 2열 커피 캡슐 충전기", "url": "https://www.pnscoffee.com/machines/md-jl60-2.html"}, {"@type": "ListItem", "position": 25, "name": "MD-JL60 커피 캡슐 충전기", "url": "https://www.pnscoffee.com/machines/md-jl60.html"}, {"@type": "ListItem", "position": 26, "name": "MD-JL60X 로터리 커피 캡슐 충전기", "url": "https://www.pnscoffee.com/machines/md-jl60x.html"}, {"@type": "ListItem", "position": 27, "name": "MD-130 드립백 박스 포장기 (카토너)", "url": "https://www.pnscoffee.com/machines/md-130.html"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.pnscoffee.com/"}, {"@type": "ListItem", "position": 2, "name": "패키징 머신", "item": "https://www.pnscoffee.com/machines/"}]}</script>
 </head>
 <body>
-  <header class="site-header notranslate" translate="no" id="top">
+<header class="site-header notranslate" translate="no" id="top">
     <div class="container header-inner">
-      <a class="brand" href="../index.html"><span class="brand-mark"><img src="../assets/img/web/pns-logo-upscaled.webp" alt="PNS 팔롬비니 로고"/></span><span class="brand-name">PNS 팔롬비니</span></a>
+      <a class="brand" href="../index.html#top" aria-label="홈으로">
+        <span class="brand-mark"><img src="../assets/img/web/pns-logo-upscaled.webp" alt="PNS 팔롬비니 로고"/></span>
+        <span class="brand-name">PNS 팔롬비니</span>
+      </a>
+
       <nav class="nav notranslate" translate="no" aria-label="주요 메뉴">
         <div class="nav-item">
           <a href="../index.html#about">브랜드</a>
           <div class="nav-dropdown">
             <a href="../index.html#tech">기술력</a>
-            <a href="../index.html#heritage">헤리티지</a>
+            <a href="../index.html#heritage">소스</a>
             <a href="../index.html#faq">FAQ</a>
             <div class="nav-sub-group">
               <a class="nav-sub-trigger">PNS Lab <svg class="nav-sub-arrow" width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 2 7 5 3 8"/></svg></a>
@@ -317,7 +50,7 @@
           </div>
         </div>
         <div class="nav-item">
-          <a href="#">제품</a>
+          <a href="../index.html#products">제품</a>
           <div class="nav-dropdown">
             <a href="../products/">PNS &#xD314;&#xB86C;&#xBE44;&#xB2C8; &#xC0C1;&#xD488; &#xB77C;&#xC778;&#xC5C5;</a>
             <a href="../lineup.html">&#xD611;&#xB825;&#xC0AC; &#xC0C1;&#xD488; &#xB77C;&#xC778;&#xC5C5;</a>
@@ -333,7 +66,9 @@
             <a href="../roasting-machines/">로스팅 머신 라인업</a>
           </div>
         </div>
-<div class="nav-item"><a href="../b2b-lineup.html">B2B</a><div class="nav-dropdown">
+<div class="nav-item">
+          <a href="../b2b-lineup.html">B2B</a>
+          <div class="nav-dropdown">
             <a href="../b2b-lineup.html">B2B 상품 라인업</a>
             <div class="nav-dropdown-label">드립백 B2B</div>
             <a href="../custom-edition.html">드립백 OEM 주문</a>
@@ -343,7 +78,8 @@
             <div class="nav-dropdown-label">봉투 필름지 B2B</div>
             <a href="../film-custom.html">봉투 필름지 맞춤 주문</a>
             <a href="../b2b-film.html">봉투 필름지 생산 현장 보기</a>
-          </div></div>
+          </div>
+        </div>
         <div class="nav-item"><a href="../contact.html">문의</a><div class="nav-dropdown">
             <a href="../contact.html">일반 문의</a>
             <a href="../contact-drip.html">B2B 드립백 문의</a>
@@ -354,6 +90,7 @@
           </div></div>
         <a href="../partners.html">고객·협력사</a>
       </nav>
+
       <div class="header-actions">
         <!-- 언어 토글 -->
         <div id="google_translate_element"></div>
@@ -362,392 +99,25 @@
           <button class="lang-btn" data-gtlang="en">EN</button>
           <button class="lang-btn" data-gtlang="zh-CN">中</button>
         </div>
+        <!-- 인스타그램 -->
         <a class="insta-link" href="https://www.instagram.com/palombini_eunhaeng" target="_blank" rel="noopener" aria-label="Instagram">
           <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
         </a>
-        <a class="btn btn-primary" href="../contact.html">머신 문의하기</a>
+        <a class="btn btn-primary" href="../contact-drip.html">제작 문의</a>
       </div>
     </div>
   </header>
-
-  <main>
-    <div class="container">
-      <div class="breadcrumb">
-        <a href="../index.html">홈</a><span class="breadcrumb-sep">›</span><span>패키징 머신</span>
-      </div>
-    </div>
-
-    <!-- 머신 작동 영상 히어로 -->
-    <div class="machine-hero-video">
-      <div class="machine-hero-video-inner">
-        <!-- 머신 이미지 슬라이드쇼 -->
-        <div class="machine-hero-slideshow">
-          <img src="../assets/img/machines-slideshow/machine-slide-01.jpg" alt="패키징 머신" class="mh-slide active" />
-          <img src="../assets/img/machines-slideshow/machine-slide-02.jpg" alt="패키징 머신" class="mh-slide" loading="lazy" />
-          <img src="../assets/img/machines-slideshow/machine-slide-03.jpg" alt="패키징 머신" class="mh-slide" loading="lazy" />
-          <img src="../assets/img/machines-slideshow/machine-slide-04.jpg" alt="패키징 머신" class="mh-slide" loading="lazy" />
-          <img src="../assets/img/machines-slideshow/machine-slide-05.jpg" alt="패키징 머신" class="mh-slide" loading="lazy" />
-          <img src="../assets/img/machines-slideshow/machine-slide-06.jpg" alt="패키징 머신" class="mh-slide" loading="lazy" />
-          <img src="../assets/img/machines-slideshow/machine-slide-07.jpg" alt="패키징 머신" class="mh-slide" loading="lazy" />
-          <img src="../assets/img/machines-slideshow/machine-slide-08.jpg" alt="패키징 머신" class="mh-slide" loading="lazy" />
-          <img src="../assets/img/machines-slideshow/machine-slide-09.jpg" alt="패키징 머신" class="mh-slide" loading="lazy" />
-          <img src="../assets/img/machines-slideshow/machine-slide-10.jpg" alt="패키징 머신" class="mh-slide" loading="lazy" />
-          <img src="../assets/img/machines-slideshow/machine-slide-11.jpg" alt="패키징 머신" class="mh-slide" loading="lazy" />
-          <img src="../assets/img/machines-slideshow/machine-slide-12.jpg" alt="패키징 머신" class="mh-slide" loading="lazy" />
-          <img src="../assets/img/machines-slideshow/machine-slide-13.jpg" alt="패키징 머신" class="mh-slide" loading="lazy" />
-          <img src="../assets/img/machines-slideshow/machine-slide-14.jpg" alt="패키징 머신" class="mh-slide" loading="lazy" />
-          <img src="../assets/img/machines-slideshow/machine-slide-15.jpg" alt="패키징 머신" class="mh-slide" loading="lazy" />
-          <img src="../assets/img/machines-slideshow/machine-slide-16.jpg" alt="패키징 머신" class="mh-slide" loading="lazy" />
-          <img src="../assets/img/machines-slideshow/machine-slide-17.jpg" alt="패키징 머신" class="mh-slide" loading="lazy" />
-          <img src="../assets/img/machines-slideshow/machine-slide-18.jpg" alt="패키징 머신" class="mh-slide" loading="lazy" />
-          <img src="../assets/img/machines-slideshow/machine-slide-19.jpg" alt="패키징 머신" class="mh-slide" loading="lazy" />
-          <img src="../assets/img/machines-slideshow/machine-slide-20.jpg" alt="패키징 머신" class="mh-slide" loading="lazy" />
-          <img src="../assets/img/machines-slideshow/machine-slide-21.jpg" alt="패키징 머신" class="mh-slide" loading="lazy" />
-          <img src="../assets/img/machines-slideshow/machine-slide-22.jpg" alt="패키징 머신" class="mh-slide" loading="lazy" />
-          <img src="../assets/img/machines-slideshow/machine-slide-23.jpg" alt="패키징 머신" class="mh-slide" loading="lazy" />
-          <img src="../assets/img/machines-slideshow/machine-slide-24.jpg" alt="패키징 머신" class="mh-slide" loading="lazy" />
-          <img src="../assets/img/machines-slideshow/machine-slide-25.jpg" alt="패키징 머신" class="mh-slide" loading="lazy" />
-        </div>
-        <!-- 텍스트 & 통계 -->
-        <div class="machine-hero-video-overlay">
-          <p style="font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:rgba(192,122,61,.9);margin:0 0 10px;">MDP Intelligent · 패키징 머신</p>
-          <h2 style="font-family:var(--serif);font-size:clamp(22px,2.6vw,34px);font-weight:600;color:#fff;margin:0 0 12px;line-height:1.3;">드립백·티백·캡슐,<br/>올인원 패키징 솔루션</h2>
-          <p style="font-size:14px;color:rgba(255,255,255,.55);margin:0 0 24px;line-height:1.75;word-break:keep-all;">계량·충진·실링·커팅·인쇄까지 한 번에. 소규모 스타트업부터 대량 생산 공장까지 규모에 맞는 최적의 머신을 제안해드립니다.</p>
-          <div class="machine-hero-stats">
-            <div class="machine-hero-stat">
-              <strong>27종</strong>
-              <span>머신 라인업</span>
-            </div>
-            <div class="machine-hero-stat">
-              <strong>100 bag/min</strong>
-              <span>최대 생산 속도</span>
-            </div>
-            <div class="machine-hero-stat">
-              <strong>99.5%</strong>
-              <span>합격률</span>
-            </div>
-          </div>
-          <a class="btn btn-primary" href="../contact.html" style="align-self:flex-start;">머신 문의하기 →</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- MDP 공식 파트너십 배너 -->
-    <div class="partner-banner">
-      <div class="container">
-        <div class="partner-inner">
-          <!-- 로고 -->
-          <div class="partner-logos">
-            <img src="../assets/img/web/pns-logo-upscaled.webp" alt="PNS 팔롬비니" class="partner-logo-pns">
-            <span class="partner-times">×</span>
-            <img src="../assets/img/partners/mdp.png" alt="MDP Intelligent" class="partner-logo-mdp-img"/>
-          </div>
-          <!-- 구분선 -->
-          <div class="partner-divider"></div>
-          <!-- 설명 -->
-          <div class="partner-info">
-            <div class="partner-badge">국내 공식 파트너 · Official Partner</div>
-            <p class="partner-title">PNS 팔롬비니는 MDP Intelligent의 국내 공식 파트너사입니다</p>
-            <p class="partner-desc">MDP Intelligent는 드립백·티백·파우더·액체·캡슐까지 전 품목의 패키징 머신을 설계·생산하는 전문 제조사입니다. 공식 파트너를 통해 최적의 조건으로 도입하세요.</p>
-            <div class="partner-pills">
-              <span class="partner-pill">✓ 정품 인증 머신</span>
-              <span class="partner-pill">✓ 한국어 기술 지원</span>
-              <span class="partner-pill">✓ 맞춤 사양 협의</span>
-              <span class="partner-pill">✓ 최적 도입 조건</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <section class="page-hero">
-      <div class="container">
-        <div class="page-hero-inner">
-          <p class="eyebrow">Packaging Machines · MDP Intelligent</p>
-          <h1>MDP 머신<br/>전체 라인업</h1>
-          <p>드립백·티백·파우더·액체·프리메이드 파우치·캡슐·카톤 포장까지 27종. 생산 규모와 예산에 맞는 최적의 패키징 머신을 찾아드립니다.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 머신 작동 영상 쇼케이스 -->
-    <section class="section" style="padding:28px 0 0;">
-      <div class="container">
-        <h2 class="machines-category-title" style="margin-bottom:20px;">머신 작동 영상 <span>Machine Demos</span></h2>
-        <div class="videos-grid">
-          <div class="video-card">
-            <video muted loop playsinline preload="none" data-src="../assets/video/machine-fm100.mp4">
-            </video>
-            <div class="video-card-body">
-              <p class="video-num">01 – FM100 원두 패키징 머신</p>
-              <h3>원두 투입부터 완성 봉투까지, 한 대에서 끝납니다</h3>
-              <p class="en-title">FM100 Coffee Bean Packaging Machine · Bean to Finished Bag, One Machine</p>
-              <p><strong>FM100</strong> 원두 패키징 머신 풀가동 영상입니다. 패키지가 투입되는 순간부터 V형 호퍼 자동 계량·충진, 초음파 실링, 로트·레이저 날짜 인쇄까지 — 모든 공정이 한 대 안에서 끊김 없이 이어집니다. 충진량·속도·실링 온도는 라인을 멈추지 않고 터치스크린에서 즉시 조정할 수 있습니다.</p>
-              <p class="en-desc"><strong>FM100</strong> coffee bean packaging machine at full capacity. From package feed-in onward — V-hopper auto-dosing, ultrasonic sealing, lot and laser date marking — every step flows through a single machine without interruption. Fill weight, speed, and sealing temperature are all adjustable live on the touchscreen.</p>
-            </div>
-          </div>
-          <div class="video-card">
-            <video muted loop playsinline preload="none" data-src="../assets/video/machine-fm200.mp4">
-            </video>
-            <div class="video-card-body">
-              <p class="video-num">02 – FM200 원두 패키징 머신</p>
-              <h3>파우치를 열고, 채우고, 봉하는 과정이 한 바퀴 안에</h3>
-              <p class="en-title">FM200 Coffee Bean Packaging Machine · Open, Fill & Seal in One Rotation</p>
-              <p><strong>FM200</strong> 원두 패키징 머신 실제 작동 영상입니다. 8개 스테이션이 회전하며 파우치 열기·충진·가스 플러싱·실링·배출을 한 흐름으로 완성합니다. 스탠드형·지퍼 스탠드·M자 봉투 등 형태를 가리지 않으며, 품목 전환은 터치스크린 몇 번이면 끝납니다.</p>
-              <p class="en-desc"><strong>FM200</strong> coffee bean packaging machine running through its full cycle. Eight rotating stations handle pouch opening, filling, gas flushing, sealing, and discharge in one smooth sequence. Handles stand-up, zipper-stand, and M-fold pouches — product changeover is just a few taps on the touchscreen.</p>
-            </div>
-          </div>
-          <div class="video-card">
-            <video muted loop playsinline preload="none" data-src="../assets/video/machine-fg60.mp4">
-            </video>
-            <div class="video-card-body">
-              <p class="video-num">03 — FG-60 드립백 패키징 머신</p>
-              <h3>1인 운영, 원클릭 기동, 분당 60백</h3>
-              <p class="en-title">FG-60 Drip Bag Machine · 60 Bags/min, Single-Operator Ready</p>
-              <p><strong>FG-60</strong> 원클릭 기동 후 풀라인 작동 영상입니다. 기동 후 파라미터 조정 없이 연속 운전이 이어져, 숙련도와 무관하게 1인이 여러 대를 동시 운영할 수 있습니다. 6개 서보 모터가 필름 추적·포지셔닝을 완전 자동으로 처리해 분당 최대 60백을 안정 생산합니다. 내장 질소 충전 유닛으로 신선도를 봉인하며, 이너백 실링 인장력 ≥4N으로 밀봉 품질을 보장합니다.</p>
-              <p class="en-desc"><strong>FG-60</strong> at full speed from a one-click start — no mid-run parameter adjustment needed, so one operator can manage multiple units simultaneously regardless of skill level. Six servo motors handle film tracking and positioning fully automatically at up to 60 bags per minute. Built-in nitrogen flush locks in freshness; inner bag sealing strength ≥4N.</p>
-            </div>
-          </div>
-          <div class="video-card">
-            <video muted loop playsinline preload="none" data-src="../assets/video/machine-fg70.mp4">
-            </video>
-            <div class="video-card-body">
-              <p class="video-num">04 — FG-70 드립백 패키징 머신</p>
-              <h3>미쓰비시 PLC · 3D 백 포머, 드립백 라인 최상위 모델</h3>
-              <p class="en-title">FG-70 Drip Bag Machine · Mitsubishi PLC, 3D Former, Top of Lineup</p>
-              <p><strong>FG-70</strong> — 드립백 라인업 최상위 모델 실제 작동 영상입니다. 미쓰비시 5U PLC와 6개 서보 모터가 분당 최대 70백의 고속 생산을 안정적으로 이끕니다. 3D 통합 성형 기술로 백 형태가 균일하게 완성되며, 로봇 클램핑 시스템이 순알루미늄·증착 알루미늄·종이 필름 등 소재를 가리지 않고 정밀하게 처리합니다. 충진 정확도 ±0.1g, 합격률 99.9%.</p>
-              <p class="en-desc"><strong>FG-70</strong> — top of the drip bag lineup — at full production speed. A Mitsubishi 5U PLC and six servo motors sustain up to 70 bags per minute with no loss of stability. The 3D outer bag former delivers consistent bag geometry on every cycle, while robotic clamping handles pure aluminium, deposited aluminium, and paper film interchangeably. Fill accuracy ±0.1g, pass rate 99.9%.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 패키징 라인 주변기기 -->
-    <section class="section" style="padding:40px 0 0;">
-      <div class="container">
-        <h2 class="machines-category-title" style="margin-bottom:8px;">패키징 라인 필수 주변기기 <span>Line Accessories</span></h2>
-        <p style="font-size:0.88rem;color:var(--muted);margin:0 0 24px;">머신 구매 시 함께 구비하면 완전한 패키징 라인을 구성할 수 있습니다.</p>
-        <div class="acc-grid">
-          <div class="acc-card">
-            <div class="acc-img-wrap"><img src="../assets/img/acc-air-compressor.jpg" alt="식품용 에어 컴프레셔" loading="lazy"></div>
-            <div class="acc-body">
-              <p class="acc-name">식품용 에어 컴프레셔</p>
-              <p class="acc-en">Food-Grade Air Compressor</p>
-            </div>
-          </div>
-          <div class="acc-card">
-            <div class="acc-img-wrap"><img src="../assets/img/web/acc-nitrogen-tanks.webp" alt="질소·산소 탱크" loading="lazy"></div>
-            <div class="acc-body">
-              <p class="acc-name">질소·산소 탱크</p>
-              <p class="acc-en">Nitrogen &amp; Oxygen Tanks</p>
-            </div>
-          </div>
-          <div class="acc-card">
-            <div class="acc-img-wrap"><img src="../assets/img/acc-air-dryer.jpg" alt="식품용 에어 건조기" loading="lazy"></div>
-            <div class="acc-body">
-              <p class="acc-name">식품용 에어 건조기</p>
-              <p class="acc-en">Food-Grade Air Dryer</p>
-            </div>
-          </div>
-          <div class="acc-card">
-            <div class="acc-img-wrap"><img src="../assets/img/acc-nitrogen-generator.png" alt="질소 발생기" loading="lazy"></div>
-            <div class="acc-body">
-              <p class="acc-name">질소 발생기</p>
-              <p class="acc-en">Nitrogen Generator</p>
-            </div>
-          </div>
-          <div class="acc-card acc-card--wide">
-            <div class="acc-img-wrap"><img src="../assets/img/web/acc-everything-else.webp" alt="패키징 라인 전체 구성" loading="lazy"></div>
-            <div class="acc-body">
-              <p class="acc-name">풀 패키징 라인 구성 예시</p>
-              <p class="acc-en">Full Line Configuration</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 전체 비교표 -->
-    <section class="section alt" style="padding:28px 0 0;">
-      <div class="container">
-        <div style="overflow-x:auto;">
-          <table class="specs-table" style="background:var(--card);border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow2);">
-            <thead>
-              <tr style="background:var(--accent2);">
-                <th style="color:#fff;padding:12px 16px;">모델</th>
-                <th style="color:#fff;padding:12px 16px;">종류</th>
-                <th style="color:#fff;padding:12px 16px;">최대 속도</th>
-                <th style="color:#fff;padding:12px 16px;">정확도</th>
-                <th style="color:#fff;padding:12px 16px;">무게</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr class="table-group-header"><td colspan="5">드립백 머신 <span style="font-weight:400;opacity:.7;">Drip Bag</span></td></tr>
-              <tr><td><a href="md-181.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-181 →</a></td><td style="color:var(--muted);font-size:13px;">드립백</td><td>45 bags/min</td><td>±0.2g</td><td>650kg</td></tr>
-              <tr style="background:rgba(192,122,61,.04);"><td><a href="fg-60.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">FG-60 →</a></td><td style="color:var(--muted);font-size:13px;">드립백</td><td>60 bags/min</td><td>±0.15g</td><td>800kg</td></tr>
-              <tr><td><a href="fg-70.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">FG-70 →</a></td><td style="color:var(--muted);font-size:13px;">드립백</td><td>70 bags/min</td><td>±0.1g</td><td>950kg</td></tr>
-              <tr style="background:rgba(192,122,61,.04);"><td><a href="md-f11.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-F11 →</a></td><td style="color:var(--muted);font-size:13px;">드립백(이너백)</td><td>30~50 bags/min</td><td>±0.2g</td><td>180kg</td></tr>
-
-              <tr class="table-group-header"><td colspan="5">피라미드 티백 머신 <span style="font-weight:400;opacity:.7;">Pyramid Tea Bag</span></td></tr>
-              <tr><td><a href="md-160-06.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-160-06 →</a></td><td style="color:var(--muted);font-size:13px;">피라미드 티백</td><td>50~60 bags/min</td><td>±0.2g</td><td>420kg</td></tr>
-              <tr style="background:rgba(192,122,61,.04);"><td><a href="md-160-06s.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-160-06S →</a></td><td style="color:var(--muted);font-size:13px;">피라미드+오버랩</td><td>30~50 bags/min</td><td>±0.2g</td><td>887kg</td></tr>
-              <tr><td><a href="md-160s-06.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-160S-06 →</a></td><td style="color:var(--muted);font-size:13px;">피라미드+핸드필링</td><td>30~50 bags/min</td><td>±0.2g</td><td>378kg</td></tr>
-              <tr style="background:rgba(192,122,61,.04);"><td><a href="md-lx12.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-LX12 →</a></td><td style="color:var(--muted);font-size:13px;">피라미드 고속</td><td>80~100 bags/min</td><td>±0.2g</td><td>920kg</td></tr>
-              <tr><td><a href="md-ft100.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-FT100 →</a></td><td style="color:var(--muted);font-size:13px;">티백 태깅</td><td>90~100 tags/min</td><td>—</td><td>—</td></tr>
-
-              <tr class="table-group-header"><td colspan="5">파우더 · 과립 백 머신 <span style="font-weight:400;opacity:.7;">Powder & Granule</span></td></tr>
-              <tr><td><a href="md-dc16-06.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-DC16-06 →</a></td><td style="color:var(--muted);font-size:13px;">과립 패킹</td><td>20~50 bags/min</td><td>±0.2g</td><td>560kg</td></tr>
-              <tr style="background:rgba(192,122,61,.04);"><td><a href="md-50f.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-50F →</a></td><td style="color:var(--muted);font-size:13px;">파우더·초음파</td><td>20~40 bags/min</td><td>±0.2g</td><td>450kg</td></tr>
-              <tr><td><a href="md-300f.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-300F →</a></td><td style="color:var(--muted);font-size:13px;">파우더 패키징</td><td>20~60 bags/min</td><td>±0.2g</td><td>320kg</td></tr>
-              <tr style="background:rgba(192,122,61,.04);"><td><a href="md-420k.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-420K →</a></td><td style="color:var(--muted);font-size:13px;">과립 패키징</td><td>20~60 bags/min</td><td>±0.2g</td><td>—</td></tr>
-              <tr><td><a href="md-300k.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-300K →</a></td><td style="color:var(--muted);font-size:13px;">과립 패키징</td><td>60 bags/min</td><td>±0.2g</td><td>250kg</td></tr>
-              <tr style="background:rgba(192,122,61,.04);"><td><a href="md-420f.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-420F →</a></td><td style="color:var(--muted);font-size:13px;">파우더 자동</td><td>10~60 bags/min</td><td>—</td><td>—</td></tr>
-              <tr><td><a href="md-60f.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-60F →</a></td><td style="color:var(--muted);font-size:13px;">파우더 왕복</td><td>40 bags/min</td><td>±0.2g</td><td>250kg</td></tr>
-
-              <tr class="table-group-header"><td colspan="5">액체 패키징 머신 <span style="font-weight:400;opacity:.7;">Liquid</span></td></tr>
-              <tr><td><a href="md-60y.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-60Y →</a></td><td style="color:var(--muted);font-size:13px;">액체 백</td><td>20~40 bags/min</td><td>±0.2g</td><td>390kg</td></tr>
-              <tr style="background:rgba(192,122,61,.04);"><td><a href="md-300y.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-300Y →</a></td><td style="color:var(--muted);font-size:13px;">액체 패키징</td><td>60 bags/min</td><td>±0.2g</td><td>250kg</td></tr>
-              <tr><td><a href="md-420y.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-420Y →</a></td><td style="color:var(--muted);font-size:13px;">액체 자동</td><td>20~60 bags/min</td><td>—</td><td>—</td></tr>
-
-              <tr class="table-group-header"><td colspan="5">프리메이드 파우치 머신 <span style="font-weight:400;opacity:.7;">Premade Pouch</span></td></tr>
-              <tr><td><a href="md-200j.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-200J →</a></td><td style="color:var(--muted);font-size:13px;">프리메이드 소스</td><td>30~60 bags/min</td><td>—</td><td>1,400kg</td></tr>
-              <tr style="background:rgba(192,122,61,.04);"><td><a href="md-200f.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-200F →</a></td><td style="color:var(--muted);font-size:13px;">프리메이드 파우더</td><td>30~60 bags/min</td><td>—</td><td>1,400kg</td></tr>
-              <tr><td><a href="md-200k.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-200K →</a></td><td style="color:var(--muted);font-size:13px;">프리메이드 과립</td><td>50~60 bags/min</td><td>—</td><td>1,800kg</td></tr>
-              <tr style="background:rgba(192,122,61,.04);"><td><a href="md-fm200.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-FM200 →</a></td><td style="color:var(--muted);font-size:13px;">커피 원두</td><td>6~18 bags/min</td><td>—</td><td>960kg</td></tr>
-
-              <tr class="table-group-header"><td colspan="5">캡슐 머신 <span style="font-weight:400;opacity:.7;">Capsule</span></td></tr>
-              <tr><td><a href="md-jl60-2.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-JL60-2 →</a></td><td style="color:var(--muted);font-size:13px;">커피 캡슐</td><td>60~80 bags/min</td><td>±0.2g</td><td>600kg</td></tr>
-              <tr style="background:rgba(192,122,61,.04);"><td><a href="md-jl60.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-JL60 →</a></td><td style="color:var(--muted);font-size:13px;">커피 캡슐</td><td>30 bags/min</td><td>±0.2g</td><td>450kg</td></tr>
-              <tr><td><a href="md-jl60x.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-JL60X →</a></td><td style="color:var(--muted);font-size:13px;">로터리 캡슐</td><td>40 bags/min</td><td>±0.2g</td><td>200kg</td></tr>
-
-              <tr class="table-group-header"><td colspan="5">카톤 포장 머신 <span style="font-weight:400;opacity:.7;">Cartoning</span></td></tr>
-              <tr style="background:rgba(192,122,61,.04);"><td><a href="md-130.html" style="font-weight:800;color:var(--accent);text-decoration:none;border-bottom:1.5px solid var(--accent);">MD-130 →</a></td><td style="color:var(--muted);font-size:13px;">드립백·커피백 카톤</td><td>5~30 box/min</td><td>—</td><td>1,800kg</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-
-        <!-- 카테고리 1: 드립백 -->
-        <!-- CATEGORY: drip-bag | 드립백 머신 | 4 cards: MD-181, FG-60, FG-70, MD-F11 -->
-        <div class="machines-category" id="drip-bag">
-          <h2 class="machines-category-title">드립백 머신 <span>Drip Bag</span></h2>
-          <div class="machines-grid">
-            <div class="machine-card"><a href="md-181.html" class="machine-card-img"><img src="../assets/img/machine-md181.jpg" alt="MD-181" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">Entry Model</p><h3 class="machine-card-name">MD-181</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">커피 파우더·소형 과립 패키징. 계량·충진·실링·커팅·카운팅·인쇄 일체형. 초음파 이너백 실링.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">45 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">정확도</div><div class="machine-spec-mini-value">±0.2g</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-181.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-            <div class="machine-card"><a href="fg-60.html" class="machine-card-img"><img src="../assets/img/machine-fg60.jpg" alt="FG-60" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">Mid-Range Model</p><h3 class="machine-card-name">FG-60</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">완전 자동 추적·포지셔닝. 원클릭 전원으로 1인이 다수 유닛 운영. 각 라인 질소 충전 내장.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">60 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">정확도</div><div class="machine-spec-mini-value">±0.15g</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="fg-60.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-            <div class="machine-card"><a href="fg-70.html" class="machine-card-img"><img src="../assets/img/machine-fg70.jpg" alt="FG-70" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">High-End Model</p><h3 class="machine-card-name">FG-70</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">미쓰비시 PLC 5U 고속 연산. 3D 통합 성형 아우터백 포머. 로봇 클램핑 최고 안정성.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">70 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">정확도</div><div class="machine-spec-mini-value">±0.1g</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="fg-70.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-            <div class="machine-card"><a href="md-f11.html" class="machine-card-img"><img src="../assets/img/machine-md-f11.jpg" alt="MD-F11" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">이너백 전용</p><h3 class="machine-card-name">MD-F11</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">자동 추적·포지셔닝. 원클릭 스타트업. 이너백·아우터백·날짜 인쇄 일체형.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">30~50 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">무게</div><div class="machine-spec-mini-value">180kg</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-f11.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-          </div>
-        </div>
-
-        <!-- 카테고리 2: 피라미드 티백 -->
-        <!-- CATEGORY: tea-bag | 피라미드 티백 머신 | 5 cards: MD-160-06, MD-160-06S, MD-160S-06, MD-LX12, MD-FT100 -->
-        <div class="machines-category" id="tea-bag">
-          <h2 class="machines-category-title">피라미드 티백 머신 <span>Tea Bag</span></h2>
-          <div class="machines-grid">
-            <div class="machine-card"><a href="md-160-06.html" class="machine-card-img"><img src="../assets/img/machine-md-160-06.jpg" alt="MD-160-06" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">Pyramid Tea Bag</p><h3 class="machine-card-name">MD-160-06</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">녹차·홍차·커피 등 다재료. 나일론·PET·부직포·PLA 호환. 초음파 실링으로 강하고 아름다운 백.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">50~60 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">무게</div><div class="machine-spec-mini-value">420kg</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-160-06.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-            <div class="machine-card"><a href="md-160-06s.html" class="machine-card-img"><img src="../assets/img/machine-md-160-06s.jpg" alt="MD-160-06S" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">Pyramid + Overwrap</p><h3 class="machine-card-name">MD-160-06S</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">이너백+아우터백 오버랩 패키징. 서보 모듈 정밀 포킹. 불량품 자동 감지.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">30~50 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">무게</div><div class="machine-spec-mini-value">887kg</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-160-06s.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-            <div class="machine-card"><a href="md-160s-06.html" class="machine-card-img"><img src="../assets/img/machine-md-160s-06.jpg" alt="MD-160S-06" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">Hand Filling Conveyor</p><h3 class="machine-card-name">MD-160S-06</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">Z 핸드 필링 컨베이어. 다재료 수동 투입·다공식 조합 가능. 나일론·PET·PLA 호환.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">30~50 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">무게</div><div class="machine-spec-mini-value">378kg</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-160s-06.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-            <div class="machine-card"><a href="md-lx12.html" class="machine-card-img"><img src="../assets/img/machine-md-lx12.jpg" alt="MD-LX12" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">High Speed</p><h3 class="machine-card-name">MD-LX12</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">연속 필름 공급·수평 실링. 멀티헤드 스케일 자동 계량. 유사 제품 대비 손실 36% 감소.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">80~100 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">무게</div><div class="machine-spec-mini-value">920kg</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-lx12.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-            <div class="machine-card"><a href="md-ft100.html" class="machine-card-img"><img src="../assets/img/machine-md-ft100.jpg" alt="MD-FT100" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">Tea Bag Tagging</p><h3 class="machine-card-name">MD-FT100</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">I·W·L형 실타입 라벨링. 4 서보 안정 퍼포먼스. 실 없음·라벨 없음 자동 경보·셧다운.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">90~100 tags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">전압</div><div class="machine-spec-mini-value">AC220V</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-ft100.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-          </div>
-        </div>
-
-        <!-- 카테고리 3: 파우더·과립 백 머신 -->
-        <!-- CATEGORY: powder-granule | 파우더·과립 백 머신 | 7 cards: MD-DC16-06, MD-50F, MD-300F, MD-420K, MD-300K, MD-420F, MD-60F -->
-        <div class="machines-category" id="powder-granule">
-          <h2 class="machines-category-title">파우더 · 과립 백 머신 <span>Powder & Granule</span></h2>
-          <div class="machines-grid">
-            <div class="machine-card"><a href="md-dc16-06.html" class="machine-card-img"><img src="../assets/img/machine-md-dc16-06.jpg" alt="MD-DC16-06" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">6-head Scale · Granule</p><h3 class="machine-card-name">MD-DC16-06</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">6헤드 전자 로드셀. 녹차·한방재료·과립 등 다성분 패킹. 소재 빠른 교체.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">20~50 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">무게</div><div class="machine-spec-mini-value">560kg</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-dc16-06.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-            <div class="machine-card"><a href="md-50f.html" class="machine-card-img"><img src="../assets/img/machine-md-50f.jpg" alt="MD-50F" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">Powder · Ultrasonic</p><h3 class="machine-card-name">MD-50F</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">초음파 실링으로 씰링 미관 향상. 활성탄·머시룸·커피 파우더 등 비직물 필름 패키징.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">20~40 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">무게</div><div class="machine-spec-mini-value">450kg</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-50f.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-            <div class="machine-card"><a href="md-300f.html" class="machine-card-img"><img src="../assets/img/machine-md-300f.jpg" alt="MD-300F" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">Powder Packaging</p><h3 class="machine-card-name">MD-300F</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">식품·의약·화학·화장품 파우더. PLC 터치스크린 제어. 3면·백씰링 선택 가능.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">20~60 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">무게</div><div class="machine-spec-mini-value">320kg</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-300f.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-            <div class="machine-card"><a href="md-420k.html" class="machine-card-img"><img src="../assets/img/machine-md-420k.jpg" alt="MD-420K" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">Granule Packaging</p><h3 class="machine-card-name">MD-420K</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">팽화식품·피스타치오·사탕·케이크·냉동식품 등 벌크·블록 재료 자동 정량 패키징.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">20~60 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">합격률</div><div class="machine-spec-mini-value">99.5%</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-420k.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-            <div class="machine-card"><a href="md-300k.html" class="machine-card-img"><img src="../assets/img/machine-md-300k.jpg" alt="MD-300K" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">Granule · Measuring Cup</p><h3 class="machine-card-name">MD-300K</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">식품·의약·화학·화장품 과립 계량 포장. PLC 터치스크린, 공압 실링. 3면·4면·백씰링 선택.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">60 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">무게</div><div class="machine-spec-mini-value">250kg</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-300k.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-            <div class="machine-card"><a href="md-420f.html" class="machine-card-img"><img src="../assets/img/machine-md-420f.jpg" alt="MD-420F" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">Auto Powder · Siemens PLC</p><h3 class="machine-card-name">MD-420F</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">지멘스 컬러 터치스크린 PLC 제어. 분유·밀가루·전분·커피 파우더 등 자동 정량 패키징.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">10~60 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">합격률</div><div class="machine-spec-mini-value">99.5%</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-420f.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-            <div class="machine-card"><a href="md-60f.html" class="machine-card-img"><img src="../assets/img/machine-md-60f.jpg" alt="MD-60F" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">Reciprocating Powder</p><h3 class="machine-card-name">MD-60F</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">커피·말차·분유·단백질 파우더 등 왕복식 라운드 코너 백 자동 포장. 스크류 충진 방식.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">40 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">무게</div><div class="machine-spec-mini-value">250kg</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-60f.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-          </div>
-        </div>
-
-        <!-- 카테고리 4: 액체 패키징 -->
-        <!-- CATEGORY: liquid | 액체 패키징 머신 | 3 cards: MD-60Y, MD-300Y, MD-420Y -->
-        <div class="machines-category" id="liquid">
-          <h2 class="machines-category-title">액체 패키징 머신 <span>Liquid</span></h2>
-          <div class="machines-grid">
-            <div class="machine-card"><a href="md-60y.html" class="machine-card-img"><img src="../assets/img/machine-md-60y.jpg" alt="MD-60Y" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">Liquid Bag</p><h3 class="machine-card-name">MD-60Y</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">커피액·효소·꿀·식초 등 액체류 자동 원형 코너 백 패키징. 특수형 펀칭·실링·커팅.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">20~40 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">무게</div><div class="machine-spec-mini-value">390kg</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-60y.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-            <div class="machine-card"><a href="md-300y.html" class="machine-card-img"><img src="../assets/img/machine-md-300y.jpg" alt="MD-300Y" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">Liquid · Pump Metering</p><h3 class="machine-card-name">MD-300Y</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">식품·의약·화학·화장품 액체류 펌프 계량 포장. PLC 터치스크린, PID 온도 제어. 3면·4면·백씰링.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">60 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">무게</div><div class="machine-spec-mini-value">250kg</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-300y.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-            <div class="machine-card"><a href="md-420y.html" class="machine-card-img"><img src="../assets/img/machine-md-420y.jpg" alt="MD-420Y" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">Auto Liquid · Large Format</p><h3 class="machine-card-name">MD-420Y</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">우유·식용유·칠리소스·케첩·샴푸·소스·잼 등 다양한 액체 자동 패키징. 서보 필름 정위치.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">20~60 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">합격률</div><div class="machine-spec-mini-value">99.5%</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-420y.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-          </div>
-        </div>
-
-        <!-- 카테고리 5: 프리메이드 파우치 -->
-        <!-- CATEGORY: premade-pouch | 프리메이드 파우치 머신 | 4 cards: MD-200J, MD-200F, MD-200K, MD-FM200 -->
-        <div class="machines-category" id="premade-pouch">
-          <h2 class="machines-category-title">프리메이드 파우치 머신 <span>Premade Pouch</span></h2>
-          <div class="machines-grid">
-            <div class="machine-card"><a href="md-200j.html" class="machine-card-img"><img src="../assets/img/machine-md-200j.jpg" alt="MD-200J" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">Premade Pouch · Sauce</p><h3 class="machine-card-name">MD-200J</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">304 스테인리스 스틸 전체 구조. 8 스테이션 로터리 자동 소스·액체 충진. 다양한 파우치 호환.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">30~60 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">무게</div><div class="machine-spec-mini-value">1,400kg</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-200j.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-            <div class="machine-card"><a href="md-200f.html" class="machine-card-img"><img src="../assets/img/machine-md-200f.jpg" alt="MD-200F" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">Premade Pouch · Powder</p><h3 class="machine-card-name">MD-200F</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">304 스테인리스 스틸. 8 스테이션 로터리 파우더 자동 충진. 스크류·오거 계량 시스템 장착.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">30~60 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">무게</div><div class="machine-spec-mini-value">1,400kg</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-200f.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-            <div class="machine-card"><a href="md-200k.html" class="machine-card-img"><img src="../assets/img/machine-md-200k.jpg" alt="MD-200K" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">Premade Pouch · Granule</p><h3 class="machine-card-name">MD-200K</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">전자 저울·Z형 엘리베이터 장착. 건두부·생선·사탕·견과류·냉동식품 등 과립 대용량 충진.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">50~60 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">무게</div><div class="machine-spec-mini-value">1,800kg</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-200k.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-            <div class="machine-card"><a href="md-fm200.html" class="machine-card-img"><img src="../assets/img/machine-md-fm200.jpg" alt="MD-FM200" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">Coffee Bean Packing</p><h3 class="machine-card-name">MD-FM200</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">멀티 스테이션 로터리 원두 포장. 자립형·지퍼백·평백 등 다양한 파우치 호환. 높은 자동화율.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">6~18 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">무게</div><div class="machine-spec-mini-value">960kg</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-fm200.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-          </div>
-        </div>
-
-        <!-- 카테고리 6: 캡슐 머신 -->
-        <!-- CATEGORY: capsule | 캡슐 머신 | 3 cards: MD-JL60-2, MD-JL60, MD-JL60X -->
-        <div class="machines-category" id="capsule">
-          <h2 class="machines-category-title">캡슐 머신 <span>Capsule</span></h2>
-          <div class="machines-grid">
-            <div class="machine-card"><a href="md-jl60-2.html" class="machine-card-img"><img src="../assets/img/machine-md-jl60-2.jpg" alt="MD-JL60-2" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">Multi-Column · High Speed</p><h3 class="machine-card-name">MD-JL60-2</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">K-cup·에스프레소·돌체·라자 호환. 듀얼 컬럼 고속 절약형. PLC 서보 스크류 계량.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">60~80 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">무게</div><div class="machine-spec-mini-value">600kg</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-jl60-2.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-            <div class="machine-card"><a href="md-jl60.html" class="machine-card-img"><img src="../assets/img/machine-md-jl60.jpg" alt="MD-JL60" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">Linear Capsule</p><h3 class="machine-card-name">MD-JL60</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">K-cup·에스프레소·돌체·라자 호환. 직선형 확장 레이아웃. 서보 스크류 정밀 계량.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">30 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">무게</div><div class="machine-spec-mini-value">450kg</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-jl60.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-            <div class="machine-card"><a href="md-jl60x.html" class="machine-card-img"><img src="../assets/img/machine-md-jl60x.jpg" alt="MD-JL60X" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">Rotary Capsule</p><h3 class="machine-card-name">MD-JL60X</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">로터리 방식 캡슐 충진·실링·커팅. 컴팩트 200kg. K-cup·에스프레소·돌체·라자 호환.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">40 bags/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">무게</div><div class="machine-spec-mini-value">200kg</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-jl60x.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-          </div>
-        </div>
-
-        <!-- 카테고리 7: 카톤 포장 머신 -->
-        <!-- CATEGORY: cartoning | 카톤 포장 머신 | 1 card: MD-130 -->
-        <div class="machines-category" id="cartoning">
-          <h2 class="machines-category-title">카톤 포장 머신 <span>Cartoning</span></h2>
-          <div class="machines-grid">
-            <div class="machine-card"><a href="md-130.html" class="machine-card-img"><img src="../assets/img/machine-md-130.jpg" alt="MD-130" loading="lazy"/><div class="machine-card-img-overlay"><span>상세 보기 →</span></div></a><div class="machine-card-body"><p class="machine-card-tag">Auto Cartoning · Coffee Bag</p><h3 class="machine-card-name">MD-130</h3><p style="font-size:13px;color:var(--muted);margin:0;line-height:1.6;">완성된 드립백·커피백을 자동으로 카톤 박스에 적입하는 후공정 머신. 상류 라인과 직결되어 분당 5~30박스 안정 포장.</p><div class="machine-specs-mini"><div class="machine-spec-mini"><div class="machine-spec-mini-label">속도</div><div class="machine-spec-mini-value">5~30 box/min</div></div><div class="machine-spec-mini"><div class="machine-spec-mini-label">무게</div><div class="machine-spec-mini-value">1,800kg</div></div></div><div class="machine-card-actions"><a class="btn btn-ghost" href="md-130.html">상세 보기</a><a class="btn btn-primary" href="../contact.html">문의하기</a></div></div></div>
-          </div>
-        </div>
-
-        <!-- ── 문의 유도 박스 ── -->
-        <div class="lineup-inquiry-box">
-
-          <div class="lineup-inquiry-text">
-            <h4>관심 있는 모델이 있으신가요?</h4>
-            <p>위 모든 모델의 상세 스펙·가격·납기·설치 조건은 PNS 팔롬비니가 MDP 본사와 직접 조율해 드립니다. 카탈로그 공유·국내 도입 상담은 아래로 문의하세요.</p>
-          </div>
-          <a class="btn btn-primary" href="../contact.html">상담 문의하기 →</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ CTA ═══ -->
-    <section class="machines-cta">
-      <div class="container">
-        <h3>귀사의 생산 규모에 맞는 패키징 머신을 찾아드립니다</h3>
-        <p>처리량·설치 공간·예산을 알려주시면 드립백·티백·파우더·액체·프리메이드 파우치·캡슐·카톤 포장 7개 카테고리 27종 중 최적의 모델을 제안하고 정확한 견적과 설치·교육 일정을 안내드립니다. 스페셜티 로스터리부터 대량 가공 공장까지.</p>
-        <div class="machines-cta-btns">
-          <a class="btn btn-primary" href="../contact.html">머신 문의하기 →</a>
-          <a class="btn btn-ghost" href="mailto:sungpavla@daum.net" style="color:#fff;border-color:rgba(255,255,255,.3);">이메일 보내기</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
+<main class="hm">
+<section class="hm-top"><div class="w"><nav class="crumb" aria-label="현재 위치"><a href="../index.html">홈</a> › <span>패키징 머신</span></nav><div class="g"><div><h1>패키징 머신<small>드립백 포장기 · 티백 · 분말 · 액체 · 파우치 · 캡슐</small></h1><p class="d">PNS 팔롬비니는 포장기 제조사 MDP의 국내 공식 파트너사입니다. 드립백을 직접 생산하며 쓰는 장비를 포함해 27종을 소개합니다.</p><div class="hm-acts"><a class="hm-btn" href="../contact.html">도입 상담</a><a class="hm-link" href="../machines/#compare">27종 한눈에 비교</a></div></div><video class="ph" src="../assets/video/home-packaging.mp4" poster="../assets/img/home/packaging-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="드립백 포장기가 작동하는 영상"></video></div></div></section><section class="hm-sec pale"><div class="w"><h2>무엇을 포장하시나요?</h2><nav class="hm-pick" aria-label="포장기 종류"><a href="../machines/#drip-bag"><img src="../assets/img/machine-fg70.jpg" alt="" width="636" height="849" loading="lazy"><b>드립백 포장기</b><span>4종</span></a><a href="../machines/#tea-bag"><img src="../assets/img/machine-md-160-06.jpg" alt="" width="577" height="845" loading="lazy"><b>피라미드 티백 포장기</b><span>5종</span></a><a href="../machines/#powder-granule"><img src="../assets/img/machine-md-300f.jpg" alt="" width="552" height="854" loading="lazy"><b>분말·과립 포장기</b><span>7종</span></a><a href="../machines/#liquid"><img src="../assets/img/machine-md-60y.jpg" alt="" width="504" height="790" loading="lazy"><b>액체 포장기</b><span>3종</span></a><a href="../machines/#premade-pouch"><img src="../assets/img/machine-md-fm200.jpg" alt="" width="826" height="654" loading="lazy"><b>파우치 충전 포장기</b><span>4종</span></a><a href="../machines/#capsule"><img src="../assets/img/machine-md-jl60.jpg" alt="" width="660" height="881" loading="lazy"><b>커피 캡슐 충전기</b><span>3종</span></a><a href="../machines/#cartoning"><img src="../assets/img/machine-md-130.jpg" alt="" width="382" height="292" loading="lazy"><b>박스 포장기</b><span>1종</span></a></nav></div></section><section class="hm-sec hm-cat" id="drip-bag"><div class="w"><h2>드립백 포장기</h2><p class="lead">MD-181, FG-60, FG-70은 외포장까지 한 대로 마치고, MD-F11은 내포장만 맡습니다.</p><ul class="hm-mg"><li><a href="../machines/md-181.html"><img src="../assets/img/machine-md181.jpg" alt="MD-181 드립백 포장기 (입문형)" width="539" height="779" loading="lazy"><h3>MD-181</h3><p>드립백 포장기 (입문형)</p><p class="s">분당 30~45개 · 650kg</p></a></li><li><a href="../machines/fg-60.html"><img src="../assets/img/machine-fg60.jpg" alt="FG-60 드립백 자동 포장기 (중급형)" width="650" height="835" loading="lazy"><h3>FG-60</h3><p>드립백 자동 포장기 (중급형)</p><p class="s">분당 60개 · 800kg</p></a></li><li><a href="../machines/fg-70.html"><img src="../assets/img/machine-fg70.jpg" alt="FG-70 드립백 자동 포장기 (최상위 모델)" width="636" height="849" loading="lazy"><h3>FG-70</h3><p>드립백 자동 포장기 (최상위 모델)</p><p class="s">분당 60~70개 · 950kg</p></a></li><li><a href="../machines/md-f11.html"><img src="../assets/img/machine-md-f11.jpg" alt="MD-F11 드립백 내포장기" width="622" height="790" loading="lazy"><h3>MD-F11</h3><p>드립백 내포장기</p><p class="s">분당 30~50개 · 180kg</p></a></li></ul></div></section><section class="hm-sec pale"><div class="w"><div class="hm-two"><video src="../assets/video/oem-fg70.mp4" poster="../assets/img/web/oem-fg70-poster.webp" muted loop playsinline preload="none" data-play aria-label="FG-70 드립백 자동 포장기 작동 영상" class="tall"></video><div><h2>저희가 쓰는 장비입니다</h2><p>FG-70은 PNS 팔롬비니가 드립백을 만들 때 쓰는 장비입니다. 직접 운영해 본 경험으로 필요한 생산량과 필름, 주변 설비까지 상담해 드립니다.</p><table class="hm-tbl"><tbody><tr><th scope="row">생산 속도</th><td>분당 최대 70개</td></tr><tr><th scope="row">계량 오차</th><td>±0.1g</td></tr><tr><th scope="row">합격률</th><td>99.9%</td></tr></tbody></table><p><a class="hm-link" href="../machines/fg-70.html">FG-70 자세히 보기</a></p></div></div></div></section><section class="hm-sec hm-cat" id="tea-bag"><div class="w"><h2>피라미드 티백 포장기</h2><p class="lead">녹차와 홍차, 허브차를 삼각 티백으로 만듭니다.</p><ul class="hm-mg"><li><a href="../machines/md-160-06.html"><img src="../assets/img/machine-md-160-06.jpg" alt="MD-160-06 피라미드 티백 포장기" width="577" height="845" loading="lazy"><h3>MD-160-06</h3><p>피라미드 티백 포장기</p><p class="s">분당 50~60개 · 420kg</p></a></li><li><a href="../machines/md-160-06s.html"><img src="../assets/img/machine-md-160-06s.jpg" alt="MD-160-06S 피라미드 티백 외포장 일체형 포장기" width="647" height="563" loading="lazy"><h3>MD-160-06S</h3><p>피라미드 티백 외포장 일체형 포장기</p><p class="s">분당 30~50개 · 887kg</p></a></li><li><a href="../machines/md-160s-06.html"><img src="../assets/img/machine-md-160s-06.jpg" alt="MD-160S-06 수동 투입 컨베이어형 피라미드 티백 포장기" width="654" height="656" loading="lazy"><h3>MD-160S-06</h3><p>수동 투입 컨베이어형 피라미드 티백 포장기</p><p class="s">분당 30~50개 · 378kg</p></a></li><li><a href="../machines/md-lx12.html"><img src="../assets/img/machine-md-lx12.jpg" alt="MD-LX12 고속 피라미드 티백 포장기" width="534" height="795" loading="lazy"><h3>MD-LX12</h3><p>고속 피라미드 티백 포장기</p><p class="s">분당 80~100개 · 920kg</p></a></li><li><a href="../machines/md-ft100.html"><img src="../assets/img/machine-md-ft100.jpg" alt="MD-FT100 티백 실·라벨 부착기" width="597" height="770" loading="lazy"><h3>MD-FT100</h3><p>티백 실·라벨 부착기</p><p class="s">분당 90~100개</p></a></li></ul></div></section><section class="hm-sec hm-cat" id="powder-granule"><div class="w"><h2>분말·과립 포장기</h2><p class="lead">커피 분말, 말차, 분유, 견과류와 간식을 스틱이나 작은 봉투에 담습니다.</p><ul class="hm-mg"><li><a href="../machines/md-dc16-06.html"><img src="../assets/img/machine-md-dc16-06.jpg" alt="MD-DC16-06 6헤드 저울 과립 포장기" width="552" height="675" loading="lazy"><h3>MD-DC16-06</h3><p>6헤드 저울 과립 포장기</p><p class="s">분당 20~50개 · 560kg</p></a></li><li><a href="../machines/md-50f.html"><img src="../assets/img/machine-md-50f.jpg" alt="MD-50F 초음파 실링 분말 포장기" width="495" height="803" loading="lazy"><h3>MD-50F</h3><p>초음파 실링 분말 포장기</p><p class="s">분당 20~40개 · 450kg</p></a></li><li><a href="../machines/md-300f.html"><img src="../assets/img/machine-md-300f.jpg" alt="MD-300F 분말 포장기" width="552" height="854" loading="lazy"><h3>MD-300F</h3><p>분말 포장기</p><p class="s">분당 20~60개 · 320kg</p></a></li><li><a href="../machines/md-420k.html"><img src="../assets/img/machine-md-420k.jpg" alt="MD-420K 과립 자동 포장기" width="711" height="639" loading="lazy"><h3>MD-420K</h3><p>과립 자동 포장기</p><p class="s">분당 20~60개</p></a></li><li><a href="../machines/md-300k.html"><img src="../assets/img/machine-md-300k.jpg" alt="MD-300K 과립 포장기" width="550" height="832" loading="lazy"><h3>MD-300K</h3><p>과립 포장기</p><p class="s">분당 20~60개 · 350kg</p></a></li><li><a href="../machines/md-420f.html"><img src="../assets/img/machine-md-420f.jpg" alt="MD-420F 분말 자동 포장기" width="944" height="636" loading="lazy"><h3>MD-420F</h3><p>분말 자동 포장기</p><p class="s">분당 10~60개</p></a></li><li><a href="../machines/md-60f.html"><img src="../assets/img/machine-md-60f.jpg" alt="MD-60F 왕복식 라운드백 분말 포장기" width="515" height="818" loading="lazy"><h3>MD-60F</h3><p>왕복식 라운드백 분말 포장기</p><p class="s">분당 20~40개 · 390kg</p></a></li></ul></div></section><section class="hm-sec hm-cat" id="liquid"><div class="w"><h2>액체 포장기</h2><p class="lead">커피액, 꿀, 소스, 식초 같은 액체를 정량으로 담습니다.</p><ul class="hm-mg"><li><a href="../machines/md-60y.html"><img src="../assets/img/machine-md-60y.jpg" alt="MD-60Y 왕복식 액체 포장기" width="504" height="790" loading="lazy"><h3>MD-60Y</h3><p>왕복식 액체 포장기</p><p class="s">분당 20~40개 · 390kg</p></a></li><li><a href="../machines/md-300y.html"><img src="../assets/img/machine-md-300y.jpg" alt="MD-300Y 액체 포장기" width="558" height="859" loading="lazy"><h3>MD-300Y</h3><p>액체 포장기</p><p class="s">분당 20~60개 · 390kg</p></a></li><li><a href="../machines/md-420y.html"><img src="../assets/img/machine-md-420y.jpg" alt="MD-420Y 액체 자동 포장기" width="836" height="580" loading="lazy"><h3>MD-420Y</h3><p>액체 자동 포장기</p><p class="s">분당 20~60개</p></a></li></ul></div></section><section class="hm-sec hm-cat" id="premade-pouch"><div class="w"><h2>파우치 충전 포장기</h2><p class="lead">이미 만들어진 봉투를 열어 채우고 밀봉합니다. 원두 봉투 포장에도 씁니다.</p><ul class="hm-mg"><li><a href="../machines/md-200j.html"><img src="../assets/img/machine-md-200j.jpg" alt="MD-200J 소스·액체 파우치 충전 포장기" width="878" height="616" loading="lazy"><h3>MD-200J</h3><p>소스·액체 파우치 충전 포장기</p><p class="s">분당 35~60개 · 1,400kg</p></a></li><li><a href="../machines/md-200f.html"><img src="../assets/img/machine-md-200f.jpg" alt="MD-200F 분말 파우치 충전 포장기" width="890" height="557" loading="lazy"><h3>MD-200F</h3><p>분말 파우치 충전 포장기</p><p class="s">분당 35~60개 · 1,400kg</p></a></li><li><a href="../machines/md-200k.html"><img src="../assets/img/machine-md-200k.jpg" alt="MD-200K 과립 파우치 충전 포장기" width="795" height="827" loading="lazy"><h3>MD-200K</h3><p>과립 파우치 충전 포장기</p><p class="s">분당 35~60개 · 1,400kg</p></a></li><li><a href="../machines/md-fm200.html"><img src="../assets/img/machine-md-fm200.jpg" alt="MD-FM200 원두 파우치 포장기" width="826" height="654" loading="lazy"><h3>MD-FM200</h3><p>원두 파우치 포장기</p><p class="s">분당 8~15개 · 900kg (본체)</p></a></li></ul></div></section><section class="hm-sec pale"><div class="w"><h2>원두 포장기가 작동하는 모습</h2><div class="hm-vids"><figure><video src="../assets/video/web-fm100.mp4" poster="../assets/img/web/web-fm100-poster.webp" muted loop playsinline preload="none" data-play aria-label="FM100 원두 포장기 작동 영상"></video><figcaption><b>FM100</b>봉투가 들어오면 계량, 충전, 초음파 밀봉, 날짜 인쇄까지 이어집니다. 충전량과 속도는 작동 중에도 터치스크린으로 바꿀 수 있습니다.</figcaption></figure><figure><video src="../assets/video/web-fm200.mp4" poster="../assets/img/web/web-fm200-poster.webp" muted loop playsinline preload="none" data-play aria-label="FM200 원두 포장기 작동 영상"></video><figcaption><b>FM200</b>작업대가 회전하며 봉투를 열고, 채우고, 가스를 넣어 밀봉합니다. 스탠드형, 지퍼형, M자형 봉투에 맞습니다.</figcaption></figure></div></div></section><section class="hm-sec hm-cat" id="capsule"><div class="w"><h2>커피 캡슐 충전기</h2><p class="lead">K-cup, 에스프레소, 돌체, 라자 캡슐을 만들 수 있습니다.</p><ul class="hm-mg"><li><a href="../machines/md-jl60-2.html"><img src="../assets/img/machine-md-jl60-2.jpg" alt="MD-JL60-2 2열 커피 캡슐 충전기" width="1087" height="637" loading="lazy"><h3>MD-JL60-2</h3><p>2열 커피 캡슐 충전기</p><p class="s">분당 60~80개 · 600kg</p></a></li><li><a href="../machines/md-jl60.html"><img src="../assets/img/machine-md-jl60.jpg" alt="MD-JL60 커피 캡슐 충전기" width="660" height="881" loading="lazy"><h3>MD-JL60</h3><p>커피 캡슐 충전기</p><p class="s">분당 30~40개 · 450kg</p></a></li><li><a href="../machines/md-jl60x.html"><img src="../assets/img/machine-md-jl60x.jpg" alt="MD-JL60X 로터리 커피 캡슐 충전기" width="679" height="702" loading="lazy"><h3>MD-JL60X</h3><p>로터리 커피 캡슐 충전기</p><p class="s">분당 40개 · 300kg</p></a></li></ul></div></section><section class="hm-sec hm-cat" id="cartoning"><div class="w"><h2>박스 포장기</h2><p class="lead">완성된 드립백을 종이 박스에 담는 마지막 공정입니다.</p><ul class="hm-mg"><li><a href="../machines/md-130.html"><img src="../assets/img/machine-md-130.jpg" alt="MD-130 드립백 박스 포장기 (카토너)" width="382" height="292" loading="lazy"><h3>MD-130</h3><p>드립백 박스 포장기 (카토너)</p><p class="s">분당 5~30박스 · 약 1,800kg</p></a></li></ul></div></section><section class="hm-sec pale" id="compare"><div class="w"><h2>27종 한눈에 비교</h2><div class="hm-scroll"><table class="hm-tbl wide"><thead><tr><th scope="col">모델</th><th scope="col">종류</th><th scope="col">속도</th><th scope="col">계량 오차</th><th scope="col">무게</th></tr></thead><tbody><tr><th scope="row"><a class="hm-link" href="../machines/md-181.html">MD-181</a></th><td>드립백 포장기 (입문형)</td><td>분당 30~45개</td><td>±0.2g</td><td>650kg</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/fg-60.html">FG-60</a></th><td>드립백 자동 포장기 (중급형)</td><td>분당 60개</td><td>±0.15g</td><td>800kg</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/fg-70.html">FG-70</a></th><td>드립백 자동 포장기 (최상위 모델)</td><td>분당 60~70개</td><td>±0.1g</td><td>950kg</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/md-f11.html">MD-F11</a></th><td>드립백 내포장기</td><td>분당 30~50개</td><td>±0.2g</td><td>180kg</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/md-160-06.html">MD-160-06</a></th><td>피라미드 티백 포장기</td><td>분당 50~60개</td><td>±0.2g</td><td>420kg</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/md-160-06s.html">MD-160-06S</a></th><td>피라미드 티백 외포장 일체형 포장기</td><td>분당 30~50개</td><td>±0.2g</td><td>887kg</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/md-160s-06.html">MD-160S-06</a></th><td>수동 투입 컨베이어형 피라미드 티백 포장기</td><td>분당 30~50개</td><td>±0.2g</td><td>378kg</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/md-lx12.html">MD-LX12</a></th><td>고속 피라미드 티백 포장기</td><td>분당 80~100개</td><td>±0.2g</td><td>920kg</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/md-ft100.html">MD-FT100</a></th><td>티백 실·라벨 부착기</td><td>분당 90~100개</td><td>문의</td><td>문의</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/md-dc16-06.html">MD-DC16-06</a></th><td>6헤드 저울 과립 포장기</td><td>분당 20~50개</td><td>±0.2g</td><td>560kg</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/md-50f.html">MD-50F</a></th><td>초음파 실링 분말 포장기</td><td>분당 20~40개</td><td>±0.2g</td><td>450kg</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/md-300f.html">MD-300F</a></th><td>분말 포장기</td><td>분당 20~60개</td><td>±0.2g</td><td>320kg</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/md-420k.html">MD-420K</a></th><td>과립 자동 포장기</td><td>분당 20~60개</td><td>문의</td><td>문의</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/md-300k.html">MD-300K</a></th><td>과립 포장기</td><td>분당 20~60개</td><td>±0.2g</td><td>350kg</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/md-420f.html">MD-420F</a></th><td>분말 자동 포장기</td><td>분당 10~60개</td><td>문의</td><td>문의</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/md-60f.html">MD-60F</a></th><td>왕복식 라운드백 분말 포장기</td><td>분당 20~40개</td><td>±0.2g</td><td>390kg</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/md-60y.html">MD-60Y</a></th><td>왕복식 액체 포장기</td><td>분당 20~40개</td><td>±0.2g</td><td>390kg</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/md-300y.html">MD-300Y</a></th><td>액체 포장기</td><td>분당 20~60개</td><td>±0.2g</td><td>390kg</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/md-420y.html">MD-420Y</a></th><td>액체 자동 포장기</td><td>분당 20~60개</td><td>문의</td><td>문의</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/md-200j.html">MD-200J</a></th><td>소스·액체 파우치 충전 포장기</td><td>분당 35~60개</td><td>문의</td><td>1,400kg</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/md-200f.html">MD-200F</a></th><td>분말 파우치 충전 포장기</td><td>분당 35~60개</td><td>문의</td><td>1,400kg</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/md-200k.html">MD-200K</a></th><td>과립 파우치 충전 포장기</td><td>분당 35~60개</td><td>문의</td><td>1,400kg</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/md-fm200.html">MD-FM200</a></th><td>원두 파우치 포장기</td><td>분당 8~15개</td><td>문의</td><td>900kg (본체)</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/md-jl60-2.html">MD-JL60-2</a></th><td>2열 커피 캡슐 충전기</td><td>분당 60~80개</td><td>±0.2g</td><td>600kg</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/md-jl60.html">MD-JL60</a></th><td>커피 캡슐 충전기</td><td>분당 30~40개</td><td>±0.2g</td><td>450kg</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/md-jl60x.html">MD-JL60X</a></th><td>로터리 커피 캡슐 충전기</td><td>분당 40개</td><td>±0.2g</td><td>300kg</td></tr><tr><th scope="row"><a class="hm-link" href="../machines/md-130.html">MD-130</a></th><td>드립백 박스 포장기 (카토너)</td><td>분당 5~30박스</td><td>문의</td><td>약 1,800kg</td></tr></tbody></table></div></div></section><section class="hm-sec"><div class="w"><h2>함께 필요한 설비</h2><p class="lead">질소 포장과 공압 장치를 쓰는 라인에 필요한 설비입니다. 머신과 함께 구성해 드립니다.</p><ul class="hm-mg five"><li><img src="../assets/img/acc-air-compressor.jpg" alt="식품용 공기 압축기" width="800" height="800" loading="lazy"><h3>식품용 공기 압축기</h3></li><li><img src="../assets/img/acc-air-dryer.jpg" alt="식품용 공기 건조기" width="395" height="400" loading="lazy"><h3>식품용 공기 건조기</h3></li><li><img src="../assets/img/acc-nitrogen-generator.png" alt="질소 발생기" width="500" height="500" loading="lazy"><h3>질소 발생기</h3></li><li><img src="../assets/img/web/acc-nitrogen-tanks.webp" alt="질소·산소 탱크" width="891" height="1600" loading="lazy"><h3>질소·산소 탱크</h3></li><li><img src="../assets/img/web/acc-everything-else.webp" alt="전체 구성 예시" width="1600" height="947" loading="lazy"><h3>전체 구성 예시</h3></li></ul></div></section><section class="hm-sec pale"><div class="w"><div class="hm-two"><div><h2>MDP 국내 공식 파트너사</h2><p>MDP Intelligent는 드립백, 티백, 분말, 액체, 캡슐 포장기를 설계하고 생산하는 전문 제조사입니다. PNS 팔롬비니가 국내에서 사양 협의와 도입 상담, 한국어 기술 지원을 맡습니다.</p></div><img src="../assets/img/partners/mdp.png" alt="MDP Intelligent 로고" width="136" height="46" class="logo" loading="lazy"></div></div></section><section class="hm-ct" id="contact"><div class="w"><h2>어떤 제품을, 하루에 얼마나 만드시나요?</h2><p style="margin-top:14px">생산량과 설치 공간, 예산을 알려주시면 알맞은 모델을 골라 가격과 납기를 안내해 드립니다.</p><a class="hm-btn" href="../contact.html" style="background:#fff;color:#2B1D14;margin-top:28px">도입 상담</a> <a class="hm-link" href="tel:010-2604-5567" style="margin-left:20px">010-2604-5567</a></div></section>
+</main>
+<footer class="site-footer">
       <div class="container">
         <div class="footer-sitemap">
           <div class="footer-col">
             <h4>브랜드</h4>
             <a href="../index.html#about">회사 소개</a>
             <a href="../index.html#tech">기술력</a>
-            <a href="../index.html#heritage">헤리티지</a>
+            <a href="../index.html#heritage">소스</a>
             <a href="../index.html#faq">FAQ</a>
           </div>
           <div class="footer-col">
@@ -780,266 +150,24 @@
         </div>
         <div class="footer-bottom">
           <p>© <span id="year"></span> PNS 팔롬비니. All rights reserved.</p>
-          <p class="footer-sub">원두에서 패키지까지 · Caffè Palombini Heritage · Volcano Ruby · Custom Drip Bag · Packaging Machines</p>
+          <p class="footer-sub" data-i18n="footer-sub">원두에서 패키지까지 · Caffè Palombini Heritage · Volcano Ruby · Custom Drip Bag · Packaging Machines</p>
         </div>
       </div>
     </footer>
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-    const h = document.querySelector('.site-header');
-    window.addEventListener('scroll', () => h.classList.toggle('scrolled', window.scrollY > 20), {passive:true});
-  </script>
-  <script>
-    window.T = [
-      /* ── Breadcrumb ── */
-      ['.breadcrumb a', 'Home'],
-      ['.breadcrumb span:last-child', 'Packaging Machines'],
-      ['.page-hero h1', 'MDP Machines<br/>Full Lineup'],
-
-      /* ── Video Showcase Section ── */
-      ['.machines-category-title', 'Machine Demo Videos <span>Machine Demos</span>', 0],
-
-      /* ── Hero Video Overlay ── */
-      ['.machine-hero-video-overlay p:first-child', 'MDP Intelligent · Packaging Machines'],
-      ['.machine-hero-video-overlay h2', 'Drip Bag · Tea Bag · Capsule,<br/>All-in-One Packaging Solutions'],
-      ['.machine-hero-video-overlay p:nth-child(3)', 'Dosing, filling, sealing, cutting, and printing — all in one machine. We offer the optimal packaging solution for every scale, from small startups to large-scale production facilities.'],
-      ['.machine-hero-stat span', 'Machine Lineup', 0],
-      ['.machine-hero-stat span', 'Max Production Speed', 1],
-      ['.machine-hero-stat span', 'Pass Rate', 2],
-      ['.machine-hero-video-overlay .btn-primary', 'Machine Inquiry \u2192'],
-
-      /* ── Page Hero ── */
-      /* removed — now handled above */
-      ['.page-hero-inner > p:last-child', 'Drip bags, tea bags, powder, liquid, premade pouch, and capsules — 26 models. We help you find the ideal packaging machine for your production scale and budget.'],
-
-      /* ── Comparison Table Headers ── */
-      ['.specs-table thead th', 'Model', 0],
-      ['.specs-table thead th', 'Type', 1],
-      ['.specs-table thead th', 'Max Speed', 2],
-      ['.specs-table thead th', 'Accuracy', 3],
-      ['.specs-table thead th', 'Weight', 4],
-
-      /* ── Comparison Table — Type Column (indices account for group header rows) ── */
-      /* Drip Bag: rows 2-5 */
-      ['.specs-table tbody tr:nth-child(2) td:nth-child(2)', 'Drip Bag'],
-      ['.specs-table tbody tr:nth-child(3) td:nth-child(2)', 'Drip Bag'],
-      ['.specs-table tbody tr:nth-child(4) td:nth-child(2)', 'Drip Bag'],
-      ['.specs-table tbody tr:nth-child(5) td:nth-child(2)', 'Drip Bag (Inner)'],
-      /* Pyramid Tea Bag: rows 7-11 */
-      ['.specs-table tbody tr:nth-child(7) td:nth-child(2)', 'Pyramid Tea Bag'],
-      ['.specs-table tbody tr:nth-child(8) td:nth-child(2)', 'Pyramid + Overwrap'],
-      ['.specs-table tbody tr:nth-child(9) td:nth-child(2)', 'Pyramid + Hand Filling'],
-      ['.specs-table tbody tr:nth-child(10) td:nth-child(2)', 'Pyramid High Speed'],
-      ['.specs-table tbody tr:nth-child(11) td:nth-child(2)', 'Tea Bag Tagging'],
-      /* Powder & Granule: rows 13-19 */
-      ['.specs-table tbody tr:nth-child(13) td:nth-child(2)', 'Granule Packing'],
-      ['.specs-table tbody tr:nth-child(14) td:nth-child(2)', 'Powder \u00b7 Ultrasonic'],
-      ['.specs-table tbody tr:nth-child(15) td:nth-child(2)', 'Powder Packaging'],
-      ['.specs-table tbody tr:nth-child(16) td:nth-child(2)', 'Granule Packaging'],
-      ['.specs-table tbody tr:nth-child(17) td:nth-child(2)', 'Granule Packaging'],
-      ['.specs-table tbody tr:nth-child(18) td:nth-child(2)', 'Auto Powder'],
-      ['.specs-table tbody tr:nth-child(19) td:nth-child(2)', 'Reciprocating Powder'],
-      /* Liquid: rows 21-23 */
-      ['.specs-table tbody tr:nth-child(21) td:nth-child(2)', 'Liquid Bag'],
-      ['.specs-table tbody tr:nth-child(22) td:nth-child(2)', 'Liquid Packaging'],
-      ['.specs-table tbody tr:nth-child(23) td:nth-child(2)', 'Auto Liquid'],
-      /* Premade Pouch: rows 25-28 */
-      ['.specs-table tbody tr:nth-child(25) td:nth-child(2)', 'Premade Sauce'],
-      ['.specs-table tbody tr:nth-child(26) td:nth-child(2)', 'Premade Powder'],
-      ['.specs-table tbody tr:nth-child(27) td:nth-child(2)', 'Premade Granule'],
-      ['.specs-table tbody tr:nth-child(28) td:nth-child(2)', 'Coffee Bean'],
-      /* Capsule: rows 30-32 */
-      ['.specs-table tbody tr:nth-child(30) td:nth-child(2)', 'Coffee Capsule'],
-      ['.specs-table tbody tr:nth-child(31) td:nth-child(2)', 'Coffee Capsule'],
-      ['.specs-table tbody tr:nth-child(32) td:nth-child(2)', 'Rotary Capsule'],
-
-      /* ── Category Headings ── */
-      ['.machines-category-title', 'Drip Bag Machines <span>Drip Bag</span>', 1],
-      ['.machines-category-title', 'Pyramid Tea Bag Machines <span>Tea Bag</span>', 2],
-      ['.machines-category-title', 'Powder & Granule Bag Machines <span>Powder & Granule</span>', 3],
-      ['.machines-category-title', 'Liquid Packaging Machines <span>Liquid</span>', 4],
-      ['.machines-category-title', 'Premade Pouch Machines <span>Premade Pouch</span>', 5],
-      ['.machines-category-title', 'Capsule Machines <span>Capsule</span>', 6],
-      ['.machines-category-title', 'Cartoning Machines <span>Cartoning</span>', 7],
-
-      /* ── Cartoning category card description ── */
-      ['.machines-category:nth-child(7) .machine-card:nth-child(1) .machine-card-body > p:not(.machine-card-tag)', 'Automatic cartoning machine for finished drip bags and coffee pouches. Directly integrates with upstream packaging lines for stable 5~30 boxes per minute.'],
-
-      /* ── Machine Card Descriptions ── */
-      /* -- Drip Bag category -- */
-      ['.machines-category:nth-child(1) .machine-card:nth-child(1) .machine-card-body > p:not(.machine-card-tag)', 'Coffee powder and small granule packaging. Integrated dosing, filling, sealing, cutting, counting, and printing. Ultrasonic inner bag sealing.'],
-      ['.machines-category:nth-child(1) .machine-card:nth-child(2) .machine-card-body > p:not(.machine-card-tag)', 'Fully automatic tracking and positioning. One-click startup enables single-operator multi-unit operation. Built-in nitrogen flush on each line.'],
-      ['.machines-category:nth-child(1) .machine-card:nth-child(3) .machine-card-body > p:not(.machine-card-tag)', 'Mitsubishi PLC 5U high-speed processing. 3D integrated outer bag forming. Robotic clamping for maximum stability.'],
-      ['.machines-category:nth-child(1) .machine-card:nth-child(4) .machine-card-body > p:not(.machine-card-tag)', 'Automatic tracking and positioning. One-click startup. Integrated inner bag, outer bag, and date printing.'],
-
-      /* -- Pyramid Tea Bag category -- */
-      ['.machines-category:nth-child(2) .machine-card:nth-child(1) .machine-card-body > p:not(.machine-card-tag)', 'Multi-material: green tea, black tea, coffee, and more. Compatible with nylon, PET, non-woven, and PLA. Ultrasonic sealing for strong, clean bags.'],
-      ['.machines-category:nth-child(2) .machine-card:nth-child(2) .machine-card-body > p:not(.machine-card-tag)', 'Inner bag + outer bag overwrap packaging. Precision servo module forking. Automatic defect detection.'],
-      ['.machines-category:nth-child(2) .machine-card:nth-child(3) .machine-card-body > p:not(.machine-card-tag)', 'Z hand-filling conveyor. Manual multi-material feeding with multi-formula combinations. Compatible with nylon, PET, and PLA.'],
-      ['.machines-category:nth-child(2) .machine-card:nth-child(4) .machine-card-body > p:not(.machine-card-tag)', 'Continuous film feeding with horizontal sealing. Multi-head scale automatic dosing. 36% less waste compared to similar machines.'],
-      ['.machines-category:nth-child(2) .machine-card:nth-child(5) .machine-card-body > p:not(.machine-card-tag)', 'I, W, and L-type string tag labeling. 4-servo stable performance. Auto alarm and shutdown for missing string or label.'],
-
-      /* -- Powder & Granule category -- */
-      ['.machines-category:nth-child(3) .machine-card:nth-child(1) .machine-card-body > p:not(.machine-card-tag)', '6-head electronic load cell. Multi-component packing for green tea, herbal ingredients, granules, and more. Quick material changeover.'],
-      ['.machines-category:nth-child(3) .machine-card:nth-child(2) .machine-card-body > p:not(.machine-card-tag)', 'Ultrasonic sealing for clean seal finish. Non-woven film packaging for activated charcoal, mushroom, coffee powder, and more.'],
-      ['.machines-category:nth-child(3) .machine-card:nth-child(3) .machine-card-body > p:not(.machine-card-tag)', 'Food, pharmaceutical, chemical, and cosmetic powder. PLC touchscreen control. 3-side and back-seal options available.'],
-      ['.machines-category:nth-child(3) .machine-card:nth-child(4) .machine-card-body > p:not(.machine-card-tag)', 'Automatic precision packaging for puffed snacks, pistachios, candy, cake, frozen food, and other bulk or block materials.'],
-      ['.machines-category:nth-child(3) .machine-card:nth-child(5) .machine-card-body > p:not(.machine-card-tag)', 'Granule measuring cup packaging for food, pharma, chemical, and cosmetic industries. PLC touchscreen, pneumatic sealing. 3-side, 4-side, and back-seal options.'],
-      ['.machines-category:nth-child(3) .machine-card:nth-child(6) .machine-card-body > p:not(.machine-card-tag)', 'Siemens color touchscreen PLC control. Automatic precision packaging for milk powder, wheat flour, starch, coffee powder, and more.'],
-      ['.machines-category:nth-child(3) .machine-card:nth-child(7) .machine-card-body > p:not(.machine-card-tag)', 'Reciprocating round-corner bag packaging for coffee, matcha, milk powder, protein powder, herbs, and spice. Screw filler dosing.'],
-
-      /* -- Liquid category -- */
-      ['.machines-category:nth-child(4) .machine-card:nth-child(1) .machine-card-body > p:not(.machine-card-tag)', 'Automatic round-corner bag packaging for coffee extract, enzyme, honey, vinegar, and other liquids. Specialized punching, sealing, and cutting.'],
-      ['.machines-category:nth-child(4) .machine-card:nth-child(2) .machine-card-body > p:not(.machine-card-tag)', 'Pump metering liquid packaging for food, pharma, chemical, and cosmetic industries. PLC touchscreen, PID temperature control. 3-side, 4-side, and back-seal.'],
-      ['.machines-category:nth-child(4) .machine-card:nth-child(3) .machine-card-body > p:not(.machine-card-tag)', 'Automatic packaging for milk, cooking oil, chili sauce, ketchup, shampoo, sauce, jam, and more. Servo-positioned film alignment.'],
-
-      /* -- Premade Pouch category -- */
-      ['.machines-category:nth-child(5) .machine-card:nth-child(1) .machine-card-body > p:not(.machine-card-tag)', '304 stainless steel construction. 8-station rotary automatic sauce and liquid filling. Compatible with various pouch formats.'],
-      ['.machines-category:nth-child(5) .machine-card:nth-child(2) .machine-card-body > p:not(.machine-card-tag)', '304 stainless steel. 8-station rotary automatic powder filling. Equipped with screw and auger metering system.'],
-      ['.machines-category:nth-child(5) .machine-card:nth-child(3) .machine-card-body > p:not(.machine-card-tag)', 'Electronic scale with Z-shaped elevator. Large-capacity granule filling for dried tofu, fish, candy, nuts, frozen food, and more.'],
-      ['.machines-category:nth-child(5) .machine-card:nth-child(4) .machine-card-body > p:not(.machine-card-tag)', 'Multi-station rotary coffee bean packaging. Compatible with stand-up, zipper, flat, and various pouch formats. High automation rate.'],
-
-      /* -- Capsule category -- */
-      ['.machines-category:nth-child(6) .machine-card:nth-child(1) .machine-card-body > p:not(.machine-card-tag)', 'Compatible with K-Cup, espresso, Dolce Gusto, and Lavazza capsules. Dual-column high-speed economy model. PLC servo screw dosing.'],
-      ['.machines-category:nth-child(6) .machine-card:nth-child(2) .machine-card-body > p:not(.machine-card-tag)', 'Compatible with K-Cup, espresso, Dolce Gusto, and Lavazza capsules. Extensible linear layout. Servo screw precision dosing.'],
-      ['.machines-category:nth-child(6) .machine-card:nth-child(3) .machine-card-body > p:not(.machine-card-tag)', 'Rotary capsule filling, sealing, and cutting. Compact 200kg. Compatible with K-Cup, espresso, Dolce Gusto, and Lavazza.'],
-
-      /* ── Machine Card Tag (MD-F11) ── */
-      ['.machines-category:nth-child(1) .machine-card:nth-child(4) .machine-card-tag', 'Inner Bag Only'],
-
-      /* ── Machine Card Spec Labels ── */
-      ['.machine-spec-mini-label', 'Speed', 'all'],
-
-      /* ── Fix non-speed spec labels individually ── */
-      /* Cat 1: Drip Bag */
-      ['.machines-category:nth-child(1) .machine-card:nth-child(1) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Accuracy'],
-      ['.machines-category:nth-child(1) .machine-card:nth-child(2) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Accuracy'],
-      ['.machines-category:nth-child(1) .machine-card:nth-child(3) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Accuracy'],
-      ['.machines-category:nth-child(1) .machine-card:nth-child(4) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Weight'],
-      /* Cat 2: Tea Bag */
-      ['.machines-category:nth-child(2) .machine-card:nth-child(1) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Weight'],
-      ['.machines-category:nth-child(2) .machine-card:nth-child(2) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Weight'],
-      ['.machines-category:nth-child(2) .machine-card:nth-child(3) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Weight'],
-      ['.machines-category:nth-child(2) .machine-card:nth-child(4) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Weight'],
-      ['.machines-category:nth-child(2) .machine-card:nth-child(5) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Voltage'],
-      /* Cat 3: Powder & Granule */
-      ['.machines-category:nth-child(3) .machine-card:nth-child(1) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Weight'],
-      ['.machines-category:nth-child(3) .machine-card:nth-child(2) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Weight'],
-      ['.machines-category:nth-child(3) .machine-card:nth-child(3) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Weight'],
-      ['.machines-category:nth-child(3) .machine-card:nth-child(4) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Pass Rate'],
-      ['.machines-category:nth-child(3) .machine-card:nth-child(5) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Weight'],
-      ['.machines-category:nth-child(3) .machine-card:nth-child(6) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Pass Rate'],
-      ['.machines-category:nth-child(3) .machine-card:nth-child(7) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Weight'],
-      /* Cat 4: Liquid */
-      ['.machines-category:nth-child(4) .machine-card:nth-child(1) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Weight'],
-      ['.machines-category:nth-child(4) .machine-card:nth-child(2) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Weight'],
-      ['.machines-category:nth-child(4) .machine-card:nth-child(3) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Pass Rate'],
-      /* Cat 5: Premade Pouch */
-      ['.machines-category:nth-child(5) .machine-card:nth-child(1) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Weight'],
-      ['.machines-category:nth-child(5) .machine-card:nth-child(2) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Weight'],
-      ['.machines-category:nth-child(5) .machine-card:nth-child(3) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Weight'],
-      ['.machines-category:nth-child(5) .machine-card:nth-child(4) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Weight'],
-      /* Cat 6: Capsule */
-      ['.machines-category:nth-child(6) .machine-card:nth-child(1) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Weight'],
-      ['.machines-category:nth-child(6) .machine-card:nth-child(2) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Weight'],
-      ['.machines-category:nth-child(6) .machine-card:nth-child(3) .machine-spec-mini:nth-child(2) .machine-spec-mini-label', 'Weight'],
-
-      /* ── Machine Card Image Overlays ── */
-      ['.machine-card-img-overlay span', 'View Details \u2192', 'all'],
-
-      /* ── Machine Card Buttons ── */
-      ['.machine-card-actions .btn-ghost', 'View Details', 'all'],
-      ['.machine-card-actions .btn-primary', 'Inquire', 'all'],
-
-      /* ── Inquiry Box ── */
-      ['.lineup-inquiry-text h4', 'Interested in a specific model?'],
-      ['.lineup-inquiry-text p', 'PNS Palombini coordinates detailed specs, pricing, lead times, and installation directly with MDP headquarters. Contact us below for catalog sharing and domestic import consultations.'],
-      ['.lineup-inquiry-box .btn-primary', 'Request Consultation \u2192'],
-
-      /* ── Dark CTA Section ── */
-      ['.machines-cta h3', 'Finding the Right Packaging Machine for Your Production Scale'],
-      ['.machines-cta p', 'Tell us your throughput, installation space, and budget — we\u2019ll recommend the optimal model from our 27 machines across 7 categories (drip bag, tea bag, powder, liquid, premade pouch, capsule, cartoning) with precise quotes and installation/training schedules. From specialty roasters to large-scale processing plants.'],
-      ['.machines-cta .btn-primary', 'Machine Inquiry \u2192'],
-      ['.machines-cta .btn-ghost', 'Send Email'],
-
-      /* ── Header CTA ── */
-      ['.header-actions .btn-primary', 'Machine Inquiry'],
-
-      /* ── Footer ── */
-      ['.site-footer .footer-inner > p:nth-child(2)', '\u00a9 <span id="year"></span> PNS Palombini. All rights reserved.'],
-      ['.footer-sub', 'Packaging Machines \u00b7 B2B Solutions \u00b7 MDP Intelligent Equipment']
-    ];
-  </script>
-  <script src="../assets/js/main.js"></script>
-
-  <!-- JSON-LD: BreadcrumbList -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.pnscoffee.com/" },
-      { "@type": "ListItem", "position": 2, "name": "패키징 머신", "item": "https://www.pnscoffee.com/machines/" }
-    ]
-  }
-  </script>
-  <script>
-  (function(){
-    var slides = document.querySelectorAll('.mh-slide');
-    if (slides.length < 2) return;
-    var idx = 0;
-    setInterval(function(){
-      slides[idx].classList.remove('active');
-      idx = (idx + 1) % slides.length;
-      slides[idx].classList.add('active');
-    }, 3000);
-  })();
-  </script>
-
-  <button class="scroll-top" id="scrollTopBtn" aria-label="맨 위로 이동" title="맨 위로">
-  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
-       fill="none" stroke="currentColor" stroke-width="2.5"
-       stroke-linecap="round" stroke-linejoin="round">
-    <polyline points="18 15 12 9 6 15"/>
-  </svg>
-</button>
-
-  <!-- Google Translate -->
-  <script>
-  function googleTranslateElementInit() {
-    new google.translate.TranslateElement({
-      pageLanguage: 'ko',
-      includedLanguages: 'en,zh-CN,zh-TW,ja,vi',
-      autoDisplay: false
-    }, 'google_translate_element');
-  }
-  </script>
+<script src="../assets/js/main.js"></script>
+<script>
+(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('[data-play]').forEach(v=>v.controls=true);return}
+const o=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting?x.target.play().catch(()=>{}):x.target.pause()),{rootMargin:'100px'});document.querySelectorAll('[data-play]').forEach(v=>o.observe(v))})();
+</script>
+<script>
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+      pageLanguage: 'ko',
+      includedLanguages: 'en,zh-CN,zh-TW,ja,vi',
+      autoDisplay: false
+    }, 'google_translate_element');
+  }
+  </script>
   <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-  <script>
-  /* 비디오: 화면에 보일 때만 로드+재생, 벗어나면 완전 언로드
-     저사양 기기(Galaxy A3 등)의 하드웨어 디코더 제한 우회 */
-  (function(){
-    var videos = document.querySelectorAll('.video-card video[data-src]');
-    if (!videos.length) return;
-    var io = new IntersectionObserver(function(entries) {
-      entries.forEach(function(e) {
-        var v = e.target;
-        if (e.isIntersecting) {
-          if (!v.getAttribute('src') && v.dataset.src) {
-            v.src = v.dataset.src;
-          }
-          v.play().catch(function(){});
-        } else {
-          v.pause();
-          if (v.getAttribute('src')) {
-            v.removeAttribute('src');
-            v.load();
-          }
-        }
-      });
-    }, { threshold: 0.15 });
-    videos.forEach(function(v) { io.observe(v); });
-  })();
-  </script>
 </body>
 </html>

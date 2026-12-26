@@ -301,3 +301,45 @@ body:has(.hm-form) .mobile-sticky-cta{display:none!important}
   .cd-btn{padding:15px 20px}
 }
 @media(max-width:860px){.hm-plist.wide>div:first-child{grid-column:1/-1}}
+
+
+/* ── 장비 · B2B 상품 ── */
+.hm-mc .mc{width:100%;height:clamp(320px,42vw,560px)!important;object-fit:contain;justify-self:center}
+.hm-two.top{align-items:start}
+.hm-ul{margin:36px 0 0;padding:0;list-style:none}
+.hm-ul li{padding:12px 0;border-top:1px solid #D9CDBF}
+.hm-ul li:last-child{border-bottom:1px solid #D9CDBF}
+.hm-spec{display:grid;grid-template-columns:4fr 8fr;gap:40px}
+.hm-spec .hm-tbl{margin-top:0}
+.hm-pick{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin-top:36px}
+.hm-pick img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;padding:12px;box-sizing:border-box;margin-bottom:12px}
+.hm-pick b{display:block;letter-spacing:-.03em;line-height:1.4}
+.hm-pick span{color:var(--soft);font-size:15px}
+.hm-pick a:hover b,.hm-mg a:hover h3{text-decoration:underline;text-underline-offset:5px}
+.hm-cat+.hm-cat{padding-top:0}
+.hm-mg{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:48px 24px}
+.hm-mg.five{grid-template-columns:repeat(5,1fr)}
+.hm-mg img{width:100%;aspect-ratio:1;object-fit:contain}
+.hm-mg h3{margin:14px 0 2px;font-size:20px}
+.hm-mg p{color:var(--soft)}
+.hm-mg .s{font-size:15px;color:var(--ink)}
+.hm-two .logo{width:min(300px,70%);justify-self:center}
+.hm-vids{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:36px}
+.hm-vids figure{margin:0}
+.hm-vids video{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hm-vids figcaption{margin-top:14px;color:var(--soft)}
+.hm-vids b{display:block;color:var(--ink);font-size:19px}
+.hm-jump{border-block:1px solid var(--rule)}
+.hm-jump .w{display:flex;gap:8px 32px;flex-wrap:wrap;padding:18px 0}
+.hm-jump a{font-weight:600}
+.hm-jump a:hover{text-decoration:underline;text-underline-offset:5px}
+.hm-gal a{display:block;background:#ddd}
+#film-grid>*{background:var(--pale)}
+.hm-sec .hm-gal{margin-top:36px}
+@media(max-width:860px){
+  .hm-spec,.hm-vids{grid-template-columns:minmax(0,1fr)}
+  .hm-spec{gap:20px}
+  .hm-pick{grid-template-columns:repeat(3,1fr);gap:22px 12px}
+  .hm-mg,.hm-mg.five{grid-template-columns:1fr 1fr;gap:32px 16px}
+  .hm-mg h3{font-size:18px}
+}
