@@ -312,6 +312,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       items: [
         { href: `${prefix}products/`, label: 'PNS 팔롬비니 상품 라인업' },
         { href: `${prefix}lineup.html`, label: '협력사 상품 라인업' },
+        { href: `${prefix}custom-edition.html`, label: '맞춤 드립백 제작' },
       ]
     },
     { href: `${prefix}custom-edition.html`, label: '드립백 OEM 주문' },
@@ -329,9 +330,9 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       items: [
         { href: `${prefix}b2b-lineup.html`, label: 'B2B 상품 라인업' },
         { href: `${prefix}custom-edition.html`, label: '드립백 OEM 주문' },
-        { href: `${prefix}b2b-bean.html`, label: '생두·원두 대량 주문' },
+        { href: `${prefix}b2b-bean.html`, label: '생두·원두 주문' },
         { href: `${prefix}film-custom.html`, label: '봉투·필름지 맞춤 주문' },
-        { href: `${prefix}b2b-film.html`, label: '봉투·필름지 생산 현장 보기' },
+        { href: `${prefix}b2b-film.html`, label: '협력사 필름 생산 현장' },
       ]
     },
     {
@@ -341,6 +342,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         { href: `${prefix}contact-drip.html`, label: 'B2B 드립백 문의' },
         { href: `${prefix}contact-bean.html`, label: 'B2B 생두·원두 문의' },
         { href: prefix + 'contact.html?type=film#form', label: 'B2B 봉투·필름지 문의' },
+        { href: prefix + 'contact.html?type=machine#form', label: '장비 도입 상담' },
         { href: `${prefix}design-templates.html`, label: '디자인 템플릿 다운로드', accent: true },
       ]
     },
@@ -446,7 +448,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     if (window.innerWidth > 1024) setMenu(false);
   });
 
-  if (!/\/contact\.html$/.test(pathname)) {
+  if (!/\/contact(?:-drip|-bean)?\.html$/.test(pathname)) {
     let secondaryLabel = '제품 보기';
     let secondaryHref = `${prefix}products/`;
 
@@ -474,6 +476,13 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       sticky.setAttribute('data-mobile-sticky-cta', '');
     }
     document.body.classList.add('has-mobile-sticky-cta');
+    const cards = document.querySelector('.hero-cards');
+    if (cards && 'IntersectionObserver' in window) {
+      sticky.hidden = true;
+      new IntersectionObserver(([entry]) => {
+        sticky.hidden = entry.boundingClientRect.bottom > 0;
+      }).observe(cards);
+    }
   }
 })();
 
@@ -687,7 +696,7 @@ function gtTranslate(lang) {
 
   /* EN / 中 전환 */
   const combo = document.querySelector('.goog-te-combo');
-  if (combo) {
+  if (combo && [...combo.options].some(option => option.value === lang)) {
     combo.value = lang;
     combo.dispatchEvent(new Event('change'));
   } else {
@@ -705,20 +714,15 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ── 언어 버튼 활성 상태 쿠키로 복원 ── */
   const cookieMatch = document.cookie.match(/googtrans=\/ko\/([^;]+)/);
   const activeLang = cookieMatch ? decodeURIComponent(cookieMatch[1]) : 'ko';
-  document.querySelectorAll('.lang-btn[data-gtlang]').forEach(b => {
-    b.classList.toggle('active', b.dataset.gtlang === activeLang);
-  });
 
-  document.querySelectorAll('.lang-btn[data-gtlang]').forEach(btn => {
-    btn.addEventListener('click', () => gtTranslate(btn.dataset.gtlang));
-  });
 
-  /* ── 네비게이션 호버 언어 전환 (KO → EN) + 페이드 애니메이션 ── */
+  /* ── 번역 제외 영역인 머리말은 선택한 언어로 고정 ── */
   const NAV_TOP_EN = {
     '브랜드': 'Brand',
     '제품': 'Products',
     '볼케이노 루비': 'Volcano Ruby',
     '드립백 OEM 주문': 'Drip Bag OEM',
+    '맞춤 드립백 제작': 'Custom Drip Bags',
     '자동화 장비': 'Machines',
     '문의': 'Contact',
     '고객·협력사': 'Partners',
@@ -734,11 +738,20 @@ document.addEventListener('DOMContentLoaded', () => {
     '선별기 머신 라인업': 'Color Sorter Machines',
     '로스팅 머신 라인업': 'Coffee Roasting Machines',
     'B2B 상품 라인업': 'B2B Product Lineup',
-    '드립백 OEM 주문': 'Drip Bag OEM',
     '드립백 생산 현장 보기': 'Drip Bag Production',
-    '생두·원두 대량 주문': 'Bulk Bean Order',
+    '생두·원두 주문': 'Bean Orders',
     '봉투·필름지 맞춤 주문': 'Custom Coffee Film',
-    '봉투·필름지 생산 현장 보기': 'Film Production',
+    '협력사 필름 생산 현장': 'Partner Film Facility',
+    '장비 도입 상담': 'Equipment Inquiry',
+    '드립백 B2B': 'Drip Bags',
+    '생두·원두 B2B': 'Beans',
+    '봉투·필름지 B2B': 'Packaging',
+    '디자인 리소스': 'Design Resources',
+    '제작 문의': 'Get a Quote',
+    '제품 문의': 'Product Inquiry',
+    '납품 견적 문의': 'Bean Inquiry',
+    '드립백 견적 문의': 'Drip Bag Quote',
+    '포장재 견적 문의': 'Packaging Quote',
     '일반 문의': 'General Inquiry',
     'B2B 드립백 문의': 'B2B Drip Bag',
     'B2B 생두·원두 문의': 'B2B Bean Inquiry',
@@ -751,37 +764,29 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const ALL_NAV_EN = Object.assign({}, NAV_TOP_EN, NAV_DROPDOWN_EN);
 
-  function addHoverSwap(el) {
-    const textNode = [...el.childNodes].find(n => n.nodeType === Node.TEXT_NODE && n.textContent.trim());
-    if (!textNode) return;
-    const koText = textNode.textContent.trim();
-    const enText = ALL_NAV_EN[koText];
-    if (!enText) return;
-    /* KO/EN 텍스트를 동시에 배치 → CSS crossfade (setTimeout 없음) */
-    const wrap = document.createElement('span');
-    wrap.className = 'nav-hover-wrap';
-    const ko = document.createElement('span');
-    ko.className = 'nav-hover-ko';
-    ko.textContent = koText;
-    const en = document.createElement('span');
-    en.className = 'nav-hover-en';
-    en.textContent = enText;
-    wrap.append(ko, en);
-    textNode.replaceWith(wrap);
-  }
-
-  document.querySelectorAll('.nav > a, .nav-item > a, .nav-dropdown a').forEach(a => addHoverSwap(a));
-
-  /* 레이아웃 완료 후 min-width 일괄 적용 (이웃 항목 겹침 방지) */
-  setTimeout(() => {
-    document.querySelectorAll('.nav-hover-wrap').forEach(wrap => {
-      const ko = wrap.querySelector('.nav-hover-ko');
-      const en = wrap.querySelector('.nav-hover-en');
-      if (!ko || !en || wrap.offsetParent === null) return;
-      const enW = en.offsetWidth;
-      if (enW > ko.offsetWidth) wrap.style.minWidth = enW + 'px';
+  const labels = [];
+  document.querySelectorAll('.nav a, .nav-dropdown-label, .header-actions a.btn-primary, .mobile-nav a:is([href$="custom-edition.html"], [href$="film-custom.html"])').forEach(el => {
+    const node = [...el.childNodes].find(n => n.nodeType === Node.TEXT_NODE && n.textContent.trim());
+    if (!node) return;
+    const ko = node.textContent.trim();
+    if (ALL_NAV_EN[ko]) labels.push({node, ko, mobile: el.closest('.mobile-nav')});
+  });
+  function updateHeader(lang) {
+    labels.forEach(({node, ko, mobile}) => {
+      if (mobile) node.parentElement.classList.toggle('notranslate', lang === 'en');
+      node.textContent = lang === 'en' ? ALL_NAV_EN[ko] : ko;
     });
-  }, 100);
+    document.querySelectorAll('.lang-btn[data-gtlang]').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.gtlang === lang);
+    });
+  }
+  updateHeader(activeLang);
+  document.querySelectorAll('.lang-btn[data-gtlang]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      updateHeader(btn.dataset.gtlang);
+      gtTranslate(btn.dataset.gtlang);
+    });
+  });
 });
 
 /* ── 11. 히어로 슬라이드쇼 ── */
@@ -910,6 +915,7 @@ document.addEventListener('DOMContentLoaded', () => {
 function observePageVideos() {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduced) document.querySelector('.hero-video')?.pause();
+
   const videos = document.querySelectorAll('video[data-play]');
   if (reduced || !('IntersectionObserver' in window)) {
     videos.forEach(video => { video.controls = true; });
@@ -945,4 +951,18 @@ document.querySelectorAll('.hm-scroll').forEach((region, index) => {
   const observer = new ResizeObserver(updateHint);
   observer.observe(region);
   observer.observe(table);
+});
+
+
+document.querySelectorAll('[data-copy-email]').forEach(button => {
+  button.addEventListener('click', async () => {
+    const link = button.parentElement.querySelector('a');
+    const status = button.parentElement.nextElementSibling;
+    try {
+      await navigator.clipboard.writeText(link.textContent.trim());
+      status.textContent = '메일 주소를 복사했습니다.';
+    } catch {
+      status.textContent = '메일 주소를 직접 선택해 복사해 주세요.';
+    }
+  });
 });

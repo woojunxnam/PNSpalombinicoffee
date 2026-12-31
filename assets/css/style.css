@@ -76,28 +76,7 @@ body, p, h1, h2, h3, h4, h5, li, td, th, .product-desc, .product-card-desc,
 }
 .nav a:hover{ background: rgba(255,255,255,.8); color: var(--text); }
 
-/* ── 네비 호버 KO→EN 크로스페이드 ── */
-.nav-hover-wrap { position: relative; display: inline-flex; }
-.nav-hover-ko, .nav-hover-en {
-  transition: transform .26s cubic-bezier(.4,0,.2,1), opacity .26s ease;
-  white-space: nowrap;
-}
-.nav-hover-en {
-  position: absolute;
-  left: 0; top: 50%;
-  transform: translateY(-40%);
-  opacity: 0;
-}
-a:hover > .nav-hover-wrap .nav-hover-ko,
-a:hover .nav-hover-wrap .nav-hover-ko {
-  opacity: 0;
-  transform: translateY(-5px);
-}
-a:hover > .nav-hover-wrap .nav-hover-en,
-a:hover .nav-hover-wrap .nav-hover-en {
-  opacity: 1;
-  transform: translateY(-50%);
-}
+
 
 /* ?? BUTTONS ?? */
 .btn{
@@ -2520,3 +2499,17 @@ a.machine-card-img { display: block; text-decoration: none; color: inherit; }
 }
 
 
+
+
+/* The language follows the selected button, including on hover. */
+.site-header .lang-btn { min-width: 36px; min-height: 44px; font-size: 12px; padding: 0 6px; }
+.site-header .lang-btn + .lang-btn { border: 0; }
+.mobile-sticky-cta[hidden] { display: none; }
+@media (max-width: 600px) {
+  .site-header .lang-btn { min-width: 40px; letter-spacing: 0; }
+  .mobile-sticky-cta .btn { min-height: 44px; font-size: 14px; white-space: normal; }
+  .hero-card-menu a { min-height: 44px; }
+}
+@media (max-width: 389px) {
+  .site-header .brand-name { display: none; }
+}
